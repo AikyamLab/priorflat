@@ -3,3 +3,10 @@ __pycache__/
 outputs/
 data/benchmarks/*/
 vlms_debiased/
+/tests
+/scripts/6_tables.py
+/scripts/7_figures.py
+/results/answers
+/results/kr
+/results/tables
+/results/train
