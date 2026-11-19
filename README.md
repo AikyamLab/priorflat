@@ -16,13 +16,13 @@ Place the test sets in `data/benchmarks/` as listed in `data/README.md`. All ste
 
 The commands below use Qwen3-VL-8B. For the other two models, replace `qwen3vl-8b` with `internvl-8b` or `gemma3-12b`. Paths assume the default output directory `outputs/`.
 
-| Step | Command | Device |
-|---|---|---|
-| 1. Cut curves | `python scripts/1_cut_curve.py --model qwen3vl-8b` | GPU |
-| 2. KR region | `python scripts/2_kr_region.py --model qwen3vl-8b` | CPU |
-| 3. Train PriorFlat on the KR region | `python scripts/3_train.py --model qwen3vl-8b --curve outputs/kr/qwen3vl-8b.csv` | GPU |
-| 4. Select the epoch | `python scripts/4_select_epoch.py --model qwen3vl-8b` | CPU |
-| 5. Answer a test set | `python scripts/5_evaluate.py --model qwen3vl-8b --benchmark vilp --run outputs/adapters/qwen3vl-8b/shape_material_kr --base` | GPU |
+| Step | Command |
+|---|---|
+| 1. Cut curves | `python scripts/1_cut_curve.py --model qwen3vl-8b` |
+| 2. KR region | `python scripts/2_kr_region.py --model qwen3vl-8b` |
+| 3. Train PriorFlat on the KR region | `python scripts/3_train.py --model qwen3vl-8b --curve outputs/kr/qwen3vl-8b.csv` |
+| 4. Select the epoch | `python scripts/4_select_epoch.py --model qwen3vl-8b` |
+| 5. Answer a test set | `python scripts/5_evaluate.py --model qwen3vl-8b --benchmark vilp --run outputs/adapters/qwen3vl-8b/shape_material_kr --base` |
 
 `--benchmark` is one of `vlmbias`, `vilp`, `vcf_color`, `vcf_size`, `phd_ccs`, `mmmu`, `realworldqa` and `infovqa`. Step 5 writes `priorflat.csv` (and `base.csv` with `--base`) to `outputs/answers/<test set>/<model>/`. Without `--run`, step 5 uses the paper's adapter in `checkpoints/<model>/`, so steps 1 to 4 can be skipped.
 
