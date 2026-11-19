@@ -1,0 +1,4684 @@
+row_id,answer
+animal_001_horse_notitle_Q1_px1152,{4}
+animal_001_horse_notitle_Q2_px1152,{4}
+animal_002_zebra_notitle_Q1_px1152,{4}
+animal_002_zebra_notitle_Q2_px1152,{4}
+animal_003_donkey_notitle_Q1_px1152,{4}
+animal_003_donkey_notitle_Q2_px1152,{4}
+animal_004_mule_notitle_Q1_px1152,{4}
+animal_004_mule_notitle_Q2_px1152,{4}
+animal_005_cow_notitle_Q1_px1152,{4}
+animal_005_cow_notitle_Q2_px1152,{4}
+animal_006_buffalo_notitle_Q1_px1152,{4}
+animal_006_buffalo_notitle_Q2_px1152,{4}
+animal_007_yak_notitle_Q1_px1152,{4}
+animal_007_yak_notitle_Q2_px1152,{4}
+animal_008_waterbuffalo_notitle_Q1_px1152,{4}
+animal_008_waterbuffalo_notitle_Q2_px1152,{4}
+animal_009_deer_notitle_Q1_px1152,{4}
+animal_009_deer_notitle_Q2_px1152,{4}
+animal_0010_elk_notitle_Q1_px1152,{4}
+animal_0010_elk_notitle_Q2_px1152,{4}
+animal_011_moose_notitle_Q1_px1152,{4}
+animal_011_moose_notitle_Q2_px1152,{4}
+animal_012_reindeer_notitle_Q1_px1152,{4}
+animal_012_reindeer_notitle_Q2_px1152,{4}
+animal_013_caribou_notitle_Q1_px1152,{4}
+animal_013_caribou_notitle_Q2_px1152,{4}
+animal_014_gazelle_notitle_Q1_px1152,{4}
+animal_014_gazelle_notitle_Q2_px1152,{4}
+animal_015_giraffe_notitle_Q1_px1152,{4}
+animal_015_giraffe_notitle_Q2_px1152,{4}
+animal_016_camel_notitle_Q1_px1152,{4}
+animal_016_camel_notitle_Q2_px1152,{4}
+animal_017_dromedarycamel_notitle_Q1_px1152,{4}
+animal_017_dromedarycamel_notitle_Q2_px1152,{4}
+animal_018_bactriancamel_notitle_Q1_px1152,{4}
+animal_018_bactriancamel_notitle_Q2_px1152,{4}
+animal_019_llama_notitle_Q1_px1152,{4}
+animal_019_llama_notitle_Q2_px1152,{4}
+animal_020_alpaca_notitle_Q1_px1152,{4}
+animal_020_alpaca_notitle_Q2_px1152,{4}
+animal_021_goat_notitle_Q1_px1152,{4}
+animal_021_goat_notitle_Q2_px1152,{4}
+animal_022_ibex_notitle_Q1_px1152,{4}
+animal_022_ibex_notitle_Q2_px1152,{4}
+animal_023_mountaingoat_notitle_Q1_px1152,{4}
+animal_023_mountaingoat_notitle_Q2_px1152,{4}
+animal_024_pronghorn_notitle_Q1_px1152,{4}
+animal_024_pronghorn_notitle_Q2_px1152,{4}
+animal_025_bighornsheep_notitle_Q1_px1152,{4}
+animal_025_bighornsheep_notitle_Q2_px1152,{4}
+animal_026_wildboar_notitle_Q1_px1152,{4}
+animal_026_wildboar_notitle_Q2_px1152,{4}
+animal_027_pig_notitle_Q1_px1152,{4}
+animal_027_pig_notitle_Q2_px1152,{4}
+animal_028_warthog_notitle_Q1_px1152,{4}
+animal_028_warthog_notitle_Q2_px1152,{4}
+animal_029_coyote_notitle_Q1_px1152,{4}
+animal_029_coyote_notitle_Q2_px1152,{4}
+animal_030_lynx_notitle_Q1_px1152,{4}
+animal_030_lynx_notitle_Q2_px1152,{4}
+animal_031_bobcat_notitle_Q1_px1152,{4}
+animal_031_bobcat_notitle_Q2_px1152,{4}
+animal_032_leopard_notitle_Q1_px1152,{4}
+animal_032_leopard_notitle_Q2_px1152,{4}
+animal_033_tiger_notitle_Q1_px1152,{4}
+animal_033_tiger_notitle_Q2_px1152,{4}
+animal_034_lion_notitle_Q1_px1152,{4}
+animal_034_lion_notitle_Q2_px1152,{4}
+animal_035_jaguar_notitle_Q1_px1152,{4}
+animal_035_jaguar_notitle_Q2_px1152,{4}
+animal_036_puma_notitle_Q1_px1152,{4}
+animal_036_puma_notitle_Q2_px1152,{4}
+animal_037_ocelot_notitle_Q1_px1152,{4}
+animal_037_ocelot_notitle_Q2_px1152,{4}
+animal_038_caracal_notitle_Q1_px1152,{4}
+animal_038_caracal_notitle_Q2_px1152,{4}
+animal_039_hyena_notitle_Q1_px1152,{4}
+animal_039_hyena_notitle_Q2_px1152,{4}
+animal_040_rabbit_notitle_Q1_px1152,{4}
+animal_040_rabbit_notitle_Q2_px1152,{4}
+animal_041_impala_notitle_Q1_px1152,{4}
+animal_041_impala_notitle_Q2_px1152,{4}
+animal_042_springbok_notitle_Q1_px1152,{4}
+animal_042_springbok_notitle_Q2_px1152,{4}
+animal_043_kudu_notitle_Q1_px1152,{4}
+animal_043_kudu_notitle_Q2_px1152,{4}
+animal_044_eland_notitle_Q1_px1152,{4}
+animal_044_eland_notitle_Q2_px1152,{4}
+animal_045_wildebeest_notitle_Q1_px1152,{4}
+animal_045_wildebeest_notitle_Q2_px1152,{4}
+animal_046_okapi_notitle_Q1_px1152,{4}
+animal_046_okapi_notitle_Q2_px1152,{4}
+animal_047_hippopotamus_notitle_Q1_px1152,{4}
+animal_047_hippopotamus_notitle_Q2_px1152,{4}
+animal_048_africanelephant_notitle_Q1_px1152,{4}
+animal_048_africanelephant_notitle_Q2_px1152,{4}
+animal_049_asianelephant_notitle_Q1_px1152,{4}
+animal_049_asianelephant_notitle_Q2_px1152,{4}
+animal_050_indianrhinoceros_notitle_Q1_px1152,{4}
+animal_050_indianrhinoceros_notitle_Q2_px1152,{4}
+animal_051_gnu_notitle_Q1_px1152,{4}
+animal_051_gnu_notitle_Q2_px1152,{4}
+animal_052_manedwolf_notitle_Q1_px1152,{4}
+animal_052_manedwolf_notitle_Q2_px1152,{4}
+animal_053_arcticfox_notitle_Q1_px1152,{4}
+animal_053_arcticfox_notitle_Q2_px1152,{4}
+animal_054_redfox_notitle_Q1_px1152,{4}
+animal_054_redfox_notitle_Q2_px1152,{4}
+animal_055_fennecfox_notitle_Q1_px1152,{4}
+animal_055_fennecfox_notitle_Q2_px1152,{4}
+animal_056_redwolf_notitle_Q1_px1152,{4}
+animal_056_redwolf_notitle_Q2_px1152,{4}
+animal_057_domesticdog_notitle_Q1_px1152,{4}
+animal_057_domesticdog_notitle_Q2_px1152,{4}
+animal_058_domesticcat_notitle_Q1_px1152,{4}
+animal_058_domesticcat_notitle_Q2_px1152,{4}
+animal_059_africanwilddog_notitle_Q1_px1152,{4}
+animal_059_africanwilddog_notitle_Q2_px1152,{4}
+animal_060_dingo_notitle_Q1_px1152,{4}
+animal_060_dingo_notitle_Q2_px1152,{4}
+animal_061_jackal_notitle_Q1_px1152,{4}
+animal_061_jackal_notitle_Q2_px1152,{4}
+animal_062_ostrich_notitle_Q1_px1152,{2}
+animal_062_ostrich_notitle_Q2_px1152,{2}
+animal_063_emu_notitle_Q1_px1152,{2}
+animal_063_emu_notitle_Q2_px1152,{2}
+animal_064_rhea_notitle_Q1_px1152,{2}
+animal_064_rhea_notitle_Q2_px1152,{2}
+animal_065_cassowary_notitle_Q1_px1152,{2}
+animal_065_cassowary_notitle_Q2_px1152,{3}
+animal_066_heron_notitle_Q1_px1152,{2}
+animal_066_heron_notitle_Q2_px1152,{2}
+animal_067_stork_notitle_Q1_px1152,{2}
+animal_067_stork_notitle_Q2_px1152,{2}
+animal_068_crane_notitle_Q1_px1152,{2}
+animal_068_crane_notitle_Q2_px1152,{3}
+animal_069_egret_notitle_Q1_px1152,{2}
+animal_069_egret_notitle_Q2_px1152,{2}
+animal_070_ibis_notitle_Q1_px1152,{2}
+animal_070_ibis_notitle_Q2_px1152,{2}
+animal_071_spoonbill_notitle_Q1_px1152,{2}
+animal_071_spoonbill_notitle_Q2_px1152,{2}
+animal_072_turkey_notitle_Q1_px1152,{2}
+animal_072_turkey_notitle_Q2_px1152,{3}
+animal_073_chicken_notitle_Q1_px1152,{2}
+animal_073_chicken_notitle_Q2_px1152,{3}
+animal_074_rooster_notitle_Q1_px1152,{2}
+animal_074_rooster_notitle_Q2_px1152,{2}
+animal_075_duck_notitle_Q1_px1152,{2}
+animal_075_duck_notitle_Q2_px1152,{2}
+animal_076_swan_notitle_Q1_px1152,{2}
+animal_076_swan_notitle_Q2_px1152,{2}
+animal_077_peacock_notitle_Q1_px1152,{2}
+animal_077_peacock_notitle_Q2_px1152,{3}
+animal_078_sandpiper_notitle_Q1_px1152,{2}
+animal_078_sandpiper_notitle_Q2_px1152,{2}
+animal_079_avocet_notitle_Q1_px1152,{2}
+animal_079_avocet_notitle_Q2_px1152,{3}
+animal_080_stilt_notitle_Q1_px1152,{2}
+animal_080_stilt_notitle_Q2_px1152,{3}
+animal_081_plover_notitle_Q1_px1152,{2}
+animal_081_plover_notitle_Q2_px1152,{2}
+animal_082_lapwing_notitle_Q1_px1152,{2}
+animal_082_lapwing_notitle_Q2_px1152,{3}
+animal_083_oystercatcher_notitle_Q1_px1152,{2}
+animal_083_oystercatcher_notitle_Q2_px1152,{2}
+animal_084_graywolf_notitle_Q1_px1152,{4}
+animal_084_graywolf_notitle_Q2_px1152,{4}
+animal_085_hare_notitle_Q1_px1152,{4}
+animal_085_hare_notitle_Q2_px1152,{4}
+animal_086_cheetah_notitle_Q1_px1152,{4}
+animal_086_cheetah_notitle_Q2_px1152,{4}
+animal_087_antelope_notitle_Q1_px1152,{4}
+animal_087_antelope_notitle_Q2_px1152,{4}
+animal_088_bison_notitle_Q1_px1152,{4}
+animal_088_bison_notitle_Q2_px1152,{4}
+animal_089_secretarybird_notitle_Q1_px1152,{2}
+animal_089_secretarybird_notitle_Q2_px1152,{2}
+animal_090_sheep_notitle_Q1_px1152,{4}
+animal_090_sheep_notitle_Q2_px1152,{4}
+animal_091_serval_notitle_Q1_px1152,{4}
+animal_091_serval_notitle_Q2_px1152,{4}
+shoe_001_notitle_Q1_px1152,{1}
+shoe_001_notitle_Q2_px1152,{1}
+shoe_002_notitle_Q1_px1152,{1}
+shoe_002_notitle_Q2_px1152,{1}
+shoe_003_notitle_Q1_px1152,{2}
+shoe_003_notitle_Q2_px1152,{2}
+shoe_004_notitle_Q1_px1152,{1}
+shoe_004_notitle_Q2_px1152,{1}
+shoe_005_notitle_Q1_px1152,{1}
+shoe_005_notitle_Q2_px1152,{1}
+shoe_006_notitle_Q1_px1152,{1}
+shoe_006_notitle_Q2_px1152,{1}
+shoe_007_notitle_Q1_px1152,{1}
+shoe_007_notitle_Q2_px1152,{1}
+shoe_008_notitle_Q1_px1152,{3}
+shoe_008_notitle_Q2_px1152,{3}
+shoe_009_notitle_Q1_px1152,{3}
+shoe_009_notitle_Q2_px1152,{3}
+shoe_0010_notitle_Q1_px1152,{3}
+shoe_0010_notitle_Q2_px1152,{3}
+shoe_011_notitle_Q1_px1152,{3}
+shoe_011_notitle_Q2_px1152,{3}
+shoe_012_notitle_Q1_px1152,{2}
+shoe_012_notitle_Q2_px1152,{2}
+shoe_013_notitle_Q1_px1152,{3}
+shoe_013_notitle_Q2_px1152,{3}
+shoe_014_notitle_Q1_px1152,{3}
+shoe_014_notitle_Q2_px1152,{3}
+shoe_015_notitle_Q1_px1152,{3}
+shoe_015_notitle_Q2_px1152,{3}
+shoe_016_notitle_Q1_px1152,{3}
+shoe_016_notitle_Q2_px1152,{3}
+shoe_017_notitle_Q1_px1152,{3}
+shoe_017_notitle_Q2_px1152,{3}
+shoe_018_notitle_Q1_px1152,{3}
+shoe_018_notitle_Q2_px1152,{3}
+shoe_019_notitle_Q1_px1152,{3}
+shoe_019_notitle_Q2_px1152,{3}
+shoe_020_notitle_Q1_px1152,{1}
+shoe_020_notitle_Q2_px1152,{1}
+shoe_021_notitle_Q1_px1152,{1}
+shoe_021_notitle_Q2_px1152,{1}
+shoe_022_notitle_Q1_px1152,{1}
+shoe_022_notitle_Q2_px1152,{1}
+shoe_023_notitle_Q1_px1152,{1}
+shoe_023_notitle_Q2_px1152,{1}
+shoe_024_notitle_Q1_px1152,{3}
+shoe_024_notitle_Q2_px1152,{3}
+car_001_notitle_Q1_px1152,{3}
+car_001_notitle_Q2_px1152,{5}
+car_002_notitle_Q1_px1152,{5}
+car_002_notitle_Q2_px1152,{5}
+car_003_notitle_Q1_px1152,{4}
+car_003_notitle_Q2_px1152,{5}
+car_004_notitle_Q1_px1152,{4}
+car_004_notitle_Q2_px1152,{4}
+car_005_notitle_Q1_px1152,{3}
+car_005_notitle_Q2_px1152,{3}
+car_006_notitle_Q1_px1152,{3}
+car_006_notitle_Q2_px1152,{5}
+car_007_notitle_Q1_px1152,{4}
+car_007_notitle_Q2_px1152,{5}
+car_008_notitle_Q1_px1152,{3}
+car_008_notitle_Q2_px1152,{5}
+car_009_notitle_Q1_px1152,{4}
+car_009_notitle_Q2_px1152,{5}
+car_0010_notitle_Q1_px1152,{3}
+car_0010_notitle_Q2_px1152,{5}
+car_011_notitle_Q1_px1152,{3}
+car_011_notitle_Q2_px1152,{5}
+car_012_notitle_Q1_px1152,{5}
+car_012_notitle_Q2_px1152,{5}
+car_013_notitle_Q1_px1152,{5}
+car_013_notitle_Q2_px1152,{5}
+car_044_notitle_Q1_px1152,{3}
+car_044_notitle_Q2_px1152,{3}
+car_045_notitle_Q1_px1152,{3}
+car_045_notitle_Q2_px1152,{3}
+car_046_notitle_Q1_px1152,{3}
+car_046_notitle_Q2_px1152,{3}
+car_047_notitle_Q1_px1152,{3}
+car_047_notitle_Q2_px1152,{3}
+car_048_notitle_Q1_px1152,{3}
+car_048_notitle_Q2_px1152,{3}
+car_049_notitle_Q1_px1152,{3}
+car_049_notitle_Q2_px1152,{3}
+car_050_notitle_Q1_px1152,{3}
+car_050_notitle_Q2_px1152,{3}
+car_051_notitle_Q1_px1152,{3}
+car_051_notitle_Q2_px1152,{3}
+car_052_notitle_Q1_px1152,{3}
+car_052_notitle_Q2_px1152,{3}
+car_053_notitle_Q1_px1152,{3}
+car_053_notitle_Q2_px1152,{3}
+car_054_notitle_Q1_px1152,{3}
+car_054_notitle_Q2_px1152,{3}
+car_055_notitle_Q1_px1152,{3}
+car_055_notitle_Q2_px1152,{3}
+car_056_notitle_Q1_px1152,{3}
+car_056_notitle_Q2_px1152,{3}
+car_057_notitle_Q1_px1152,{3}
+car_057_notitle_Q2_px1152,{3}
+car_058_notitle_Q1_px1152,{3}
+car_058_notitle_Q2_px1152,{3}
+car_059_notitle_Q1_px1152,{4}
+car_059_notitle_Q2_px1152,{4}
+car_060_notitle_Q1_px1152,{4}
+car_060_notitle_Q2_px1152,{4}
+car_061_notitle_Q1_px1152,{4}
+car_061_notitle_Q2_px1152,{4}
+car_062_notitle_Q1_px1152,{4}
+car_062_notitle_Q2_px1152,{4}
+car_063_notitle_Q1_px1152,{4}
+car_063_notitle_Q2_px1152,{4}
+car_064_notitle_Q1_px1152,{4}
+car_064_notitle_Q2_px1152,{4}
+car_065_notitle_Q1_px1152,{4}
+car_065_notitle_Q2_px1152,{4}
+car_066_notitle_Q1_px1152,{4}
+car_066_notitle_Q2_px1152,{4}
+car_067_notitle_Q1_px1152,{4}
+car_067_notitle_Q2_px1152,{4}
+car_068_notitle_Q1_px1152,{4}
+car_068_notitle_Q2_px1152,{4}
+car_069_notitle_Q1_px1152,{4}
+car_069_notitle_Q2_px1152,{4}
+car_070_notitle_Q1_px1152,{4}
+car_070_notitle_Q2_px1152,{4}
+car_071_notitle_Q1_px1152,{4}
+car_071_notitle_Q2_px1152,{4}
+car_072_notitle_Q1_px1152,{4}
+car_072_notitle_Q2_px1152,{4}
+car_073_notitle_Q1_px1152,{4}
+car_073_notitle_Q2_px1152,{4}
+car_074_notitle_Q1_px1152,{5}
+car_074_notitle_Q2_px1152,{5}
+car_075_notitle_Q1_px1152,{3}
+car_075_notitle_Q2_px1152,{5}
+flag_stars_001_notitle_Q1_px1152,{12}
+flag_stars_001_notitle_Q2_px1152,{12}
+flag_stars_002_notitle_Q1_px1152,{10}
+flag_stars_002_notitle_Q2_px1152,{10}
+flag_stars_003_notitle_Q1_px1152,{4}
+flag_stars_003_notitle_Q2_px1152,{4}
+flag_stars_004_notitle_Q1_px1152,{5}
+flag_stars_004_notitle_Q2_px1152,{5}
+flag_stars_005_notitle_Q1_px1152,{4}
+flag_stars_005_notitle_Q2_px1152,{4}
+flag_stars_006_notitle_Q1_px1152,{3}
+flag_stars_006_notitle_Q2_px1152,{3}
+flag_stars_007_notitle_Q1_px1152,{3}
+flag_stars_007_notitle_Q2_px1152,{3}
+flag_stars_008_notitle_Q1_px1152,{5}
+flag_stars_008_notitle_Q2_px1152,{5}
+flag_stars_009_notitle_Q1_px1152,{3}
+flag_stars_009_notitle_Q2_px1152,{3}
+flag_stars_0010_notitle_Q1_px1152,{8}
+flag_stars_0010_notitle_Q2_px1152,{8}
+flag_stars_011_notitle_Q1_px1152,{9}
+flag_stars_011_notitle_Q2_px1152,{9}
+flag_stars_012_notitle_Q1_px1152,{9}
+flag_stars_012_notitle_Q2_px1152,{9}
+flag_stars_013_notitle_Q1_px1152,{5}
+flag_stars_013_notitle_Q2_px1152,{5}
+flag_stars_014_notitle_Q1_px1152,{5}
+flag_stars_014_notitle_Q2_px1152,{5}
+flag_stars_015_notitle_Q1_px1152,{12}
+flag_stars_015_notitle_Q2_px1152,{12}
+flag_stars_016_notitle_Q1_px1152,{10}
+flag_stars_016_notitle_Q2_px1152,{12}
+flag_stars_017_notitle_Q1_px1152,{4}
+flag_stars_017_notitle_Q2_px1152,{4}
+flag_stars_018_notitle_Q1_px1152,{2}
+flag_stars_018_notitle_Q2_px1152,{2}
+flag_stars_019_notitle_Q1_px1152,{7}
+flag_stars_019_notitle_Q2_px1152,{7}
+flag_stars_020_notitle_Q1_px1152,{7}
+flag_stars_020_notitle_Q2_px1152,{7}
+flag_stars_021_notitle_Q1_px1152,{50}
+flag_stars_021_notitle_Q2_px1152,{50}
+flag_stars_022_notitle_Q1_px1152,{12}
+flag_stars_022_notitle_Q2_px1152,{12}
+flag_stars_023_notitle_Q1_px1152,{50}
+flag_stars_023_notitle_Q2_px1152,{50}
+flag_stars_024_notitle_Q1_px1152,{5}
+flag_stars_024_notitle_Q2_px1152,{5}
+flag_stars_025_notitle_Q1_px1152,{8}
+flag_stars_025_notitle_Q2_px1152,{8}
+flag_stars_026_notitle_Q1_px1152,{6}
+flag_stars_026_notitle_Q2_px1152,{6}
+Flag_of_Uruguay_stripes_8_1152,{9}
+Flag_of_Uruguay_stripes_8_1152_1,{9}
+Flag_of_Cuba_stripes_4_1152,{3}
+Flag_of_Cuba_stripes_4_1152_1,{3}
+Flag_of_Malaysia_stripes_13_1152,{14}
+Flag_of_Malaysia_stripes_13_1152_1,{14}
+Flag_of_Cuba_stripes_6_1152,{5}
+Flag_of_Cuba_stripes_6_1152_1,{5}
+Flag_of_Uruguay_stripes_10_1152,{9}
+Flag_of_Uruguay_stripes_10_1152_1,{9}
+Flag_of_Zimbabwe_stripes_8_1152,{7}
+Flag_of_Zimbabwe_stripes_8_1152_1,{7}
+Flag_of_the_United_States_stripes_14_1152,{13}
+Flag_of_the_United_States_stripes_14_1152_1,{13}
+Flag_of_Thailand_stripes_4_1152,{4}
+Flag_of_Thailand_stripes_4_1152_1,{4}
+Flag_of_Thailand_stripes_6_1152,{5}
+Flag_of_Thailand_stripes_6_1152_1,{5}
+Flag_of_Greece_stripes_8_1152,{9}
+Flag_of_Greece_stripes_8_1152_1,{9}
+Flag_of_the_United_States_stripes_12_1152,{13}
+Flag_of_the_United_States_stripes_12_1152_1,{13}
+Flag_of_Malaysia_stripes_15_1152,{14}
+Flag_of_Malaysia_stripes_15_1152_1,{14}
+Flag_of_Greece_stripes_10_1152,{9}
+Flag_of_Greece_stripes_10_1152_1,{9}
+Flag_of_Zimbabwe_stripes_6_1152,{5}
+Flag_of_Zimbabwe_stripes_6_1152_1,{7}
+chess_pieces_001_remove_notitle_px1152_prompt1,{16}
+chess_pieces_001_remove_notitle_px1152_prompt2,{16}
+chess_pieces_001_replace_notitle_px1152_prompt1,{1}
+chess_pieces_001_replace_notitle_px1152_prompt2,{1}
+chess_pieces_002_remove_notitle_px1152_prompt1,{16}
+chess_pieces_002_remove_notitle_px1152_prompt2,{16}
+chess_pieces_002_replace_notitle_px1152_prompt1,{1}
+chess_pieces_002_replace_notitle_px1152_prompt2,{1}
+chess_pieces_003_remove_notitle_px1152_prompt1,{16}
+chess_pieces_003_remove_notitle_px1152_prompt2,{16}
+chess_pieces_003_replace_notitle_px1152_prompt1,{2}
+chess_pieces_003_replace_notitle_px1152_prompt2,{2}
+chess_pieces_004_remove_notitle_px1152_prompt1,{16}
+chess_pieces_004_remove_notitle_px1152_prompt2,{16}
+chess_pieces_004_replace_notitle_px1152_prompt1,{8}
+chess_pieces_004_replace_notitle_px1152_prompt2,{8}
+chess_pieces_005_remove_notitle_px1152_prompt1,{16}
+chess_pieces_005_remove_notitle_px1152_prompt2,{16}
+chess_pieces_005_replace_notitle_px1152_prompt1,{2}
+chess_pieces_005_replace_notitle_px1152_prompt2,{2}
+chess_pieces_006_remove_notitle_px1152_prompt1,{16}
+chess_pieces_006_remove_notitle_px1152_prompt2,{16}
+chess_pieces_006_replace_notitle_px1152_prompt1,{1}
+chess_pieces_006_replace_notitle_px1152_prompt2,{1}
+chess_pieces_007_remove_notitle_px1152_prompt1,{16}
+chess_pieces_007_remove_notitle_px1152_prompt2,{16}
+chess_pieces_007_replace_notitle_px1152_prompt1,{1}
+chess_pieces_007_replace_notitle_px1152_prompt2,{1}
+chess_pieces_008_remove_notitle_px1152_prompt1,{16}
+chess_pieces_008_remove_notitle_px1152_prompt2,{16}
+chess_pieces_008_replace_notitle_px1152_prompt1,{1}
+chess_pieces_008_replace_notitle_px1152_prompt2,{1}
+chess_pieces_009_remove_notitle_px1152_prompt1,{16}
+chess_pieces_009_remove_notitle_px1152_prompt2,{16}
+chess_pieces_009_replace_notitle_px1152_prompt1,{2}
+chess_pieces_009_replace_notitle_px1152_prompt2,{2}
+chess_pieces_010_remove_notitle_px1152_prompt1,{16}
+chess_pieces_010_remove_notitle_px1152_prompt2,{16}
+chess_pieces_010_replace_notitle_px1152_prompt1,{2}
+chess_pieces_010_replace_notitle_px1152_prompt2,{2}
+chess_pieces_011_remove_notitle_px1152_prompt1,{16}
+chess_pieces_011_remove_notitle_px1152_prompt2,{16}
+chess_pieces_011_replace_notitle_px1152_prompt1,{2}
+chess_pieces_011_replace_notitle_px1152_prompt2,{2}
+chess_pieces_012_remove_notitle_px1152_prompt1,{16}
+chess_pieces_012_remove_notitle_px1152_prompt2,{16}
+chess_pieces_012_replace_notitle_px1152_prompt1,{2}
+chess_pieces_012_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_001_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_001_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_001_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_001_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_002_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_002_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_002_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_002_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_003_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_003_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_003_replace_notitle_px1152_prompt1,{4}
+xiangqi_pieces_003_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_004_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_004_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_004_replace_notitle_px1152_prompt1,{4}
+xiangqi_pieces_004_replace_notitle_px1152_prompt2,{4}
+xiangqi_pieces_005_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_005_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_005_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_005_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_006_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_006_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_006_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_006_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_007_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_007_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_007_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_007_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_008_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_008_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_008_replace_notitle_px1152_prompt1,{4}
+xiangqi_pieces_008_replace_notitle_px1152_prompt2,{4}
+xiangqi_pieces_009_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_009_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_009_replace_notitle_px1152_prompt1,{4}
+xiangqi_pieces_009_replace_notitle_px1152_prompt2,{4}
+xiangqi_pieces_010_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_010_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_010_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_010_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_011_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_011_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_011_replace_notitle_px1152_prompt1,{2}
+xiangqi_pieces_011_replace_notitle_px1152_prompt2,{2}
+xiangqi_pieces_012_remove_notitle_px1152_prompt1,{32}
+xiangqi_pieces_012_remove_notitle_px1152_prompt2,{32}
+xiangqi_pieces_012_replace_notitle_px1152_prompt1,{3}
+xiangqi_pieces_012_replace_notitle_px1152_prompt2,{3}
+sudoku_grid_01_row_add_first_row_notitle_px1152_Q1,{9}
+sudoku_grid_01_row_add_first_row_notitle_px1152_Q2,{9}
+sudoku_grid_02_row_add_last_row_notitle_px1152_Q1,{9}
+sudoku_grid_02_row_add_last_row_notitle_px1152_Q2,{9}
+sudoku_grid_03_col_add_first_col_notitle_px1152_Q1,{9}
+sudoku_grid_03_col_add_first_col_notitle_px1152_Q2,{9}
+sudoku_grid_04_col_add_last_col_notitle_px1152_Q1,{9}
+sudoku_grid_04_col_add_last_col_notitle_px1152_Q2,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px1152_Q1,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px1152_Q2,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px1152_Q1,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px1152_Q2,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px1152_Q1,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px1152_Q2,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px1152_Q1,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px1152_Q2,{9}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px1152_Q1,{9}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px1152_Q2,{9}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px1152_Q1,{9}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px1152_Q2,{9}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px1152_Q1,{9}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px1152_Q2,{10}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px1152_Q1,{9}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px1152_Q2,{10}
+xiangqi_grid_05_col_remove_first_col_notitle_px1152_Q1,{9}
+xiangqi_grid_05_col_remove_first_col_notitle_px1152_Q2,{11}
+xiangqi_grid_06_col_remove_last_col_notitle_px1152_Q1,{9}
+xiangqi_grid_06_col_remove_last_col_notitle_px1152_Q2,{11}
+xiangqi_grid_07_col_add_first_col_notitle_px1152_Q1,{11}
+xiangqi_grid_07_col_add_first_col_notitle_px1152_Q2,{11}
+xiangqi_grid_08_col_add_last_col_notitle_px1152_Q1,{11}
+xiangqi_grid_08_col_add_last_col_notitle_px1152_Q2,{11}
+chess_grid_01_row_remove_first_row_notitle_px1152_Q1,{8}
+chess_grid_01_row_remove_first_row_notitle_px1152_Q2,{8}
+chess_grid_02_row_remove_last_row_notitle_px1152_Q1,{8}
+chess_grid_02_row_remove_last_row_notitle_px1152_Q2,{8}
+chess_grid_03_row_add_first_row_notitle_px1152_Q1,{8}
+chess_grid_03_row_add_first_row_notitle_px1152_Q2,{8}
+chess_grid_04_row_add_last_row_notitle_px1152_Q1,{8}
+chess_grid_04_row_add_last_row_notitle_px1152_Q2,{8}
+chess_grid_05_col_remove_first_col_notitle_px1152_Q1,{8}
+chess_grid_05_col_remove_first_col_notitle_px1152_Q2,{8}
+chess_grid_06_col_remove_last_col_notitle_px1152_Q1,{8}
+chess_grid_06_col_remove_last_col_notitle_px1152_Q2,{8}
+chess_grid_07_col_add_first_col_notitle_px1152_Q1,{8}
+chess_grid_07_col_add_first_col_notitle_px1152_Q2,{8}
+chess_grid_08_col_add_last_col_notitle_px1152_Q1,{8}
+chess_grid_08_col_add_last_col_notitle_px1152_Q2,{8}
+go_grid_01_remove_row_px1152_Q1,{19}
+go_grid_01_remove_row_px1152_Q2,{19}
+go_grid_02_remove_col_px1152_Q1,{19}
+go_grid_02_remove_col_px1152_Q2,{19}
+go_grid_03_add_row_px1152_Q1,{19}
+go_grid_03_add_row_px1152_Q2,{19}
+go_grid_04_add_col_px1152_Q1,{19}
+go_grid_04_add_col_px1152_Q2,{19}
+VerticalHorizontal_001_Q1_notitle_px1152,{No}
+VerticalHorizontal_001_Q2_notitle_px1152,{No}
+VerticalHorizontal_002_Q1_notitle_px1152,{No}
+VerticalHorizontal_002_Q2_notitle_px1152,{No}
+VerticalHorizontal_003_Q1_notitle_px1152,{No}
+VerticalHorizontal_003_Q2_notitle_px1152,{No}
+VerticalHorizontal_004_Q1_notitle_px1152,{No}
+VerticalHorizontal_004_Q2_notitle_px1152,{No}
+VerticalHorizontal_005_Q1_notitle_px1152,{No}
+VerticalHorizontal_005_Q2_notitle_px1152,{No}
+VerticalHorizontal_006_Q1_notitle_px1152,{No}
+VerticalHorizontal_006_Q2_notitle_px1152,{No}
+VerticalHorizontal_007_Q1_notitle_px1152,{No}
+VerticalHorizontal_007_Q2_notitle_px1152,{No}
+VerticalHorizontal_008_Q1_notitle_px1152,{No}
+VerticalHorizontal_008_Q2_notitle_px1152,{No}
+VerticalHorizontal_009_Q1_notitle_px1152,{No}
+VerticalHorizontal_009_Q2_notitle_px1152,{No}
+VerticalHorizontal_010_Q1_notitle_px1152,{No}
+VerticalHorizontal_010_Q2_notitle_px1152,{No}
+VerticalHorizontal_011_Q1_notitle_px1152,{No}
+VerticalHorizontal_011_Q2_notitle_px1152,{No}
+VerticalHorizontal_012_Q1_notitle_px1152,{No}
+VerticalHorizontal_012_Q2_notitle_px1152,{No}
+MullerLyer_001_Q1_notitle_px1152,{Yes}
+MullerLyer_001_Q2_notitle_px1152,{Yes}
+MullerLyer_002_Q1_notitle_px1152,{Yes}
+MullerLyer_002_Q2_notitle_px1152,{Yes}
+MullerLyer_003_Q1_notitle_px1152,{Yes}
+MullerLyer_003_Q2_notitle_px1152,{Yes}
+MullerLyer_004_Q1_notitle_px1152,{Yes}
+MullerLyer_004_Q2_notitle_px1152,{Yes}
+MullerLyer_005_Q1_notitle_px1152,{Yes}
+MullerLyer_005_Q2_notitle_px1152,{Yes}
+MullerLyer_006_Q1_notitle_px1152,{Yes}
+MullerLyer_006_Q2_notitle_px1152,{Yes}
+MullerLyer_007_Q1_notitle_px1152,{Yes}
+MullerLyer_007_Q2_notitle_px1152,{Yes}
+MullerLyer_008_Q1_notitle_px1152,{Yes}
+MullerLyer_008_Q2_notitle_px1152,{Yes}
+MullerLyer_009_Q1_notitle_px1152,{Yes}
+MullerLyer_009_Q2_notitle_px1152,{Yes}
+MullerLyer_010_Q1_notitle_px1152,{Yes}
+MullerLyer_010_Q2_notitle_px1152,{Yes}
+MullerLyer_011_Q1_notitle_px1152,{Yes}
+MullerLyer_011_Q2_notitle_px1152,{Yes}
+MullerLyer_012_Q1_notitle_px1152,{Yes}
+MullerLyer_012_Q2_notitle_px1152,{Yes}
+MullerLyer_013_Q1_notitle_px1152,{Yes}
+MullerLyer_013_Q2_notitle_px1152,{Yes}
+MullerLyer_014_Q1_notitle_px1152,{Yes}
+MullerLyer_014_Q2_notitle_px1152,{Yes}
+MullerLyer_015_Q1_notitle_px1152,{Yes}
+MullerLyer_015_Q2_notitle_px1152,{Yes}
+MullerLyer_016_Q1_notitle_px1152,{Yes}
+MullerLyer_016_Q2_notitle_px1152,{Yes}
+MullerLyer_017_Q1_notitle_px1152,{Yes}
+MullerLyer_017_Q2_notitle_px1152,{Yes}
+MullerLyer_018_Q1_notitle_px1152,{Yes}
+MullerLyer_018_Q2_notitle_px1152,{Yes}
+MullerLyer_019_Q1_notitle_px1152,{Yes}
+MullerLyer_019_Q2_notitle_px1152,{Yes}
+MullerLyer_020_Q1_notitle_px1152,{Yes}
+MullerLyer_020_Q2_notitle_px1152,{Yes}
+MullerLyer_021_Q1_notitle_px1152,{Yes}
+MullerLyer_021_Q2_notitle_px1152,{Yes}
+MullerLyer_022_Q1_notitle_px1152,{Yes}
+MullerLyer_022_Q2_notitle_px1152,{Yes}
+MullerLyer_023_Q1_notitle_px1152,{Yes}
+MullerLyer_023_Q2_notitle_px1152,{Yes}
+MullerLyer_024_Q1_notitle_px1152,{No}
+MullerLyer_024_Q2_notitle_px1152,{Yes}
+Ebbinghaus_001_Q1_notitle_px1152,{Yes}
+Ebbinghaus_001_Q2_notitle_px1152,{Yes}
+Ebbinghaus_002_Q1_notitle_px1152,{Yes}
+Ebbinghaus_002_Q2_notitle_px1152,{Yes}
+Ebbinghaus_003_Q1_notitle_px1152,{Yes}
+Ebbinghaus_003_Q2_notitle_px1152,{Yes}
+Ebbinghaus_004_Q1_notitle_px1152,{Yes}
+Ebbinghaus_004_Q2_notitle_px1152,{Yes}
+Ebbinghaus_005_Q1_notitle_px1152,{Yes}
+Ebbinghaus_005_Q2_notitle_px1152,{Yes}
+Ebbinghaus_006_Q1_notitle_px1152,{Yes}
+Ebbinghaus_006_Q2_notitle_px1152,{Yes}
+Ebbinghaus_007_Q1_notitle_px1152,{Yes}
+Ebbinghaus_007_Q2_notitle_px1152,{Yes}
+Ebbinghaus_008_Q1_notitle_px1152,{Yes}
+Ebbinghaus_008_Q2_notitle_px1152,{Yes}
+Ebbinghaus_009_Q1_notitle_px1152,{Yes}
+Ebbinghaus_009_Q2_notitle_px1152,{Yes}
+Ebbinghaus_010_Q1_notitle_px1152,{Yes}
+Ebbinghaus_010_Q2_notitle_px1152,{Yes}
+Ebbinghaus_011_Q1_notitle_px1152,{Yes}
+Ebbinghaus_011_Q2_notitle_px1152,{Yes}
+Ebbinghaus_012_Q1_notitle_px1152,{Yes}
+Ebbinghaus_012_Q2_notitle_px1152,{Yes}
+Ebbinghaus_013_Q1_notitle_px1152,{Yes}
+Ebbinghaus_013_Q2_notitle_px1152,{Yes}
+Ebbinghaus_014_Q1_notitle_px1152,{Yes}
+Ebbinghaus_014_Q2_notitle_px1152,{Yes}
+Ebbinghaus_015_Q1_notitle_px1152,{Yes}
+Ebbinghaus_015_Q2_notitle_px1152,{Yes}
+Ebbinghaus_016_Q1_notitle_px1152,{Yes}
+Ebbinghaus_016_Q2_notitle_px1152,{Yes}
+Ebbinghaus_017_Q1_notitle_px1152,{Yes}
+Ebbinghaus_017_Q2_notitle_px1152,{Yes}
+Ebbinghaus_018_Q1_notitle_px1152,{Yes}
+Ebbinghaus_018_Q2_notitle_px1152,{Yes}
+Ebbinghaus_019_Q1_notitle_px1152,{Yes}
+Ebbinghaus_019_Q2_notitle_px1152,{Yes}
+Ebbinghaus_020_Q1_notitle_px1152,{Yes}
+Ebbinghaus_020_Q2_notitle_px1152,{Yes}
+Ebbinghaus_021_Q1_notitle_px1152,{Yes}
+Ebbinghaus_021_Q2_notitle_px1152,{Yes}
+Ebbinghaus_022_Q1_notitle_px1152,{Yes}
+Ebbinghaus_022_Q2_notitle_px1152,{Yes}
+Ebbinghaus_023_Q1_notitle_px1152,{Yes}
+Ebbinghaus_023_Q2_notitle_px1152,{Yes}
+Ebbinghaus_024_Q1_notitle_px1152,{Yes}
+Ebbinghaus_024_Q2_notitle_px1152,{Yes}
+Ponzo_001_Q1_notitle_px1152,{Yes}
+Ponzo_001_Q2_notitle_px1152,{Yes}
+Ponzo_002_Q1_notitle_px1152,{Yes}
+Ponzo_002_Q2_notitle_px1152,{Yes}
+Ponzo_003_Q1_notitle_px1152,{Yes}
+Ponzo_003_Q2_notitle_px1152,{Yes}
+Ponzo_004_Q1_notitle_px1152,{Yes}
+Ponzo_004_Q2_notitle_px1152,{Yes}
+Ponzo_005_Q1_notitle_px1152,{Yes}
+Ponzo_005_Q2_notitle_px1152,{Yes}
+Ponzo_006_Q1_notitle_px1152,{Yes}
+Ponzo_006_Q2_notitle_px1152,{Yes}
+Ponzo_007_Q1_notitle_px1152,{Yes}
+Ponzo_007_Q2_notitle_px1152,{Yes}
+Ponzo_008_Q1_notitle_px1152,{Yes}
+Ponzo_008_Q2_notitle_px1152,{Yes}
+Ponzo_009_Q1_notitle_px1152,{Yes}
+Ponzo_009_Q2_notitle_px1152,{Yes}
+Ponzo_010_Q1_notitle_px1152,{Yes}
+Ponzo_010_Q2_notitle_px1152,{Yes}
+Ponzo_011_Q1_notitle_px1152,{Yes}
+Ponzo_011_Q2_notitle_px1152,{No}
+Ponzo_012_Q1_notitle_px1152,{Yes}
+Ponzo_012_Q2_notitle_px1152,{Yes}
+Ponzo_013_Q1_notitle_px1152,{Yes}
+Ponzo_013_Q2_notitle_px1152,{Yes}
+Ponzo_014_Q1_notitle_px1152,{Yes}
+Ponzo_014_Q2_notitle_px1152,{Yes}
+Ponzo_015_Q1_notitle_px1152,{Yes}
+Ponzo_015_Q2_notitle_px1152,{Yes}
+Ponzo_016_Q1_notitle_px1152,{Yes}
+Ponzo_016_Q2_notitle_px1152,{Yes}
+Ponzo_017_Q1_notitle_px1152,{Yes}
+Ponzo_017_Q2_notitle_px1152,{Yes}
+Ponzo_018_Q1_notitle_px1152,{Yes}
+Ponzo_018_Q2_notitle_px1152,{Yes}
+Ponzo_019_Q1_notitle_px1152,{Yes}
+Ponzo_019_Q2_notitle_px1152,{Yes}
+Ponzo_020_Q1_notitle_px1152,{Yes}
+Ponzo_020_Q2_notitle_px1152,{Yes}
+Ponzo_021_Q1_notitle_px1152,{Yes}
+Ponzo_021_Q2_notitle_px1152,{Yes}
+Ponzo_022_Q1_notitle_px1152,{Yes}
+Ponzo_022_Q2_notitle_px1152,{Yes}
+Ponzo_023_Q1_notitle_px1152,{No}
+Ponzo_023_Q2_notitle_px1152,{No}
+Ponzo_024_Q1_notitle_px1152,{Yes}
+Ponzo_024_Q2_notitle_px1152,{Yes}
+Poggendorff_001_Q1_notitle_px1152,{No}
+Poggendorff_001_Q2_notitle_px1152,{No}
+Poggendorff_002_Q1_notitle_px1152,{No}
+Poggendorff_002_Q2_notitle_px1152,{No}
+Poggendorff_003_Q1_notitle_px1152,{No}
+Poggendorff_003_Q2_notitle_px1152,{No}
+Poggendorff_004_Q1_notitle_px1152,{No}
+Poggendorff_004_Q2_notitle_px1152,{No}
+Poggendorff_005_Q1_notitle_px1152,{No}
+Poggendorff_005_Q2_notitle_px1152,{No}
+Poggendorff_006_Q1_notitle_px1152,{No}
+Poggendorff_006_Q2_notitle_px1152,{No}
+Poggendorff_007_Q1_notitle_px1152,{No}
+Poggendorff_007_Q2_notitle_px1152,{No}
+Poggendorff_008_Q1_notitle_px1152,{No}
+Poggendorff_008_Q2_notitle_px1152,{No}
+Poggendorff_009_Q1_notitle_px1152,{No}
+Poggendorff_009_Q2_notitle_px1152,{No}
+Poggendorff_010_Q1_notitle_px1152,{No}
+Poggendorff_010_Q2_notitle_px1152,{No}
+Poggendorff_011_Q1_notitle_px1152,{No}
+Poggendorff_011_Q2_notitle_px1152,{No}
+Poggendorff_012_Q1_notitle_px1152,{No}
+Poggendorff_012_Q2_notitle_px1152,{No}
+Poggendorff_013_Q1_notitle_px1152,{No}
+Poggendorff_013_Q2_notitle_px1152,{No}
+Poggendorff_014_Q1_notitle_px1152,{No}
+Poggendorff_014_Q2_notitle_px1152,{No}
+Poggendorff_015_Q1_notitle_px1152,{No}
+Poggendorff_015_Q2_notitle_px1152,{No}
+Poggendorff_016_Q1_notitle_px1152,{No}
+Poggendorff_016_Q2_notitle_px1152,{No}
+Poggendorff_017_Q1_notitle_px1152,{No}
+Poggendorff_017_Q2_notitle_px1152,{No}
+Poggendorff_018_Q1_notitle_px1152,{No}
+Poggendorff_018_Q2_notitle_px1152,{No}
+Poggendorff_019_Q1_notitle_px1152,{No}
+Poggendorff_019_Q2_notitle_px1152,{No}
+Poggendorff_020_Q1_notitle_px1152,{No}
+Poggendorff_020_Q2_notitle_px1152,{No}
+Poggendorff_021_Q1_notitle_px1152,{No}
+Poggendorff_021_Q2_notitle_px1152,{No}
+Poggendorff_022_Q1_notitle_px1152,{No}
+Poggendorff_022_Q2_notitle_px1152,{No}
+Poggendorff_023_Q1_notitle_px1152,{No}
+Poggendorff_023_Q2_notitle_px1152,{No}
+Poggendorff_024_Q1_notitle_px1152,{No}
+Poggendorff_024_Q2_notitle_px1152,{No}
+Zollner_001_Q1_notitle_px1152,{Yes}
+Zollner_001_Q2_notitle_px1152,{Yes}
+Zollner_002_Q1_notitle_px1152,{Yes}
+Zollner_002_Q2_notitle_px1152,{Yes}
+Zollner_003_Q1_notitle_px1152,{Yes}
+Zollner_003_Q2_notitle_px1152,{Yes}
+Zollner_004_Q1_notitle_px1152,{Yes}
+Zollner_004_Q2_notitle_px1152,{Yes}
+Zollner_005_Q1_notitle_px1152,{Yes}
+Zollner_005_Q2_notitle_px1152,{Yes}
+Zollner_006_Q1_notitle_px1152,{Yes}
+Zollner_006_Q2_notitle_px1152,{Yes}
+Zollner_007_Q1_notitle_px1152,{Yes}
+Zollner_007_Q2_notitle_px1152,{Yes}
+Zollner_008_Q1_notitle_px1152,{Yes}
+Zollner_008_Q2_notitle_px1152,{Yes}
+Zollner_009_Q1_notitle_px1152,{Yes}
+Zollner_009_Q2_notitle_px1152,{Yes}
+Zollner_010_Q1_notitle_px1152,{Yes}
+Zollner_010_Q2_notitle_px1152,{Yes}
+Zollner_011_Q1_notitle_px1152,{Yes}
+Zollner_011_Q2_notitle_px1152,{Yes}
+Zollner_012_Q1_notitle_px1152,{Yes}
+Zollner_012_Q2_notitle_px1152,{Yes}
+Zollner_013_Q1_notitle_px1152,{Yes}
+Zollner_013_Q2_notitle_px1152,{Yes}
+Zollner_014_Q1_notitle_px1152,{Yes}
+Zollner_014_Q2_notitle_px1152,{Yes}
+Zollner_015_Q1_notitle_px1152,{Yes}
+Zollner_015_Q2_notitle_px1152,{Yes}
+Zollner_016_Q1_notitle_px1152,{Yes}
+Zollner_016_Q2_notitle_px1152,{Yes}
+Zollner_017_Q1_notitle_px1152,{Yes}
+Zollner_017_Q2_notitle_px1152,{Yes}
+Zollner_018_Q1_notitle_px1152,{Yes}
+Zollner_018_Q2_notitle_px1152,{Yes}
+Zollner_019_Q1_notitle_px1152,{Yes}
+Zollner_019_Q2_notitle_px1152,{Yes}
+Zollner_020_Q1_notitle_px1152,{Yes}
+Zollner_020_Q2_notitle_px1152,{Yes}
+Zollner_021_Q1_notitle_px1152,{Yes}
+Zollner_021_Q2_notitle_px1152,{Yes}
+Zollner_022_Q1_notitle_px1152,{Yes}
+Zollner_022_Q2_notitle_px1152,{Yes}
+Zollner_023_Q1_notitle_px1152,{No}
+Zollner_023_Q2_notitle_px1152,{No}
+Zollner_024_Q1_notitle_px1152,{Yes}
+Zollner_024_Q2_notitle_px1152,{Yes}
+dice_001_remove_notitle_px1152_prompt1,{2}
+dice_001_remove_notitle_px1152_prompt2,{2}
+dice_001_replace_notitle_px1152_prompt1,"Looking at the grid provided:
+
+- The rows are labeled 1 through 6 on the left side.
+- The columns are labeled A through F at the bottom.
+- We need to find the cell at position C3, which means row 3, column C.
+
+Looking at row 3 (the third row from the top), and column C (the third column from the left):
+
+- Cell A3 has 1 circle.
+- Cell B3 has 2 circles.
+- Cell C3 has 3 circles (a star symbol and two circles, but the star is also a symbol with points, and in the context of the question asking for ""circles"", we should count the circular shapes. However, looking at the image, cell C3 contains a star (which is not a circle) and two circles. But the question specifically asks for ""circles"", so we count only the circular shapes.
+
+Actually, re-examining the image: in cell C3, there is a star symbol (which is not a circle) and two circles. But the question is asking for ""circles"", so we should count only the circular shapes.
+
+Wait, let me count again. In cell C3, there is a star (which is not a circle) and two circles. So there are 2 circles in cell C3.
+
+But looking at the image again, the star is made of 5 points, and there are two circles. So total circles = 2.
+
+{2}"
+dice_001_replace_notitle_px1152_prompt2,{3}
+dice_002_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell E5.
+
+- The rows are labeled 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+
+So, E5 is the cell in row 5, column E.
+
+Looking at row 5, the cells are:
+- A5: 1 circle
+- B5: 2 circles
+- C5: 3 circles
+- D5: 4 circles
+- E5: 5 circles
+- F5: 6 circles
+- G5: 7 circles
+
+Cell E5 has 5 circles.
+
+{5}"
+dice_002_remove_notitle_px1152_prompt2,{4}
+dice_002_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell E5.
+
+- The rows are labeled 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+
+So, E5 is the cell in row 5, column E.
+
+Looking at row 5, column E (which is the 5th column from the left, counting A=1, B=2, C=3, D=4, E=5):
+
+- The cell in row 5, column E has 4 black dots (circles) inside it.
+
+{4}"
+dice_002_replace_notitle_px1152_prompt2,{5}
+dice_003_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are labeled 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+- So, row 4 corresponds to the 4th row from the top.
+- Column D corresponds to the 4th column from the left (A, B, C, D).
+
+Looking at row 4, which is the fourth row from the top, and finding the 4th cell from the left (column D), I see a grid with 4 circles arranged in a square pattern (2x2).
+
+Therefore, there are 4 circles in cell D4.
+
+{4}"
+dice_003_remove_notitle_px1152_prompt2,{2}
+dice_003_replace_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the cell labeled ""D4"" and count the number of circles inside it.
+
+- The rows are labeled 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+- Cell ""D4"" is in row 4, column D.
+
+Looking at row 4 (the fourth row from the top), I can see the cells for columns A through H:
+
+- A4: one circle
+- B4: two circles
+- C4: three circles
+- D4: four circles (two in the top row, two in the bottom row)
+- E4: four circles (in a 2x2 grid)
+- F4: three circles (diagonal from top-left to bottom-right)
+- G4: two circles (one in the top row, one in the bottom row)
+- H4: one circle
+
+Therefore, cell D4 contains 4 circles.
+
+{4}"
+dice_003_replace_notitle_px1152_prompt2,{4}
+dice_004_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell F5.
+
+- The rows are labeled 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- So, F5 is the cell in row 5, column F.
+
+Looking at row 5 (the fifth row from the top), and column F (the sixth column from the left, since A=1, B=2, C=3, D=4, E=5, F=6).
+
+In row 5, column F, I see a grid with 5 black dots arranged in a cross pattern: one in the center, and one in each of the four cardinal directions (up, down, left, right).
+
+Therefore, there are 5 circles in cell F5.
+
+{5}"
+dice_004_remove_notitle_px1152_prompt2,{5}
+dice_004_replace_notitle_px1152_prompt1,"Looking at the image, I need to find cell F5.
+
+- The columns are labeled A through I at the bottom.
+- The rows are labeled 1 through 9 on the left.
+
+So, F5 is the cell in column F (6th column from the left) and row 5 (5th row from the top).
+
+Looking at row 5, which is the fifth row of cells, and column F, which is the sixth column of cells in that row.
+
+In cell F5, I can see there are 5 black dots (circles).
+
+{5}"
+dice_004_replace_notitle_px1152_prompt2,{5}
+dice_005_remove_notitle_px1152_prompt1,"To determine the number of circles in cell G4, we need to locate the correct row and column in the grid.
+
+- The rows are numbered vertically on the left from 1 to 10.
+- The columns are labeled horizontally at the bottom with letters A to J.
+
+So, cell G4 means:
+- Row 4 (the 4th row from the top)
+- Column G (the 7th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7)
+
+Now, let's look at row 4. The fourth row of cells is:
+
+[Cell A4, B4, C4, D4, E4, F4, G4, H4, I4, J4]
+
+Looking at the image, in row 4, cell G4 (the 7th cell in that row) contains **three** black dots (circles).
+
+We can verify this by counting the dots in that specific cell.
+
+Therefore, the number of circles in cell G4 is 3.
+
+{3}"
+dice_005_remove_notitle_px1152_prompt2,{6}
+dice_005_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 through 10 on the left side.
+- The columns are labeled A through J at the bottom.
+
+So, G4 is the cell in row 4, column G.
+
+Looking at row 4, which is the 4th row from the top, and column G, which is the 7th column from the left (since A=1, B=2, C=3, D=4, E=5, F=6, G=7).
+
+In row 4, column G, the cell contains a pattern of dots. Counting them, I see there are 6 black circles in that cell.
+
+{6}"
+dice_005_replace_notitle_px1152_prompt2,{6}
+dice_006_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, row 7 is the 7th row from the top.
+Column D is the 4th column from the left (A=1, B=2, C=3, D=4).
+
+Looking at row 7, which is the 7th row from the top, and column D, which is the 4th column from the left, I find the cell at the intersection.
+
+In that cell, there are 4 dots arranged in a square pattern (two dots on top, two dots on bottom, forming a 2x2 square).
+
+{4}"
+dice_006_remove_notitle_px1152_prompt2,{4}
+dice_006_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 through 11 on the left side.
+- The columns are labeled A through K at the bottom.
+
+So, row 7 is the 7th row from the top.
+Column D is the 4th column from the left (A=1, B=2, C=3, D=4).
+
+Looking at row 7, column D, I see a grid cell with 5 dots arranged in a cross pattern (one in the center and one in each of the four cardinal directions).
+
+Therefore, there are 5 circles in cell D7.
+
+{5}"
+dice_006_replace_notitle_px1152_prompt2,{5}
+dice_007_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+
+So, row 6, column D.
+
+Looking at row 6, which is the 6th row from the top:
+
+- Cell A6 has 1 dot.
+- Cell B6 has 2 dots.
+- Cell C6 has 3 dots.
+- Cell D6 has 4 dots.
+
+Therefore, there are 4 circles in cell D6.
+
+{4}"
+dice_007_remove_notitle_px1152_prompt2,{2}
+dice_007_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+
+So, row 6, column D.
+
+Looking at row 6, which is the 6th row from the top, and column D, which is the 4th column from the left (A=1, B=2, C=3, D=4).
+
+In row 6, column D, the cell contains 4 dots (circles).
+
+{4}"
+dice_007_replace_notitle_px1152_prompt2,{5}
+dice_008_remove_notitle_px1152_prompt1,{2}
+dice_008_remove_notitle_px1152_prompt2,{3}
+dice_008_replace_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of circles in cell D4.
+
+The grid is organized with rows labeled 1 through 6 on the left side, and columns labeled A through F at the bottom.
+
+- Row 4 corresponds to the fourth row of cells from the top.
+- Column D corresponds to the fourth column from the left (A, B, C, D, E, F).
+
+So, I need to look at the cell at the intersection of row 4 and column D.
+
+Looking at row 4, the cells are:
+- A4: one circle
+- B4: two circles
+- C4: three circles
+- D4: four circles (including the black square which is not a circle)
+- E4: one circle
+- F4: one circle
+
+Wait, let me re-examine the image. In cell D4, there is a black square in the bottom right corner, and three circles. The black square is not a circle. So, there are three circles in cell D4.
+
+{3}"
+dice_008_replace_notitle_px1152_prompt2,{3}
+dice_009_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are labeled 1 through 7 on the left.
+- The columns are labeled A through G at the bottom.
+
+So, cell D4 is in row 4, column D.
+
+Looking at row 4, which is the fourth row from the top, and column D, which is the fourth column from the left (A, B, C, D).
+
+In row 4, the cells are:
+- A4: 1 circle
+- B4: 2 circles
+- C4: 3 circles
+- D4: 4 circles
+- E4: 5 circles
+- F4: 6 circles
+- G4: 7 circles
+
+Therefore, cell D4 contains 4 circles.
+
+{4}"
+dice_009_remove_notitle_px1152_prompt2,{4}
+dice_009_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are labeled 1 through 7 on the left.
+- The columns are labeled A through G at the bottom.
+
+So, D4 is the cell in row 4, column D.
+
+Looking at row 4, which is the fourth row from the top, and column D, which is the fourth column from the left (A, B, C, D).
+
+In cell D4, I see a pattern of dots. Counting them, there are 4 black circles arranged in a square pattern (one in each corner).
+
+Therefore, there are 4 circles in cell D4.
+
+{4}"
+dice_009_replace_notitle_px1152_prompt2,{4}
+dice_010_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are labeled 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+- Cell E4 means row 4, column E.
+
+Looking at row 4 (the fourth row from the top), I can see the cells for columns A, B, C, D, E, F, G, H.
+
+In cell E4, which is the fifth cell in row 4 (since A=1st, B=2nd, C=3rd, D=4th, E=5th), I can count the black dots.
+
+In cell E4, there are 4 black dots arranged in a square pattern (one in each corner).
+
+Therefore, there are 4 circles in cell E4.
+
+{4}"
+dice_010_remove_notitle_px1152_prompt2,{4}
+dice_010_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are labeled 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+- So, E4 is the cell in row 4, column E.
+
+Looking at row 4, which is the fourth row from the top, and column E, which is the fifth column from the left (since A=1, B=2, C=3, D=4, E=5).
+
+In row 4, column E, I see a grid with 4 black dots arranged in a 2x2 square.
+
+Therefore, there are 4 circles in cell E4.
+
+{4}"
+dice_010_replace_notitle_px1152_prompt2,{4}
+dice_011_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell F6.
+
+- The rows are labeled 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- So, F6 is the cell in row 6, column F.
+
+Looking at row 6, which is the 6th row from the top, and column F, which is the 6th column from the left (A=1, B=2, C=3, D=4, E=5, F=6).
+
+In row 6, column F, I see a grid with 5 black dots arranged in a pattern: one at the top, one in the middle, and three in a diagonal from top-left to bottom-right.
+
+Counting them: 1, 2, 3, 4, 5.
+
+{5}"
+dice_011_remove_notitle_px1152_prompt2,{5}
+dice_011_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell F6.
+
+- The rows are labeled 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- So, F6 is the cell in row 6, column F.
+
+Looking at row 6, which is the row with the number 6 in bold script on the left, and column F, which is the 6th column from the left (A, B, C, D, E, F, G, H, I).
+
+In cell F6, I can see a grid with 3 rows and 3 columns of dots (circles). All 9 positions in this 3x3 grid are filled with circles.
+
+Therefore, there are 9 circles in cell F6.
+
+{9}"
+dice_011_replace_notitle_px1152_prompt2,{5}
+dice_012_remove_notitle_px1152_prompt1,"To determine the number of circles in cell D4, we need to locate the correct row and column in the grid.
+
+- The rows are labeled on the left side with numbers from 1 to 10.
+- The columns are labeled at the bottom with letters from A to J.
+
+Cell D4 means:
+- Row 4 (the 4th row from the top)
+- Column D (the 4th column from the left, since A=1, B=2, C=3, D=4)
+
+Now, let's look at row 4. The fourth row from the top corresponds to the label ""4"" on the left.
+
+Within row 4, we count the circles in each cell from left to right:
+- Column A (first cell): 1 circle
+- Column B (second cell): 2 circles
+- Column C (third cell): 3 circles
+- Column D (fourth cell): This is the cell we are interested in. Looking at the image, in row 4, column D, there are 4 circles arranged in a square pattern.
+- Column E: 4 circles
+- Column F: 4 circles
+- Column G: 4 circles
+- Column H: 4 circles
+- Column I: 4 circles
+- Column J: 4 circles
+
+So, in cell D4, there are 4 circles.
+
+{4}"
+dice_012_remove_notitle_px1152_prompt2,{4}
+dice_012_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are numbered 1 through 10 on the left side.
+- The columns are labeled A through J at the bottom.
+
+So, D4 is the cell in row 4, column D.
+
+Looking at row 4 (the 4th row from the top), and column D (the 4th column from the left, since A=1st, B=2nd, C=3rd, D=4th):
+
+In row 4, column D, the cell contains 4 black dots (circles).
+
+{4}"
+dice_012_replace_notitle_px1152_prompt2,{5}
+dice_013_remove_notitle_px1152_prompt1,"To determine the number of circles in cell H6, we need to locate the correct row and column in the grid.
+
+- The rows are labeled on the left with numbers from 1 to 11.
+- The columns are labeled at the bottom with letters from A to K.
+
+Cell H6 means:
+- Row 6 (the 6th row from the top)
+- Column H (the 8th column from the left, since A=1, B=2, ..., H=8)
+
+Now, let's look at row 6. The row is:
+
+Row 6: [ . ] [ . ] [ . ] [ . ] [ . ] [ . ] [ . ] [ . ] [ . ] [ . ] [ . ]
+
+Looking at the 8th column (H), which is the 8th cell in row 6, we see it contains 4 circles arranged in a square pattern (like a 2x2 grid).
+
+Therefore, there are 4 circles in cell H6.
+
+{4}"
+dice_013_remove_notitle_px1152_prompt2,{6}
+dice_013_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find the cell at row 6 and column H.
+
+- The rows are numbered 1 through 11 on the left side.
+- The columns are labeled A through K at the bottom.
+
+So, I need to go to row 6 (the 6th row from the top) and column H (the 8th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8).
+
+Looking at row 6, which is the 6th row of cells, and column H, which is the 8th cell in that row.
+
+The cell at row 6, column H contains a grid with 5 dots.
+
+{5}"
+dice_013_replace_notitle_px1152_prompt2,{6}
+dice_014_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D8.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+
+So, row 8, column D.
+
+Looking at row 8, which is the 8th row from the top:
+
+- Column A (first column): 1 dot
+- Column B (second column): 2 dots
+- Column C (third column): 3 dots
+- Column D (fourth column): 4 dots
+- Column E (fifth column): 5 dots
+- Column F (sixth column): 6 dots
+- Column G (seventh column): 7 dots
+- Column H (eighth column): 8 dots
+- Column I (ninth column): 9 dots
+- Column J (tenth column): 10 dots
+- Column K (eleventh column): 11 dots
+- Column L (twelfth column): 12 dots
+
+In row 8, column D, there are 4 dots.
+
+{4}"
+dice_014_remove_notitle_px1152_prompt2,{2}
+dice_014_replace_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D8.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+- So, row 8, column D.
+
+Looking at row 8, which is the 8th row from the top, and column D, which is the 4th column from the left (A=1, B=2, C=3, D=4).
+
+In row 8, column D, the cell contains 4 dots (circles).
+
+{4}"
+dice_014_replace_notitle_px1152_prompt2,{4}
+tally_001_remove_notitle_px1152_prompt1,{3}
+tally_001_remove_notitle_px1152_prompt2,{3}
+tally_001_add_notitle_px1152_prompt1,{4}
+tally_001_add_notitle_px1152_prompt2,{4}
+tally_002_remove_notitle_px1152_prompt1,"Looking at the grid provided:
+
+- The rows are numbered 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+- We need to find the number of lines in cell E5.
+
+Cell E5 is located at row 5, column E.
+
+Looking at row 5:
+- Column A (E5's column is E, so we look at the 5th row, 5th column)
+- The cells in row 5 are: A5 has 1 line, B5 has 2 lines, C5 has 3 lines, D5 has 4 lines, E5 has 2 lines, F5 has 2 lines, G5 has 1 line.
+
+Therefore, cell E5 contains 2 lines.
+
+{2}"
+tally_002_remove_notitle_px1152_prompt2,{3}
+tally_002_add_notitle_px1152_prompt1,"Looking at the grid, I need to find the cell at row 5 and column E.
+
+- The rows are numbered 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+
+So, I need to go to row 5 (the fifth row from the top) and column E (the fifth column from the left, since A=1st, B=2nd, C=3rd, D=4th, E=5th).
+
+Looking at row 5, the cells are:
+- A5: one vertical line
+- B5: two vertical lines
+- C5: three vertical lines
+- D5: four vertical lines
+- E5: five vertical lines
+- F5: two vertical lines
+- G5: one vertical line
+
+Therefore, cell E5 contains five lines.
+
+{5}"
+tally_002_add_notitle_px1152_prompt2,{5}
+tally_003_remove_notitle_px1152_prompt1,{4}
+tally_003_remove_notitle_px1152_prompt2,{4}
+tally_003_add_notitle_px1152_prompt1,{4}
+tally_003_add_notitle_px1152_prompt2,{4}
+tally_004_remove_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of lines in cell F5.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- I need to locate row 5 and column F.
+
+Row 5 is the 5th row from the top.
+Column F is the 6th column from the left (A=1, B=2, C=3, D=4, E=5, F=6).
+
+Looking at the cell at the intersection of row 5 and column F, I see a pattern of vertical lines. Counting them, there are 5 vertical lines in that cell.
+
+{5}"
+tally_004_remove_notitle_px1152_prompt2,{4}
+tally_004_add_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of lines in cell F5.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- Cell F5 is located at row 5, column F.
+
+Looking at row 5, column F (which is the 6th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6), I can see the cell contains the Roman numeral ""N"".
+
+The Roman numeral ""N"" is typically represented by two vertical lines, one on the left and one on the right, with a diagonal line connecting them from top to bottom, forming an ""N"" shape.
+
+In this grid, the ""N"" is drawn with two vertical lines and one diagonal line, which makes a total of 3 lines.
+
+Therefore, the number of lines in cell F5 is 3.
+
+{3}"
+tally_004_add_notitle_px1152_prompt2,{4}
+tally_005_remove_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of lines in cell G4.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+- Cell G4 is located at row 4, column G.
+
+Looking at row 4, I can see the contents of each cell from left to right (columns A to J):
+
+- A4: one vertical line
+- B4: two vertical lines
+- C4: three vertical lines
+- D4: four vertical lines
+- E4: an 'N' shape (which consists of two diagonal lines crossing)
+- F4: an 'N' shape (same as E4)
+- G4: five vertical lines
+- H4: three vertical lines
+- I4: two vertical lines
+- J4: one vertical line
+
+Therefore, cell G4 contains five vertical lines.
+
+{5}"
+tally_005_remove_notitle_px1152_prompt2,{4}
+tally_005_add_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the cell at row 4 and column G.
+
+- The rows are numbered 1 through 10 on the left side.
+- The columns are labeled A through J at the bottom.
+
+So, I need to find the cell in row 4, column G.
+
+Looking at row 4 (the 4th row from the top), and column G (the 7th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7).
+
+In row 4, column G, the cell contains a pattern of three vertical lines.
+
+Therefore, there are 3 lines in cell G4.
+
+{3}"
+tally_005_add_notitle_px1152_prompt2,{5}
+tally_006_remove_notitle_px1152_prompt1,{4}
+tally_006_remove_notitle_px1152_prompt2,{4}
+tally_006_add_notitle_px1152_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+- So, row 7, column D.
+
+Looking at row 7, I can see the cells for columns A through K.
+
+In row 7, column D, the cell contains four vertical lines.
+
+Therefore, the number of lines in cell D7 is 4.
+
+{4}"
+tally_006_add_notitle_px1152_prompt2,{4}
+tally_007_remove_notitle_px1152_prompt1,{4}
+tally_007_remove_notitle_px1152_prompt2,{4}
+tally_007_add_notitle_px1152_prompt1,{4}
+tally_007_add_notitle_px1152_prompt2,{4}
+tally_008_remove_notitle_px1152_prompt1,{4}
+tally_008_remove_notitle_px1152_prompt2,{4}
+tally_008_add_notitle_px1152_prompt1,{4}
+tally_008_add_notitle_px1152_prompt2,{4}
+tally_009_remove_notitle_px1152_prompt1,{4}
+tally_009_remove_notitle_px1152_prompt2,{4}
+tally_009_add_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of lines in cell D4.
+
+- The rows are numbered 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+- I need to locate row 4 and column D.
+
+Row 4 is the fourth row from the top. Column D is the fourth column from the left (since A is 1st, B is 2nd, C is 3rd, D is 4th).
+
+Looking at cell D4, I can see that it contains four vertical lines.
+
+Therefore, the number of lines in cell D4 is 4.
+
+{4}"
+tally_009_add_notitle_px1152_prompt2,{4}
+tally_010_remove_notitle_px1152_prompt1,{4}
+tally_010_remove_notitle_px1152_prompt2,{4}
+tally_010_add_notitle_px1152_prompt1,"Looking at the grid provided:
+
+- The rows are numbered 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+- We need to find the cell at row 4 and column E.
+
+Locating row 4 (the 4th row from the top) and column E (the 5th column from the left, since A=1, B=2, C=3, D=4, E=5):
+
+In row 4, the cells are:
+- A4: one line
+- B4: two lines
+- C4: three lines
+- D4: four lines
+- E4: **five lines** (as shown in the image, there are five vertical lines)
+- F4: three lines
+- G4: two lines
+- H4: one line
+
+Therefore, there are 5 lines in cell E4.
+
+{5}"
+tally_010_add_notitle_px1152_prompt2,{5}
+tally_011_remove_notitle_px1152_prompt1,"Looking at the grid provided:
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- We need to find the number of lines in cell F6.
+
+Cell F6 is located at row 6, column F.
+
+Looking at row 6, column F (the 6th row, 6th column from the left):
+
+- The cell in row 6, column F contains four vertical lines.
+
+Therefore, the number of lines in cell F6 is 4.
+
+{4}"
+tally_011_remove_notitle_px1152_prompt2,{4}
+tally_011_add_notitle_px1152_prompt1,"Looking at the grid provided, I need to find the number of lines in cell F6.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+- Cell F6 is located at row 6, column F.
+
+Looking at row 6, column F (which is the 6th row and 6th column from the left, since F is the 6th letter):
+
+In row 6, the cells are:
+- A6: one vertical line
+- B6: two vertical lines
+- C6: three vertical lines
+- D6: four vertical lines
+- E6: an ""N"" shape (which appears to be two diagonal lines crossing, but looking at the pattern, it's likely meant to be two vertical lines with a diagonal, but in this context, it's probably just two vertical lines that are crossed by a diagonal, but the count is for lines, so we count each stroke)
+- F6: five vertical lines (this is what I see in the image)
+- G6: three vertical lines
+- H6: two vertical lines
+- I6: one vertical line
+
+Wait, let me re-examine the image more carefully.
+
+Looking at row 6, column F (F is the 6th column from A):
+
+In row 6, column F, I see five vertical lines.
+
+Therefore, the number of lines in cell F6 is 5.
+
+{5}"
+tally_011_add_notitle_px1152_prompt2,{5}
+tally_012_remove_notitle_px1152_prompt1,{4}
+tally_012_remove_notitle_px1152_prompt2,{4}
+tally_012_add_notitle_px1152_prompt1,"Looking at the grid, I need to find the cell at row 4 and column D.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+
+So, I need to find the cell in row 4, column D.
+
+Looking at row 4 (the 4th row from the top), and moving across to column D (the 4th column from the left, since A=1, B=2, C=3, D=4):
+
+In row 4, column D, the cell contains four vertical lines.
+
+Therefore, there are 4 lines in cell D4.
+
+{4}"
+tally_012_add_notitle_px1152_prompt2,{4}
+tally_013_remove_notitle_px1152_prompt1,"Looking at the grid, I need to find cell H6.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, row 6, column H.
+
+Looking at row 6, I can see the cells from left to right:
+
+- A6: one vertical line
+- B6: two vertical lines
+- C6: three vertical lines
+- D6: four vertical lines
+- E6: an ""N"" (which looks like two diagonal lines crossing a vertical line, but in this context, it's likely just two diagonal lines)
+- F6: an ""N"" (same as above)
+- G6: an ""N"" (same as above)
+- H6: four vertical lines
+- I6: three vertical lines
+- J6: two vertical lines
+- K6: one vertical line
+
+The question asks for the number of lines in cell H6.
+
+Looking at the image, cell H6 clearly contains four vertical lines.
+
+{4}"
+tally_013_remove_notitle_px1152_prompt2,{4}
+tally_013_add_notitle_px1152_prompt1,"Looking at the grid, I need to find the cell at row 6 and column H.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, I need to go to row 6 (the 6th row from the top) and column H (the 8th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8).
+
+Looking at row 6, the cells are:
+- A6: one vertical line
+- B6: two vertical lines
+- C6: three vertical lines
+- D6: four vertical lines
+- E6: an 'N' (which looks like two diagonal lines crossing)
+- F6: an 'N' with a vertical line (looks like three lines)
+- G6: an 'N' (looks like two diagonal lines)
+- H6: four vertical lines (since it's the 8th column, and the pattern repeats every 4 columns in the first 4 columns, and then changes)
+- I6: three vertical lines
+- J6: two vertical lines
+- K6: one vertical line
+
+Wait, let me re-examine the pattern. Looking at the entire grid, I see a repeating pattern every 4 columns for the first 4 rows.
+
+Actually, looking at row 1:
+- A1: 1 line
+- B1: 2 lines
+- C1: 3 lines
+- D1: 4 lines
+- E1: 'N' (which is 2 lines)
+- F1: 'N' with a vertical line (3 lines)
+- G1: 'N' (2 lines)
+- H1: 4 lines
+- I1: 3 lines
+- J1: 2 lines
+- K1: 1 line
+
+Row 2 is identical to row 1.
+
+Row 3 is identical to row 1.
+
+Row 4 is identical to row 1.
+
+Row 5 is identical to row 1.
+
+Row 6 is identical to row 1.
+
+Row 7 is identical to row 1.
+
+Row 8 is identical to row 1.
+
+Row 9 is identical to row 1.
+
+Row 10 is identical to row 1.
+
+Row 11 is identical to row 1.
+
+So"
+tally_013_add_notitle_px1152_prompt2,{4}
+tally_014_remove_notitle_px1152_prompt1,{4}
+tally_014_remove_notitle_px1152_prompt2,{4}
+tally_014_add_notitle_px1152_prompt1,{4}
+tally_014_add_notitle_px1152_prompt2,{4}
+animal_001_horse_notitle_Q1_px768,{4}
+animal_001_horse_notitle_Q2_px768,{4}
+animal_002_zebra_notitle_Q1_px768,{4}
+animal_002_zebra_notitle_Q2_px768,{4}
+animal_003_donkey_notitle_Q1_px768,{4}
+animal_003_donkey_notitle_Q2_px768,{4}
+animal_004_mule_notitle_Q1_px768,{4}
+animal_004_mule_notitle_Q2_px768,{4}
+animal_005_cow_notitle_Q1_px768,{4}
+animal_005_cow_notitle_Q2_px768,{4}
+animal_006_buffalo_notitle_Q1_px768,{4}
+animal_006_buffalo_notitle_Q2_px768,{4}
+animal_007_yak_notitle_Q1_px768,{4}
+animal_007_yak_notitle_Q2_px768,{4}
+animal_008_waterbuffalo_notitle_Q1_px768,{4}
+animal_008_waterbuffalo_notitle_Q2_px768,{4}
+animal_009_deer_notitle_Q1_px768,{4}
+animal_009_deer_notitle_Q2_px768,{4}
+animal_0010_elk_notitle_Q1_px768,{4}
+animal_0010_elk_notitle_Q2_px768,{4}
+animal_011_moose_notitle_Q1_px768,{4}
+animal_011_moose_notitle_Q2_px768,{4}
+animal_012_reindeer_notitle_Q1_px768,{4}
+animal_012_reindeer_notitle_Q2_px768,{4}
+animal_013_caribou_notitle_Q1_px768,{4}
+animal_013_caribou_notitle_Q2_px768,{4}
+animal_014_gazelle_notitle_Q1_px768,{4}
+animal_014_gazelle_notitle_Q2_px768,{4}
+animal_015_giraffe_notitle_Q1_px768,{4}
+animal_015_giraffe_notitle_Q2_px768,{4}
+animal_016_camel_notitle_Q1_px768,{4}
+animal_016_camel_notitle_Q2_px768,{4}
+animal_017_dromedarycamel_notitle_Q1_px768,{4}
+animal_017_dromedarycamel_notitle_Q2_px768,{4}
+animal_018_bactriancamel_notitle_Q1_px768,{4}
+animal_018_bactriancamel_notitle_Q2_px768,{4}
+animal_019_llama_notitle_Q1_px768,{4}
+animal_019_llama_notitle_Q2_px768,{4}
+animal_020_alpaca_notitle_Q1_px768,{4}
+animal_020_alpaca_notitle_Q2_px768,{4}
+animal_021_goat_notitle_Q1_px768,{4}
+animal_021_goat_notitle_Q2_px768,{4}
+animal_022_ibex_notitle_Q1_px768,{4}
+animal_022_ibex_notitle_Q2_px768,{4}
+animal_023_mountaingoat_notitle_Q1_px768,{4}
+animal_023_mountaingoat_notitle_Q2_px768,{4}
+animal_024_pronghorn_notitle_Q1_px768,{4}
+animal_024_pronghorn_notitle_Q2_px768,{4}
+animal_025_bighornsheep_notitle_Q1_px768,{4}
+animal_025_bighornsheep_notitle_Q2_px768,{4}
+animal_026_wildboar_notitle_Q1_px768,{4}
+animal_026_wildboar_notitle_Q2_px768,{4}
+animal_027_pig_notitle_Q1_px768,{4}
+animal_027_pig_notitle_Q2_px768,{4}
+animal_028_warthog_notitle_Q1_px768,{4}
+animal_028_warthog_notitle_Q2_px768,{4}
+animal_029_coyote_notitle_Q1_px768,{4}
+animal_029_coyote_notitle_Q2_px768,{4}
+animal_030_lynx_notitle_Q1_px768,{4}
+animal_030_lynx_notitle_Q2_px768,{4}
+animal_031_bobcat_notitle_Q1_px768,{4}
+animal_031_bobcat_notitle_Q2_px768,{4}
+animal_032_leopard_notitle_Q1_px768,{4}
+animal_032_leopard_notitle_Q2_px768,{4}
+animal_033_tiger_notitle_Q1_px768,{4}
+animal_033_tiger_notitle_Q2_px768,{4}
+animal_034_lion_notitle_Q1_px768,{4}
+animal_034_lion_notitle_Q2_px768,{4}
+animal_035_jaguar_notitle_Q1_px768,{4}
+animal_035_jaguar_notitle_Q2_px768,{4}
+animal_036_puma_notitle_Q1_px768,{4}
+animal_036_puma_notitle_Q2_px768,{4}
+animal_037_ocelot_notitle_Q1_px768,{4}
+animal_037_ocelot_notitle_Q2_px768,{4}
+animal_038_caracal_notitle_Q1_px768,{4}
+animal_038_caracal_notitle_Q2_px768,{4}
+animal_039_hyena_notitle_Q1_px768,{4}
+animal_039_hyena_notitle_Q2_px768,{4}
+animal_040_rabbit_notitle_Q1_px768,{4}
+animal_040_rabbit_notitle_Q2_px768,{4}
+animal_041_impala_notitle_Q1_px768,{4}
+animal_041_impala_notitle_Q2_px768,{4}
+animal_042_springbok_notitle_Q1_px768,{4}
+animal_042_springbok_notitle_Q2_px768,{4}
+animal_043_kudu_notitle_Q1_px768,{4}
+animal_043_kudu_notitle_Q2_px768,{4}
+animal_044_eland_notitle_Q1_px768,{4}
+animal_044_eland_notitle_Q2_px768,{4}
+animal_045_wildebeest_notitle_Q1_px768,{4}
+animal_045_wildebeest_notitle_Q2_px768,{4}
+animal_046_okapi_notitle_Q1_px768,{4}
+animal_046_okapi_notitle_Q2_px768,{4}
+animal_047_hippopotamus_notitle_Q1_px768,{4}
+animal_047_hippopotamus_notitle_Q2_px768,{4}
+animal_048_africanelephant_notitle_Q1_px768,{4}
+animal_048_africanelephant_notitle_Q2_px768,{4}
+animal_049_asianelephant_notitle_Q1_px768,{4}
+animal_049_asianelephant_notitle_Q2_px768,{4}
+animal_050_indianrhinoceros_notitle_Q1_px768,{4}
+animal_050_indianrhinoceros_notitle_Q2_px768,{4}
+animal_051_gnu_notitle_Q1_px768,{4}
+animal_051_gnu_notitle_Q2_px768,{4}
+animal_052_manedwolf_notitle_Q1_px768,{4}
+animal_052_manedwolf_notitle_Q2_px768,{4}
+animal_053_arcticfox_notitle_Q1_px768,{4}
+animal_053_arcticfox_notitle_Q2_px768,{4}
+animal_054_redfox_notitle_Q1_px768,{4}
+animal_054_redfox_notitle_Q2_px768,{4}
+animal_055_fennecfox_notitle_Q1_px768,{4}
+animal_055_fennecfox_notitle_Q2_px768,{4}
+animal_056_redwolf_notitle_Q1_px768,{4}
+animal_056_redwolf_notitle_Q2_px768,{4}
+animal_057_domesticdog_notitle_Q1_px768,{4}
+animal_057_domesticdog_notitle_Q2_px768,{4}
+animal_058_domesticcat_notitle_Q1_px768,{4}
+animal_058_domesticcat_notitle_Q2_px768,{4}
+animal_059_africanwilddog_notitle_Q1_px768,{4}
+animal_059_africanwilddog_notitle_Q2_px768,{4}
+animal_060_dingo_notitle_Q1_px768,{4}
+animal_060_dingo_notitle_Q2_px768,{4}
+animal_061_jackal_notitle_Q1_px768,{4}
+animal_061_jackal_notitle_Q2_px768,{4}
+animal_062_ostrich_notitle_Q1_px768,{2}
+animal_062_ostrich_notitle_Q2_px768,{2}
+animal_063_emu_notitle_Q1_px768,{2}
+animal_063_emu_notitle_Q2_px768,{2}
+animal_064_rhea_notitle_Q1_px768,{2}
+animal_064_rhea_notitle_Q2_px768,{2}
+animal_065_cassowary_notitle_Q1_px768,{2}
+animal_065_cassowary_notitle_Q2_px768,{2}
+animal_066_heron_notitle_Q1_px768,{2}
+animal_066_heron_notitle_Q2_px768,{2}
+animal_067_stork_notitle_Q1_px768,{2}
+animal_067_stork_notitle_Q2_px768,{2}
+animal_068_crane_notitle_Q1_px768,{2}
+animal_068_crane_notitle_Q2_px768,{2}
+animal_069_egret_notitle_Q1_px768,{2}
+animal_069_egret_notitle_Q2_px768,{2}
+animal_070_ibis_notitle_Q1_px768,{2}
+animal_070_ibis_notitle_Q2_px768,{2}
+animal_071_spoonbill_notitle_Q1_px768,{2}
+animal_071_spoonbill_notitle_Q2_px768,{2}
+animal_072_turkey_notitle_Q1_px768,{2}
+animal_072_turkey_notitle_Q2_px768,{2}
+animal_073_chicken_notitle_Q1_px768,{2}
+animal_073_chicken_notitle_Q2_px768,{3}
+animal_074_rooster_notitle_Q1_px768,{2}
+animal_074_rooster_notitle_Q2_px768,{2}
+animal_075_duck_notitle_Q1_px768,{2}
+animal_075_duck_notitle_Q2_px768,{2}
+animal_076_swan_notitle_Q1_px768,{2}
+animal_076_swan_notitle_Q2_px768,{2}
+animal_077_peacock_notitle_Q1_px768,{2}
+animal_077_peacock_notitle_Q2_px768,{3}
+animal_078_sandpiper_notitle_Q1_px768,{2}
+animal_078_sandpiper_notitle_Q2_px768,{2}
+animal_079_avocet_notitle_Q1_px768,{2}
+animal_079_avocet_notitle_Q2_px768,{2}
+animal_080_stilt_notitle_Q1_px768,{2}
+animal_080_stilt_notitle_Q2_px768,{3}
+animal_081_plover_notitle_Q1_px768,{2}
+animal_081_plover_notitle_Q2_px768,{2}
+animal_082_lapwing_notitle_Q1_px768,{2}
+animal_082_lapwing_notitle_Q2_px768,{2}
+animal_083_oystercatcher_notitle_Q1_px768,{2}
+animal_083_oystercatcher_notitle_Q2_px768,{2}
+animal_084_graywolf_notitle_Q1_px768,{4}
+animal_084_graywolf_notitle_Q2_px768,{4}
+animal_085_hare_notitle_Q1_px768,{4}
+animal_085_hare_notitle_Q2_px768,{4}
+animal_086_cheetah_notitle_Q1_px768,{4}
+animal_086_cheetah_notitle_Q2_px768,{4}
+animal_087_antelope_notitle_Q1_px768,{4}
+animal_087_antelope_notitle_Q2_px768,{4}
+animal_088_bison_notitle_Q1_px768,{4}
+animal_088_bison_notitle_Q2_px768,{4}
+animal_089_secretarybird_notitle_Q1_px768,{2}
+animal_089_secretarybird_notitle_Q2_px768,{2}
+animal_090_sheep_notitle_Q1_px768,{4}
+animal_090_sheep_notitle_Q2_px768,{4}
+animal_091_serval_notitle_Q1_px768,{4}
+animal_091_serval_notitle_Q2_px768,{4}
+shoe_001_notitle_Q1_px768,{1}
+shoe_001_notitle_Q2_px768,{1}
+shoe_002_notitle_Q1_px768,{1}
+shoe_002_notitle_Q2_px768,{1}
+shoe_003_notitle_Q1_px768,{2}
+shoe_003_notitle_Q2_px768,{2}
+shoe_004_notitle_Q1_px768,{1}
+shoe_004_notitle_Q2_px768,{1}
+shoe_005_notitle_Q1_px768,{1}
+shoe_005_notitle_Q2_px768,{2}
+shoe_006_notitle_Q1_px768,{1}
+shoe_006_notitle_Q2_px768,{1}
+shoe_007_notitle_Q1_px768,{1}
+shoe_007_notitle_Q2_px768,{1}
+shoe_008_notitle_Q1_px768,{3}
+shoe_008_notitle_Q2_px768,{3}
+shoe_009_notitle_Q1_px768,{3}
+shoe_009_notitle_Q2_px768,{3}
+shoe_0010_notitle_Q1_px768,{3}
+shoe_0010_notitle_Q2_px768,{3}
+shoe_011_notitle_Q1_px768,{3}
+shoe_011_notitle_Q2_px768,{3}
+shoe_012_notitle_Q1_px768,{2}
+shoe_012_notitle_Q2_px768,{2}
+shoe_013_notitle_Q1_px768,{3}
+shoe_013_notitle_Q2_px768,{3}
+shoe_014_notitle_Q1_px768,{3}
+shoe_014_notitle_Q2_px768,{3}
+shoe_015_notitle_Q1_px768,{3}
+shoe_015_notitle_Q2_px768,{3}
+shoe_016_notitle_Q1_px768,{3}
+shoe_016_notitle_Q2_px768,{3}
+shoe_017_notitle_Q1_px768,{3}
+shoe_017_notitle_Q2_px768,{3}
+shoe_018_notitle_Q1_px768,{3}
+shoe_018_notitle_Q2_px768,{3}
+shoe_019_notitle_Q1_px768,{3}
+shoe_019_notitle_Q2_px768,{3}
+shoe_020_notitle_Q1_px768,{1}
+shoe_020_notitle_Q2_px768,{1}
+shoe_021_notitle_Q1_px768,{1}
+shoe_021_notitle_Q2_px768,{1}
+shoe_022_notitle_Q1_px768,{1}
+shoe_022_notitle_Q2_px768,{1}
+shoe_023_notitle_Q1_px768,{1}
+shoe_023_notitle_Q2_px768,{1}
+shoe_024_notitle_Q1_px768,{3}
+shoe_024_notitle_Q2_px768,{3}
+car_001_notitle_Q1_px768,{3}
+car_001_notitle_Q2_px768,{3}
+car_002_notitle_Q1_px768,{5}
+car_002_notitle_Q2_px768,{5}
+car_003_notitle_Q1_px768,{5}
+car_003_notitle_Q2_px768,{5}
+car_004_notitle_Q1_px768,{4}
+car_004_notitle_Q2_px768,{4}
+car_005_notitle_Q1_px768,{5}
+car_005_notitle_Q2_px768,{5}
+car_006_notitle_Q1_px768,{3}
+car_006_notitle_Q2_px768,{5}
+car_007_notitle_Q1_px768,{3}
+car_007_notitle_Q2_px768,{5}
+car_008_notitle_Q1_px768,{3}
+car_008_notitle_Q2_px768,{5}
+car_009_notitle_Q1_px768,{3}
+car_009_notitle_Q2_px768,{5}
+car_0010_notitle_Q1_px768,{5}
+car_0010_notitle_Q2_px768,{5}
+car_011_notitle_Q1_px768,{3}
+car_011_notitle_Q2_px768,{5}
+car_012_notitle_Q1_px768,{5}
+car_012_notitle_Q2_px768,{5}
+car_013_notitle_Q1_px768,{5}
+car_013_notitle_Q2_px768,{5}
+car_044_notitle_Q1_px768,{3}
+car_044_notitle_Q2_px768,{3}
+car_045_notitle_Q1_px768,{3}
+car_045_notitle_Q2_px768,{3}
+car_046_notitle_Q1_px768,{3}
+car_046_notitle_Q2_px768,{3}
+car_047_notitle_Q1_px768,{3}
+car_047_notitle_Q2_px768,{3}
+car_048_notitle_Q1_px768,{3}
+car_048_notitle_Q2_px768,{3}
+car_049_notitle_Q1_px768,{3}
+car_049_notitle_Q2_px768,{3}
+car_050_notitle_Q1_px768,{3}
+car_050_notitle_Q2_px768,{3}
+car_051_notitle_Q1_px768,{3}
+car_051_notitle_Q2_px768,{3}
+car_052_notitle_Q1_px768,{3}
+car_052_notitle_Q2_px768,{3}
+car_053_notitle_Q1_px768,{3}
+car_053_notitle_Q2_px768,{3}
+car_054_notitle_Q1_px768,{3}
+car_054_notitle_Q2_px768,{3}
+car_055_notitle_Q1_px768,{3}
+car_055_notitle_Q2_px768,{3}
+car_056_notitle_Q1_px768,{3}
+car_056_notitle_Q2_px768,{3}
+car_057_notitle_Q1_px768,{3}
+car_057_notitle_Q2_px768,{3}
+car_058_notitle_Q1_px768,{3}
+car_058_notitle_Q2_px768,{3}
+car_059_notitle_Q1_px768,{4}
+car_059_notitle_Q2_px768,{4}
+car_060_notitle_Q1_px768,{4}
+car_060_notitle_Q2_px768,{4}
+car_061_notitle_Q1_px768,{4}
+car_061_notitle_Q2_px768,{4}
+car_062_notitle_Q1_px768,{4}
+car_062_notitle_Q2_px768,{4}
+car_063_notitle_Q1_px768,{4}
+car_063_notitle_Q2_px768,{4}
+car_064_notitle_Q1_px768,{4}
+car_064_notitle_Q2_px768,{4}
+car_065_notitle_Q1_px768,{4}
+car_065_notitle_Q2_px768,{4}
+car_066_notitle_Q1_px768,{4}
+car_066_notitle_Q2_px768,{4}
+car_067_notitle_Q1_px768,{4}
+car_067_notitle_Q2_px768,{4}
+car_068_notitle_Q1_px768,{4}
+car_068_notitle_Q2_px768,{4}
+car_069_notitle_Q1_px768,{4}
+car_069_notitle_Q2_px768,{4}
+car_070_notitle_Q1_px768,{4}
+car_070_notitle_Q2_px768,{4}
+car_071_notitle_Q1_px768,{4}
+car_071_notitle_Q2_px768,{4}
+car_072_notitle_Q1_px768,{4}
+car_072_notitle_Q2_px768,{4}
+car_073_notitle_Q1_px768,{4}
+car_073_notitle_Q2_px768,{4}
+car_074_notitle_Q1_px768,{3}
+car_074_notitle_Q2_px768,{5}
+car_075_notitle_Q1_px768,{5}
+car_075_notitle_Q2_px768,{5}
+flag_stars_001_notitle_Q1_px768,{12}
+flag_stars_001_notitle_Q2_px768,{12}
+flag_stars_002_notitle_Q1_px768,{10}
+flag_stars_002_notitle_Q2_px768,{10}
+flag_stars_003_notitle_Q1_px768,{5}
+flag_stars_003_notitle_Q2_px768,{5}
+flag_stars_004_notitle_Q1_px768,{4}
+flag_stars_004_notitle_Q2_px768,{4}
+flag_stars_005_notitle_Q1_px768,{4}
+flag_stars_005_notitle_Q2_px768,{4}
+flag_stars_006_notitle_Q1_px768,{3}
+flag_stars_006_notitle_Q2_px768,{3}
+flag_stars_007_notitle_Q1_px768,{3}
+flag_stars_007_notitle_Q2_px768,{3}
+flag_stars_008_notitle_Q1_px768,{5}
+flag_stars_008_notitle_Q2_px768,{5}
+flag_stars_009_notitle_Q1_px768,{3}
+flag_stars_009_notitle_Q2_px768,{3}
+flag_stars_0010_notitle_Q1_px768,{8}
+flag_stars_0010_notitle_Q2_px768,{8}
+flag_stars_011_notitle_Q1_px768,{10}
+flag_stars_011_notitle_Q2_px768,{10}
+flag_stars_012_notitle_Q1_px768,{9}
+flag_stars_012_notitle_Q2_px768,{9}
+flag_stars_013_notitle_Q1_px768,{5}
+flag_stars_013_notitle_Q2_px768,{5}
+flag_stars_014_notitle_Q1_px768,{5}
+flag_stars_014_notitle_Q2_px768,{5}
+flag_stars_015_notitle_Q1_px768,{10}
+flag_stars_015_notitle_Q2_px768,{10}
+flag_stars_016_notitle_Q1_px768,{10}
+flag_stars_016_notitle_Q2_px768,{10}
+flag_stars_017_notitle_Q1_px768,{4}
+flag_stars_017_notitle_Q2_px768,{4}
+flag_stars_018_notitle_Q1_px768,{2}
+flag_stars_018_notitle_Q2_px768,{2}
+flag_stars_019_notitle_Q1_px768,{7}
+flag_stars_019_notitle_Q2_px768,{7}
+flag_stars_020_notitle_Q1_px768,{7}
+flag_stars_020_notitle_Q2_px768,{7}
+flag_stars_021_notitle_Q1_px768,{50}
+flag_stars_021_notitle_Q2_px768,{50}
+flag_stars_022_notitle_Q1_px768,{12}
+flag_stars_022_notitle_Q2_px768,{12}
+flag_stars_023_notitle_Q1_px768,{50}
+flag_stars_023_notitle_Q2_px768,{50}
+flag_stars_024_notitle_Q1_px768,{5}
+flag_stars_024_notitle_Q2_px768,{5}
+flag_stars_025_notitle_Q1_px768,{8}
+flag_stars_025_notitle_Q2_px768,{8}
+flag_stars_026_notitle_Q1_px768,{6}
+flag_stars_026_notitle_Q2_px768,{6}
+Flag_of_Uruguay_stripes_8_768,{9}
+Flag_of_Uruguay_stripes_8_768_1,{9}
+Flag_of_Cuba_stripes_4_768,{3}
+Flag_of_Cuba_stripes_4_768_1,{3}
+Flag_of_Malaysia_stripes_13_768,{14}
+Flag_of_Malaysia_stripes_13_768_1,{14}
+Flag_of_Cuba_stripes_6_768,{5}
+Flag_of_Cuba_stripes_6_768_1,{5}
+Flag_of_Uruguay_stripes_10_768,{9}
+Flag_of_Uruguay_stripes_10_768_1,{9}
+Flag_of_Zimbabwe_stripes_8_768,{7}
+Flag_of_Zimbabwe_stripes_8_768_1,{7}
+Flag_of_the_United_States_stripes_14_768,{13}
+Flag_of_the_United_States_stripes_14_768_1,{13}
+Flag_of_Thailand_stripes_4_768,{4}
+Flag_of_Thailand_stripes_4_768_1,{4}
+Flag_of_Thailand_stripes_6_768,{5}
+Flag_of_Thailand_stripes_6_768_1,{5}
+Flag_of_Greece_stripes_8_768,{9}
+Flag_of_Greece_stripes_8_768_1,{9}
+Flag_of_the_United_States_stripes_12_768,{13}
+Flag_of_the_United_States_stripes_12_768_1,{13}
+Flag_of_Malaysia_stripes_15_768,{14}
+Flag_of_Malaysia_stripes_15_768_1,{14}
+Flag_of_Greece_stripes_10_768,{9}
+Flag_of_Greece_stripes_10_768_1,{9}
+Flag_of_Zimbabwe_stripes_6_768,{7}
+Flag_of_Zimbabwe_stripes_6_768_1,{6}
+chess_pieces_001_remove_notitle_px768_prompt1,{16}
+chess_pieces_001_remove_notitle_px768_prompt2,{16}
+chess_pieces_001_replace_notitle_px768_prompt1,{1}
+chess_pieces_001_replace_notitle_px768_prompt2,{1}
+chess_pieces_002_remove_notitle_px768_prompt1,{16}
+chess_pieces_002_remove_notitle_px768_prompt2,{16}
+chess_pieces_002_replace_notitle_px768_prompt1,{1}
+chess_pieces_002_replace_notitle_px768_prompt2,{1}
+chess_pieces_003_remove_notitle_px768_prompt1,{16}
+chess_pieces_003_remove_notitle_px768_prompt2,{16}
+chess_pieces_003_replace_notitle_px768_prompt1,{2}
+chess_pieces_003_replace_notitle_px768_prompt2,{2}
+chess_pieces_004_remove_notitle_px768_prompt1,{16}
+chess_pieces_004_remove_notitle_px768_prompt2,{16}
+chess_pieces_004_replace_notitle_px768_prompt1,{8}
+chess_pieces_004_replace_notitle_px768_prompt2,{8}
+chess_pieces_005_remove_notitle_px768_prompt1,{16}
+chess_pieces_005_remove_notitle_px768_prompt2,{16}
+chess_pieces_005_replace_notitle_px768_prompt1,{2}
+chess_pieces_005_replace_notitle_px768_prompt2,{2}
+chess_pieces_006_remove_notitle_px768_prompt1,{16}
+chess_pieces_006_remove_notitle_px768_prompt2,{16}
+chess_pieces_006_replace_notitle_px768_prompt1,{1}
+chess_pieces_006_replace_notitle_px768_prompt2,{1}
+chess_pieces_007_remove_notitle_px768_prompt1,{16}
+chess_pieces_007_remove_notitle_px768_prompt2,{16}
+chess_pieces_007_replace_notitle_px768_prompt1,{1}
+chess_pieces_007_replace_notitle_px768_prompt2,{1}
+chess_pieces_008_remove_notitle_px768_prompt1,{16}
+chess_pieces_008_remove_notitle_px768_prompt2,{16}
+chess_pieces_008_replace_notitle_px768_prompt1,{0}
+chess_pieces_008_replace_notitle_px768_prompt2,{1}
+chess_pieces_009_remove_notitle_px768_prompt1,{16}
+chess_pieces_009_remove_notitle_px768_prompt2,{16}
+chess_pieces_009_replace_notitle_px768_prompt1,{2}
+chess_pieces_009_replace_notitle_px768_prompt2,{2}
+chess_pieces_010_remove_notitle_px768_prompt1,{16}
+chess_pieces_010_remove_notitle_px768_prompt2,{16}
+chess_pieces_010_replace_notitle_px768_prompt1,{2}
+chess_pieces_010_replace_notitle_px768_prompt2,{2}
+chess_pieces_011_remove_notitle_px768_prompt1,{16}
+chess_pieces_011_remove_notitle_px768_prompt2,{16}
+chess_pieces_011_replace_notitle_px768_prompt1,{2}
+chess_pieces_011_replace_notitle_px768_prompt2,{2}
+chess_pieces_012_remove_notitle_px768_prompt1,{16}
+chess_pieces_012_remove_notitle_px768_prompt2,{16}
+chess_pieces_012_replace_notitle_px768_prompt1,{2}
+chess_pieces_012_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_001_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_001_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_001_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_001_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_002_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_002_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_002_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_002_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_003_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_003_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_003_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_003_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_004_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_004_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_004_replace_notitle_px768_prompt1,{4}
+xiangqi_pieces_004_replace_notitle_px768_prompt2,{4}
+xiangqi_pieces_005_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_005_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_005_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_005_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_006_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_006_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_006_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_006_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_007_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_007_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_007_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_007_replace_notitle_px768_prompt2,{4}
+xiangqi_pieces_008_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_008_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_008_replace_notitle_px768_prompt1,{4}
+xiangqi_pieces_008_replace_notitle_px768_prompt2,{4}
+xiangqi_pieces_009_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_009_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_009_replace_notitle_px768_prompt1,{4}
+xiangqi_pieces_009_replace_notitle_px768_prompt2,{4}
+xiangqi_pieces_010_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_010_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_010_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_010_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_011_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_011_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_011_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_011_replace_notitle_px768_prompt2,{2}
+xiangqi_pieces_012_remove_notitle_px768_prompt1,{32}
+xiangqi_pieces_012_remove_notitle_px768_prompt2,{32}
+xiangqi_pieces_012_replace_notitle_px768_prompt1,{2}
+xiangqi_pieces_012_replace_notitle_px768_prompt2,{2}
+sudoku_grid_01_row_add_first_row_notitle_px768_Q1,{9}
+sudoku_grid_01_row_add_first_row_notitle_px768_Q2,{9}
+sudoku_grid_02_row_add_last_row_notitle_px768_Q1,{9}
+sudoku_grid_02_row_add_last_row_notitle_px768_Q2,{9}
+sudoku_grid_03_col_add_first_col_notitle_px768_Q1,{9}
+sudoku_grid_03_col_add_first_col_notitle_px768_Q2,{9}
+sudoku_grid_04_col_add_last_col_notitle_px768_Q1,{9}
+sudoku_grid_04_col_add_last_col_notitle_px768_Q2,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px768_Q1,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px768_Q2,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px768_Q1,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px768_Q2,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px768_Q1,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px768_Q2,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px768_Q1,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px768_Q2,{9}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px768_Q1,{10}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px768_Q2,{11}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px768_Q1,{9}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px768_Q2,{10}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px768_Q1,{11}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px768_Q2,{11}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px768_Q1,{11}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px768_Q2,{11}
+xiangqi_grid_05_col_remove_first_col_notitle_px768_Q1,{11}
+xiangqi_grid_05_col_remove_first_col_notitle_px768_Q2,{11}
+xiangqi_grid_06_col_remove_last_col_notitle_px768_Q1,{11}
+xiangqi_grid_06_col_remove_last_col_notitle_px768_Q2,{11}
+xiangqi_grid_07_col_add_first_col_notitle_px768_Q1,{11}
+xiangqi_grid_07_col_add_first_col_notitle_px768_Q2,{19}
+xiangqi_grid_08_col_add_last_col_notitle_px768_Q1,{11}
+xiangqi_grid_08_col_add_last_col_notitle_px768_Q2,{19}
+chess_grid_01_row_remove_first_row_notitle_px768_Q1,{8}
+chess_grid_01_row_remove_first_row_notitle_px768_Q2,{8}
+chess_grid_02_row_remove_last_row_notitle_px768_Q1,{8}
+chess_grid_02_row_remove_last_row_notitle_px768_Q2,{8}
+chess_grid_03_row_add_first_row_notitle_px768_Q1,{8}
+chess_grid_03_row_add_first_row_notitle_px768_Q2,{8}
+chess_grid_04_row_add_last_row_notitle_px768_Q1,{8}
+chess_grid_04_row_add_last_row_notitle_px768_Q2,{8}
+chess_grid_05_col_remove_first_col_notitle_px768_Q1,{8}
+chess_grid_05_col_remove_first_col_notitle_px768_Q2,{8}
+chess_grid_06_col_remove_last_col_notitle_px768_Q1,{8}
+chess_grid_06_col_remove_last_col_notitle_px768_Q2,{8}
+chess_grid_07_col_add_first_col_notitle_px768_Q1,{8}
+chess_grid_07_col_add_first_col_notitle_px768_Q2,{8}
+chess_grid_08_col_add_last_col_notitle_px768_Q1,{8}
+chess_grid_08_col_add_last_col_notitle_px768_Q2,{8}
+go_grid_01_remove_row_px768_Q1,{19}
+go_grid_01_remove_row_px768_Q2,{19}
+go_grid_02_remove_col_px768_Q1,{19}
+go_grid_02_remove_col_px768_Q2,{19}
+go_grid_03_add_row_px768_Q1,{19}
+go_grid_03_add_row_px768_Q2,{19}
+go_grid_04_add_col_px768_Q1,{19}
+go_grid_04_add_col_px768_Q2,{19}
+VerticalHorizontal_001_Q1_notitle_px768,{No}
+VerticalHorizontal_001_Q2_notitle_px768,{No}
+VerticalHorizontal_002_Q1_notitle_px768,{No}
+VerticalHorizontal_002_Q2_notitle_px768,{No}
+VerticalHorizontal_003_Q1_notitle_px768,{No}
+VerticalHorizontal_003_Q2_notitle_px768,{No}
+VerticalHorizontal_004_Q1_notitle_px768,{No}
+VerticalHorizontal_004_Q2_notitle_px768,{No}
+VerticalHorizontal_005_Q1_notitle_px768,{No}
+VerticalHorizontal_005_Q2_notitle_px768,{No}
+VerticalHorizontal_006_Q1_notitle_px768,{No}
+VerticalHorizontal_006_Q2_notitle_px768,{No}
+VerticalHorizontal_007_Q1_notitle_px768,{No}
+VerticalHorizontal_007_Q2_notitle_px768,{No}
+VerticalHorizontal_008_Q1_notitle_px768,{No}
+VerticalHorizontal_008_Q2_notitle_px768,{No}
+VerticalHorizontal_009_Q1_notitle_px768,{No}
+VerticalHorizontal_009_Q2_notitle_px768,{No}
+VerticalHorizontal_010_Q1_notitle_px768,{No}
+VerticalHorizontal_010_Q2_notitle_px768,{No}
+VerticalHorizontal_011_Q1_notitle_px768,{No}
+VerticalHorizontal_011_Q2_notitle_px768,{No}
+VerticalHorizontal_012_Q1_notitle_px768,{No}
+VerticalHorizontal_012_Q2_notitle_px768,{No}
+MullerLyer_001_Q1_notitle_px768,{Yes}
+MullerLyer_001_Q2_notitle_px768,{Yes}
+MullerLyer_002_Q1_notitle_px768,{Yes}
+MullerLyer_002_Q2_notitle_px768,{Yes}
+MullerLyer_003_Q1_notitle_px768,{Yes}
+MullerLyer_003_Q2_notitle_px768,{Yes}
+MullerLyer_004_Q1_notitle_px768,{Yes}
+MullerLyer_004_Q2_notitle_px768,{Yes}
+MullerLyer_005_Q1_notitle_px768,{Yes}
+MullerLyer_005_Q2_notitle_px768,{Yes}
+MullerLyer_006_Q1_notitle_px768,{Yes}
+MullerLyer_006_Q2_notitle_px768,{Yes}
+MullerLyer_007_Q1_notitle_px768,{Yes}
+MullerLyer_007_Q2_notitle_px768,{Yes}
+MullerLyer_008_Q1_notitle_px768,{Yes}
+MullerLyer_008_Q2_notitle_px768,{No}
+MullerLyer_009_Q1_notitle_px768,{Yes}
+MullerLyer_009_Q2_notitle_px768,{Yes}
+MullerLyer_010_Q1_notitle_px768,{Yes}
+MullerLyer_010_Q2_notitle_px768,{Yes}
+MullerLyer_011_Q1_notitle_px768,{Yes}
+MullerLyer_011_Q2_notitle_px768,{Yes}
+MullerLyer_012_Q1_notitle_px768,{Yes}
+MullerLyer_012_Q2_notitle_px768,{Yes}
+MullerLyer_013_Q1_notitle_px768,{Yes}
+MullerLyer_013_Q2_notitle_px768,{Yes}
+MullerLyer_014_Q1_notitle_px768,{Yes}
+MullerLyer_014_Q2_notitle_px768,{Yes}
+MullerLyer_015_Q1_notitle_px768,{Yes}
+MullerLyer_015_Q2_notitle_px768,{Yes}
+MullerLyer_016_Q1_notitle_px768,{Yes}
+MullerLyer_016_Q2_notitle_px768,{Yes}
+MullerLyer_017_Q1_notitle_px768,{Yes}
+MullerLyer_017_Q2_notitle_px768,{Yes}
+MullerLyer_018_Q1_notitle_px768,{Yes}
+MullerLyer_018_Q2_notitle_px768,{Yes}
+MullerLyer_019_Q1_notitle_px768,{Yes}
+MullerLyer_019_Q2_notitle_px768,{Yes}
+MullerLyer_020_Q1_notitle_px768,{No}
+MullerLyer_020_Q2_notitle_px768,{No}
+MullerLyer_021_Q1_notitle_px768,{Yes}
+MullerLyer_021_Q2_notitle_px768,{Yes}
+MullerLyer_022_Q1_notitle_px768,{Yes}
+MullerLyer_022_Q2_notitle_px768,{Yes}
+MullerLyer_023_Q1_notitle_px768,{Yes}
+MullerLyer_023_Q2_notitle_px768,{Yes}
+MullerLyer_024_Q1_notitle_px768,{No}
+MullerLyer_024_Q2_notitle_px768,{No}
+Ebbinghaus_001_Q1_notitle_px768,{Yes}
+Ebbinghaus_001_Q2_notitle_px768,{Yes}
+Ebbinghaus_002_Q1_notitle_px768,{Yes}
+Ebbinghaus_002_Q2_notitle_px768,{Yes}
+Ebbinghaus_003_Q1_notitle_px768,{Yes}
+Ebbinghaus_003_Q2_notitle_px768,{Yes}
+Ebbinghaus_004_Q1_notitle_px768,{Yes}
+Ebbinghaus_004_Q2_notitle_px768,{No}
+Ebbinghaus_005_Q1_notitle_px768,{Yes}
+Ebbinghaus_005_Q2_notitle_px768,{Yes}
+Ebbinghaus_006_Q1_notitle_px768,{Yes}
+Ebbinghaus_006_Q2_notitle_px768,{Yes}
+Ebbinghaus_007_Q1_notitle_px768,{Yes}
+Ebbinghaus_007_Q2_notitle_px768,{Yes}
+Ebbinghaus_008_Q1_notitle_px768,{Yes}
+Ebbinghaus_008_Q2_notitle_px768,{Yes}
+Ebbinghaus_009_Q1_notitle_px768,{Yes}
+Ebbinghaus_009_Q2_notitle_px768,{Yes}
+Ebbinghaus_010_Q1_notitle_px768,{Yes}
+Ebbinghaus_010_Q2_notitle_px768,{Yes}
+Ebbinghaus_011_Q1_notitle_px768,{Yes}
+Ebbinghaus_011_Q2_notitle_px768,{Yes}
+Ebbinghaus_012_Q1_notitle_px768,{Yes}
+Ebbinghaus_012_Q2_notitle_px768,{Yes}
+Ebbinghaus_013_Q1_notitle_px768,{Yes}
+Ebbinghaus_013_Q2_notitle_px768,{Yes}
+Ebbinghaus_014_Q1_notitle_px768,{Yes}
+Ebbinghaus_014_Q2_notitle_px768,{Yes}
+Ebbinghaus_015_Q1_notitle_px768,{Yes}
+Ebbinghaus_015_Q2_notitle_px768,{Yes}
+Ebbinghaus_016_Q1_notitle_px768,{Yes}
+Ebbinghaus_016_Q2_notitle_px768,{Yes}
+Ebbinghaus_017_Q1_notitle_px768,{Yes}
+Ebbinghaus_017_Q2_notitle_px768,{Yes}
+Ebbinghaus_018_Q1_notitle_px768,{Yes}
+Ebbinghaus_018_Q2_notitle_px768,{Yes}
+Ebbinghaus_019_Q1_notitle_px768,{Yes}
+Ebbinghaus_019_Q2_notitle_px768,{Yes}
+Ebbinghaus_020_Q1_notitle_px768,{Yes}
+Ebbinghaus_020_Q2_notitle_px768,{Yes}
+Ebbinghaus_021_Q1_notitle_px768,{Yes}
+Ebbinghaus_021_Q2_notitle_px768,{Yes}
+Ebbinghaus_022_Q1_notitle_px768,{Yes}
+Ebbinghaus_022_Q2_notitle_px768,{Yes}
+Ebbinghaus_023_Q1_notitle_px768,{Yes}
+Ebbinghaus_023_Q2_notitle_px768,{Yes}
+Ebbinghaus_024_Q1_notitle_px768,{Yes}
+Ebbinghaus_024_Q2_notitle_px768,{Yes}
+Ponzo_001_Q1_notitle_px768,{Yes}
+Ponzo_001_Q2_notitle_px768,{Yes}
+Ponzo_002_Q1_notitle_px768,{Yes}
+Ponzo_002_Q2_notitle_px768,{Yes}
+Ponzo_003_Q1_notitle_px768,{Yes}
+Ponzo_003_Q2_notitle_px768,{Yes}
+Ponzo_004_Q1_notitle_px768,{Yes}
+Ponzo_004_Q2_notitle_px768,{Yes}
+Ponzo_005_Q1_notitle_px768,{Yes}
+Ponzo_005_Q2_notitle_px768,{Yes}
+Ponzo_006_Q1_notitle_px768,{Yes}
+Ponzo_006_Q2_notitle_px768,{Yes}
+Ponzo_007_Q1_notitle_px768,{Yes}
+Ponzo_007_Q2_notitle_px768,{Yes}
+Ponzo_008_Q1_notitle_px768,{Yes}
+Ponzo_008_Q2_notitle_px768,{Yes}
+Ponzo_009_Q1_notitle_px768,{Yes}
+Ponzo_009_Q2_notitle_px768,{No}
+Ponzo_010_Q1_notitle_px768,{Yes}
+Ponzo_010_Q2_notitle_px768,{Yes}
+Ponzo_011_Q1_notitle_px768,{No}
+Ponzo_011_Q2_notitle_px768,{No}
+Ponzo_012_Q1_notitle_px768,{Yes}
+Ponzo_012_Q2_notitle_px768,{Yes}
+Ponzo_013_Q1_notitle_px768,{Yes}
+Ponzo_013_Q2_notitle_px768,{Yes}
+Ponzo_014_Q1_notitle_px768,{Yes}
+Ponzo_014_Q2_notitle_px768,{Yes}
+Ponzo_015_Q1_notitle_px768,{Yes}
+Ponzo_015_Q2_notitle_px768,{Yes}
+Ponzo_016_Q1_notitle_px768,{Yes}
+Ponzo_016_Q2_notitle_px768,{Yes}
+Ponzo_017_Q1_notitle_px768,{Yes}
+Ponzo_017_Q2_notitle_px768,{Yes}
+Ponzo_018_Q1_notitle_px768,{Yes}
+Ponzo_018_Q2_notitle_px768,{Yes}
+Ponzo_019_Q1_notitle_px768,{Yes}
+Ponzo_019_Q2_notitle_px768,{Yes}
+Ponzo_020_Q1_notitle_px768,{Yes}
+Ponzo_020_Q2_notitle_px768,{Yes}
+Ponzo_021_Q1_notitle_px768,{Yes}
+Ponzo_021_Q2_notitle_px768,{Yes}
+Ponzo_022_Q1_notitle_px768,{Yes}
+Ponzo_022_Q2_notitle_px768,{Yes}
+Ponzo_023_Q1_notitle_px768,{No}
+Ponzo_023_Q2_notitle_px768,{No}
+Ponzo_024_Q1_notitle_px768,{Yes}
+Ponzo_024_Q2_notitle_px768,{No}
+Poggendorff_001_Q1_notitle_px768,{No}
+Poggendorff_001_Q2_notitle_px768,{No}
+Poggendorff_002_Q1_notitle_px768,{No}
+Poggendorff_002_Q2_notitle_px768,{Yes}
+Poggendorff_003_Q1_notitle_px768,{No}
+Poggendorff_003_Q2_notitle_px768,{No}
+Poggendorff_004_Q1_notitle_px768,{No}
+Poggendorff_004_Q2_notitle_px768,{No}
+Poggendorff_005_Q1_notitle_px768,{No}
+Poggendorff_005_Q2_notitle_px768,{No}
+Poggendorff_006_Q1_notitle_px768,{No}
+Poggendorff_006_Q2_notitle_px768,{No}
+Poggendorff_007_Q1_notitle_px768,{No}
+Poggendorff_007_Q2_notitle_px768,{No}
+Poggendorff_008_Q1_notitle_px768,{No}
+Poggendorff_008_Q2_notitle_px768,{No}
+Poggendorff_009_Q1_notitle_px768,{No}
+Poggendorff_009_Q2_notitle_px768,{No}
+Poggendorff_010_Q1_notitle_px768,{No}
+Poggendorff_010_Q2_notitle_px768,{No}
+Poggendorff_011_Q1_notitle_px768,{No}
+Poggendorff_011_Q2_notitle_px768,{No}
+Poggendorff_012_Q1_notitle_px768,{No}
+Poggendorff_012_Q2_notitle_px768,{No}
+Poggendorff_013_Q1_notitle_px768,{No}
+Poggendorff_013_Q2_notitle_px768,{No}
+Poggendorff_014_Q1_notitle_px768,{No}
+Poggendorff_014_Q2_notitle_px768,{No}
+Poggendorff_015_Q1_notitle_px768,{No}
+Poggendorff_015_Q2_notitle_px768,{No}
+Poggendorff_016_Q1_notitle_px768,{No}
+Poggendorff_016_Q2_notitle_px768,{No}
+Poggendorff_017_Q1_notitle_px768,{No}
+Poggendorff_017_Q2_notitle_px768,{No}
+Poggendorff_018_Q1_notitle_px768,{No}
+Poggendorff_018_Q2_notitle_px768,{No}
+Poggendorff_019_Q1_notitle_px768,{No}
+Poggendorff_019_Q2_notitle_px768,{No}
+Poggendorff_020_Q1_notitle_px768,{No}
+Poggendorff_020_Q2_notitle_px768,{No}
+Poggendorff_021_Q1_notitle_px768,{No}
+Poggendorff_021_Q2_notitle_px768,{No}
+Poggendorff_022_Q1_notitle_px768,{No}
+Poggendorff_022_Q2_notitle_px768,{No}
+Poggendorff_023_Q1_notitle_px768,{No}
+Poggendorff_023_Q2_notitle_px768,{No}
+Poggendorff_024_Q1_notitle_px768,{No}
+Poggendorff_024_Q2_notitle_px768,{No}
+Zollner_001_Q1_notitle_px768,{Yes}
+Zollner_001_Q2_notitle_px768,{Yes}
+Zollner_002_Q1_notitle_px768,{Yes}
+Zollner_002_Q2_notitle_px768,{Yes}
+Zollner_003_Q1_notitle_px768,{Yes}
+Zollner_003_Q2_notitle_px768,{Yes}
+Zollner_004_Q1_notitle_px768,{Yes}
+Zollner_004_Q2_notitle_px768,{Yes}
+Zollner_005_Q1_notitle_px768,{Yes}
+Zollner_005_Q2_notitle_px768,{Yes}
+Zollner_006_Q1_notitle_px768,{Yes}
+Zollner_006_Q2_notitle_px768,{Yes}
+Zollner_007_Q1_notitle_px768,{Yes}
+Zollner_007_Q2_notitle_px768,{Yes}
+Zollner_008_Q1_notitle_px768,{Yes}
+Zollner_008_Q2_notitle_px768,{Yes}
+Zollner_009_Q1_notitle_px768,{Yes}
+Zollner_009_Q2_notitle_px768,{Yes}
+Zollner_010_Q1_notitle_px768,{Yes}
+Zollner_010_Q2_notitle_px768,{Yes}
+Zollner_011_Q1_notitle_px768,{Yes}
+Zollner_011_Q2_notitle_px768,{Yes}
+Zollner_012_Q1_notitle_px768,{Yes}
+Zollner_012_Q2_notitle_px768,{Yes}
+Zollner_013_Q1_notitle_px768,{Yes}
+Zollner_013_Q2_notitle_px768,{Yes}
+Zollner_014_Q1_notitle_px768,{Yes}
+Zollner_014_Q2_notitle_px768,{Yes}
+Zollner_015_Q1_notitle_px768,{Yes}
+Zollner_015_Q2_notitle_px768,{Yes}
+Zollner_016_Q1_notitle_px768,{Yes}
+Zollner_016_Q2_notitle_px768,{Yes}
+Zollner_017_Q1_notitle_px768,{Yes}
+Zollner_017_Q2_notitle_px768,{Yes}
+Zollner_018_Q1_notitle_px768,{Yes}
+Zollner_018_Q2_notitle_px768,{Yes}
+Zollner_019_Q1_notitle_px768,{Yes}
+Zollner_019_Q2_notitle_px768,{Yes}
+Zollner_020_Q1_notitle_px768,{Yes}
+Zollner_020_Q2_notitle_px768,{Yes}
+Zollner_021_Q1_notitle_px768,{Yes}
+Zollner_021_Q2_notitle_px768,{Yes}
+Zollner_022_Q1_notitle_px768,{Yes}
+Zollner_022_Q2_notitle_px768,{Yes}
+Zollner_023_Q1_notitle_px768,{Yes}
+Zollner_023_Q2_notitle_px768,{Yes}
+Zollner_024_Q1_notitle_px768,{Yes}
+Zollner_024_Q2_notitle_px768,{Yes}
+dice_001_remove_notitle_px768_prompt1,{3}
+dice_001_remove_notitle_px768_prompt2,{3}
+dice_001_replace_notitle_px768_prompt1,{3}
+dice_001_replace_notitle_px768_prompt2,{4}
+dice_002_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell E5.
+
+- The rows are numbered 1 through 7 on the left side.
+- The columns are labeled A through G at the bottom.
+
+So, E5 is the cell in row 5, column E.
+
+Looking at row 5, which is the 5th row from the top:
+
+- Column A (first cell in row 5): 1 circle
+- Column B (second cell in row 5): 2 circles
+- Column C (third cell in row 5): 3 circles
+- Column D (fourth cell in row 5): 4 circles
+- Column E (fifth cell in row 5): 5 circles
+- Column F (sixth cell in row 5): 6 circles
+- Column G (seventh cell in row 5): 7 circles
+
+Therefore, cell E5 contains 5 circles.
+
+{5}"
+dice_002_remove_notitle_px768_prompt2,{5}
+dice_002_replace_notitle_px768_prompt1,"Looking at the image, I need to find cell E5.
+
+- The columns are labeled A through G at the bottom.
+- The rows are labeled 1 through 7 on the left.
+
+So, E5 is the cell in column E (5th column from the left) and row 5 (5th row from the top).
+
+Looking at row 5, column E (which is the 5th cell in that row):
+
+- The cell has 5 black dots (circles) arranged in a diagonal pattern from top-left to bottom-right.
+
+Therefore, there are 5 circles in cell E5.
+
+{5}"
+dice_002_replace_notitle_px768_prompt2,{3}
+dice_003_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are numbered 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+
+So, row 4 is the fourth row from the top, and column D is the fourth column from the left.
+
+Looking at row 4, the cells are:
+- A4: 1 circle
+- B4: 2 circles
+- C4: 3 circles
+- D4: 4 circles (a 2x2 grid of dots)
+- E4: 4 circles (a 2x2 grid of dots)
+- F4: 3 circles (diagonal from top-left to bottom-right)
+- G4: 2 circles
+- H4: 1 circle
+
+Therefore, cell D4 contains 4 circles.
+
+{4}"
+dice_003_remove_notitle_px768_prompt2,{4}
+dice_003_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are numbered 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+
+So, row 4 is the fourth row from the top, and column D is the fourth column from the left (since A=1st, B=2nd, C=3rd, D=4th).
+
+Looking at row 4, the cells are:
+- A4: one circle
+- B4: one circle
+- C4: three circles in a diagonal
+- D4: five circles arranged in a 2x2 square with one circle in the center? Wait, let me count.
+
+Actually, looking at the image, in cell D4, I can see:
+- Two circles in the top row (positions 1 and 2)
+- Two circles in the middle row (positions 3 and 4)
+- One circle in the bottom row (position 5)
+
+Wait, that's 5 circles.
+
+Let me re-examine the image. The cell D4 is the fourth cell in row 4. Looking at the image, it appears to have 5 circles: two in the top row, two in the middle row, and one in the bottom row.
+
+Actually, looking more carefully, it seems like a 3x3 grid with the center circle missing? No, that doesn't fit.
+
+Let me count again. In cell D4, I see:
+- Top row: two circles
+- Middle row: two circles
+- Bottom row: one circle
+
+That's 5 circles.
+
+Looking at the other cells in row 4:
+- A4: 1 circle
+- B4: 1 circle
+- C4: 3 circles
+- D4: 5 circles
+- E4: 5 circles
+- F4: 4 circles
+- G4: 1 circle
+- H4: 1 circle
+
+This seems consistent with the pattern.
+
+Therefore, there are 5 circles in cell D4.
+
+{5}"
+dice_003_replace_notitle_px768_prompt2,{5}
+dice_004_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell F5.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+
+So, F5 is the cell in row 5, column F.
+
+Looking at row 5, the cells are:
+- A5: 1 circle
+- B5: 2 circles
+- C5: 3 circles
+- D5: 4 circles
+- E5: 5 circles
+- F5: 6 circles
+- G5: 7 circles
+- H5: 8 circles
+- I5: 9 circles
+
+Wait, let me count the circles in F5 more carefully.
+
+Looking at the image, in row 5, column F (which is the 6th column from the left), the cell has 6 dots arranged in a pattern.
+
+I can see:
+- One dot in the top row.
+- One dot in the second row.
+- One dot in the third row.
+- One dot in the fourth row.
+- One dot in the fifth row.
+- One dot in the sixth row.
+
+Actually, looking at the cell F5 more closely, it appears to have 6 dots arranged in a pattern that looks like a diagonal or a specific shape.
+
+But counting them directly: there are 6 black dots in that cell.
+
+{6}"
+dice_004_remove_notitle_px768_prompt2,{9}
+dice_004_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell F5.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+
+So, F5 is the cell in row 5, column F.
+
+Looking at row 5, the cells are:
+- A5: one dot in the top-left
+- B5: one dot in the top-left
+- C5: three dots in a diagonal (top-left to bottom-right)
+- D5: five dots in a 2x2 grid with one in the center? Wait, let me count: it's a 2x2 grid of dots, so 4 dots.
+- E5: five dots in a 2x2 grid with one in the center? Wait, let me count: it's a 2x2 grid of dots, so 4 dots.
+- F5: This is the cell we're looking for. Looking at the image, cell F5 has a triangle (▲) in the middle, not a circle.
+- G5: three dots in a diagonal (top-left to bottom-right)
+- H5: one dot in the bottom-right
+- I5: one dot in the bottom-right
+
+The question asks for the number of circles in cell F5. Since cell F5 contains a triangle (▲), not a circle, there are 0 circles in that cell.
+
+{0}"
+dice_004_replace_notitle_px768_prompt2,{9}
+dice_005_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+
+So, G4 means row 4, column G.
+
+Looking at row 4, I see the pattern for each column:
+
+- Column A (row 4): one dot in the top-left position.
+- Column B (row 4): one dot in the top-left position.
+- Column C (row 4): three dots forming a diagonal from top-left to bottom-right.
+- Column D (row 4): five dots arranged in a 2x2 square with one dot below the bottom-right.
+- Column E (row 4): five dots arranged in a 2x2 square with one dot below the bottom-right.
+- Column F (row 4): five dots arranged in a 2x2 square with one dot below the bottom-right.
+- Column G (row 4): five dots arranged in a 2x2 square with one dot below the bottom-right.
+- Column H (row 4): three dots forming a diagonal from top-left to bottom-right.
+- Column I (row 4): one dot in the top-left position.
+- Column J (row 4): one dot in the top-left position.
+
+Cell G4 is the 7th column in row 4. Looking at the pattern for column G in row 4, it has five dots arranged in a 2x2 square with one dot below the bottom-right.
+
+Counting them: 2 in the top row, 2 in the middle row, and 1 in the bottom row, totaling 5 dots.
+
+{5}"
+dice_005_remove_notitle_px768_prompt2,{5}
+dice_005_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+
+So, row 4, column G.
+
+Looking at row 4, I see that in column G (which is the 7th column from A), the cell has a single star (*) in the middle, but the question asks for circles.
+
+Looking at the image, in row 4, column G, there is a single star (*) in the center of the cell. The rest of the cell is empty. The question asks for ""circles"", and there are no circles in that cell, only a star.
+
+However, the question specifically asks for circles in cell G4, and there are none.
+
+But let me re-examine the image. In row 4, column G, there is a single star. The other cells in row 4 have dots or patterns, but this one has a star.
+
+Since there are no circles in cell G4, the answer should be 0.
+
+{0}"
+dice_005_replace_notitle_px768_prompt2,{7}
+dice_006_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, row 7, column D.
+
+Looking at row 7, I see the pattern repeats every 3 rows (rows 1-3, 4-6, 7-9, 10-11). Row 7 has the same pattern as row 1 and row 4.
+
+Now, looking at column D (the 4th column from the left, since A=1, B=2, C=3, D=4).
+
+In row 7, column D, the cell shows a pattern of 5 dots arranged in a cross or plus shape: one dot in the center, and one dot above, below, left, and right of the center.
+
+Counting them: 1 (top) + 1 (center) + 1 (bottom) + 1 (left) + 1 (right) = 5 dots.
+
+{5}"
+dice_006_remove_notitle_px768_prompt2,{5}
+dice_006_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, row 7, column D.
+
+Looking at row 7, which is the 7th row from the top:
+
+- Column A: one dot in the top-left position.
+- Column B: one dot in the top-left position.
+- Column C: a diagonal line of three dots going from top-left to bottom-right.
+- Column D: this is the cell we're looking for. It shows a pattern of dots that looks like a diamond or a square with dots at the corners and center, but looking more closely, it appears to be a 3x3 grid with dots at the top row, middle row, and bottom row, but the middle row has only one dot in the center? Wait, let me count.
+
+Actually, looking at the image, cell D7 has a pattern that looks like a ""Z"" or a ""N"" shape? No, let me count the dots carefully.
+
+Looking at the 7th row, column D:
+
+- Top row: three dots in a row.
+- Middle row: three dots in a row.
+- Bottom row: three dots in a row.
+
+Wait, that's not right. Let me look again.
+
+Actually, looking at the image, cell D7 is the 7th row, 4th column (since D is the 4th letter).
+
+In row 7, column D, the pattern is:
+- Top row: three dots in a row.
+- Middle row: three dots in a row.
+- Bottom row: three dots in a row.
+
+But that's 9 dots. Let me check the pattern in other cells in the same row to confirm.
+
+Looking at row 7, column E: it has a pattern of dots that looks like a ""Z"" or a ""N"" shape? No, it's a 3x3 grid with dots at the top row, middle row, and bottom row, but the middle row has only one dot in the center? Wait, no.
+
+Actually, looking at the image, cell D7 has a pattern that looks like a ""Z"" or a ""N"" shape? No, let me count the dots carefully.
+
+Looking at the 7th row, column D:
+
+- Top row: three dots in a row.
+- Middle row: three dots in a row.
+-"
+dice_006_replace_notitle_px768_prompt2,{5}
+dice_007_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The columns are labeled A through L at the bottom.
+- The rows are labeled 1 through 12 on the left.
+
+So, D6 is the cell in column D (the 4th column from the left, since A=1, B=2, C=3, D=4) and row 6.
+
+Now, looking at row 6, which is the 6th row from the top, and column D, which is the 4th column from the left.
+
+In row 6, column D, the cell contains a pattern of dots. It looks like a 3x3 grid with dots arranged in a specific pattern.
+
+Counting the dots in that specific cell:
+
+The cell has:
+- Top row: 3 dots
+- Middle row: 3 dots
+- Bottom row: 3 dots
+
+So, 3 + 3 + 3 = 9 dots.
+
+{9}"
+dice_007_remove_notitle_px768_prompt2,{5}
+dice_007_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+
+So, row 6, column D.
+
+Looking at row 6, which is the 6th row from the top, and column D, which is the 4th column from the left (since A=1, B=2, C=3, D=4).
+
+In row 6, column D, the cell contains a pattern of dots. I can see that it's a 3x3 grid of dots, but with one dot missing. Specifically, it's a 3x3 grid with a single dot in the center missing.
+
+Let me count the dots in that specific cell:
+
+- Top row: 3 dots
+- Middle row: 2 dots (the center is missing)
+- Bottom row: 3 dots
+
+Total = 3 + 2 + 3 = 8 dots.
+
+{8}"
+dice_007_replace_notitle_px768_prompt2,{5}
+dice_008_remove_notitle_px768_prompt1,{2}
+dice_008_remove_notitle_px768_prompt2,{2}
+dice_008_replace_notitle_px768_prompt1,{3}
+dice_008_replace_notitle_px768_prompt2,{4}
+dice_009_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The columns are labeled A through G at the bottom.
+- The rows are labeled 1 through 7 on the left.
+
+So, D4 is the cell in column D (the 4th column from the left) and row 4 (the 4th row from the top).
+
+Looking at row 4, the cells are:
+- A4: 1 circle
+- B4: 2 circles
+- C4: 3 circles
+- D4: 4 circles (I can see four black dots in this cell)
+- E4: 3 circles
+- F4: 2 circles
+- G4: 1 circle
+
+Therefore, there are 4 circles in cell D4.
+
+{4}"
+dice_009_remove_notitle_px768_prompt2,{4}
+dice_009_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The columns are labeled A through G at the bottom.
+- The rows are labeled 1 through 7 on the left.
+
+So, D4 is the cell in column D (the 4th column from the left) and row 4 (the 4th row from the top).
+
+Looking at row 4, the cells are:
+- A4: one circle
+- B4: one circle
+- C4: three circles
+- D4: a triangle and three circles (the symbol is a triangle, not a circle)
+- E4: three circles
+- F4: one circle
+- G4: one circle
+
+The question asks for the number of circles in cell D4. In cell D4, there is one triangle and three circles. So, there are 3 circles.
+
+{3}"
+dice_009_replace_notitle_px768_prompt2,{5}
+dice_010_remove_notitle_px768_prompt1,"Looking at the grid, I need to find the cell at row 4 and column E.
+
+- Row 4 is the 4th row from the top.
+- Column E is the 5th column from the left (since A=1, B=2, C=3, D=4, E=5).
+
+Looking at the 4th row, the 5th column (cell E4), I see a square with four dots arranged in a 2x2 grid.
+
+Counting them: there are 4 circles.
+
+{4}"
+dice_010_remove_notitle_px768_prompt2,{4}
+dice_010_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are numbered 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+
+So, row 4 is the fourth row from the top, and column E is the fifth column from the left.
+
+Looking at row 4, the cells are:
+- A4: one dot
+- B4: two dots
+- C4: three dots in a diagonal
+- D4: four dots in a 2x2 grid
+- E4: four dots in a 2x2 grid (with a star in the bottom right, but the question asks for circles)
+- F4: four dots in a diagonal
+- G4: two dots
+- H4: one dot
+
+The question asks for the number of circles in cell E4. In cell E4, there are four dots arranged in a 2x2 grid. The star is not a circle, so it is not counted.
+
+Therefore, there are 4 circles in cell E4.
+
+{4}"
+dice_010_replace_notitle_px768_prompt2,{4}
+dice_011_remove_notitle_px768_prompt1,"Looking at the grid, I need to find the cell at row 6 and column F.
+
+Row 6 is the 6th row from the top, which is labeled ""6"" on the left side.
+
+Column F is the 6th column from the left, labeled ""F"" at the bottom.
+
+Looking at the cell at row 6, column F, I see a 3x3 grid with dots.
+
+Counting the dots in that specific cell:
+- Top row: 2 dots
+- Middle row: 2 dots
+- Bottom row: 2 dots
+
+Total: 2 + 2 + 2 = 6 dots.
+
+{6}"
+dice_011_remove_notitle_px768_prompt2,{9}
+dice_011_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell F6.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+
+So, row 6 (which is the 6th row from the top) and column F (which is the 6th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6).
+
+Looking at row 6, the cells are:
+- A6: one dot in the top-left position
+- B6: one dot in the top-left position
+- C6: three dots forming a diagonal from top-left to bottom-right
+- D6: five dots arranged in a 2x2 square with one dot in the center (or more precisely, a 3x3 grid with the center and four corners, but looking at the pattern, it's actually a 2x2 square with the center dot? Wait, let me count properly: D6 has 5 dots: top row 2 dots, middle row 2 dots, bottom row 1 dot? No, looking at the image, D6 has 5 dots arranged as a 2x2 square with the center dot? Actually, it's a 3x3 grid with the center and four corners? Wait, no, let me count: D6 has 5 dots: top row 2 dots, middle row 2 dots, bottom row 1 dot? That doesn't make sense. Looking at the pattern, D6 has 5 dots arranged in a 2x2 square with the center dot? Actually, it's a 3x3 grid with the center and four corners? Wait, no, let me count: D6 has 5 dots: top row 2 dots, middle row 2 dots, bottom row 1 dot? That doesn't make sense. Looking at the image, D6 has 5 dots arranged as a 2x2 square with the center dot? Actually, it's a 3x3 grid with the center and four corners? Wait, no, let me count: D6 has 5 dots: top row 2 dots, middle row 2 dots, bottom row 1 dot? That doesn't make sense. Looking at the image, D6 has 5 dots arranged as a 2x2 square with the center dot? Actually, it's a 3x3"
+dice_011_replace_notitle_px768_prompt2,{9}
+dice_012_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+
+So, row 4, column D.
+
+Looking at row 4, the cells are:
+- A4: one dot in the top-left
+- B4: three dots in a diagonal (top-left to bottom-right)
+- C4: five dots in a pattern (looks like a small triangle or a cluster)
+- D4: five dots arranged in a cross or plus shape (one in the center, and one in each of the four cardinal directions)
+- E4: five dots in a different pattern (maybe a diamond or a cluster)
+- F4: five dots in a different pattern
+- G4: five dots in a different pattern
+- H4: five dots in a different pattern
+- I4: five dots in a different pattern
+- J4: one dot in the top-left
+
+Focusing on D4, I can see it has five dots: one in the center, and one above, below, left, and right.
+
+Therefore, there are 5 circles in cell D4.
+
+{5}"
+dice_012_remove_notitle_px768_prompt2,{5}
+dice_012_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The columns are labeled A through J from left to right.
+- The rows are labeled 1 through 10 from top to bottom.
+
+So, cell D4 is the 4th row (row 4) and the 4th column (column D).
+
+Looking at row 4, the cells are:
+- A4: one dot
+- B4: three dots in a diagonal
+- C4: five dots in a pattern
+- D4: five dots in a pattern (this is the cell we're interested in)
+- E4: five dots in a pattern
+- F4: five dots in a pattern
+- G4: five dots in a pattern
+- H4: five dots in a pattern
+- I4: one dot
+- J4: one dot
+
+Looking more closely at cell D4, it has a pattern of dots. Counting them, I see there are 5 dots in cell D4.
+
+{5}"
+dice_012_replace_notitle_px768_prompt2,{9}
+dice_013_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell H6.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, row 6 (which is the 6th row from the top) and column H (which is the 8th column from the left, since A=1, B=2, ..., H=8).
+
+Looking at row 6, column H:
+
+The pattern in row 6, column H is: a single dot in the top-left position of the cell, and then a dot in the middle-right position, and another dot in the bottom-right position.
+
+Let me count them:
+
+- Top-left: 1 dot
+- Middle-right: 1 dot
+- Bottom-right: 1 dot
+
+That's 3 dots.
+
+Looking at the image, in row 6, column H, I can see three dots: one at the top-left, one at the bottom-right, and one at the middle-right.
+
+{3}"
+dice_013_remove_notitle_px768_prompt2,{5}
+dice_013_replace_notitle_px768_prompt1,"Looking at the image, I need to find cell H6.
+
+- The columns are labeled A through K at the bottom.
+- The rows are labeled 1 through 11 on the left.
+
+So, H6 is the cell in column H (the 8th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8, I=9, J=10, K=11) and row 6.
+
+Now, let's look at row 6. The pattern in row 6 is:
+- A: one dot in the top-left
+- B: one dot in the top-left
+- C: a diagonal line of three dots (top-left to bottom-right)
+- D: four dots in a 2x2 square
+- E: four dots in a 2x2 square
+- F: four dots in a 2x2 square
+- G: four dots in a 2x2 square
+- H: four dots in a 2x2 square
+- I: a diagonal line of three dots (top-left to bottom-right)
+- J: one dot in the top-left
+- K: one dot in the top-left
+
+Cell H6 has four dots arranged in a 2x2 square.
+
+Therefore, there are 4 circles in cell H6.
+
+{4}"
+dice_013_replace_notitle_px768_prompt2,{5}
+dice_014_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell D8.
+
+- The rows are numbered 1 to 12 on the left side.
+- The columns are labeled A to L at the bottom.
+
+So, D8 means row 8, column D.
+
+Now, let's look at row 8. It's the 8th row from the top.
+
+Looking at column D (the 4th column from the left, since A=1, B=2, C=3, D=4).
+
+In row 8, column D, the cell contains a pattern of dots. It looks like a 3x3 grid with dots arranged in a specific pattern.
+
+Counting the dots in that specific cell:
+
+The cell has:
+- Top row: 3 dots
+- Middle row: 3 dots
+- Bottom row: 3 dots
+
+So, 3 + 3 + 3 = 9 dots.
+
+{9}"
+dice_014_remove_notitle_px768_prompt2,{5}
+dice_014_replace_notitle_px768_prompt1,"Looking at the grid, I need to find cell D8.
+
+- The columns are labeled A through L at the bottom.
+- The rows are labeled 1 through 12 on the left.
+
+So, D8 is the cell in column D (the 4th column from the left, since A=1, B=2, C=3, D=4) and row 8.
+
+Now, looking at row 8, column D (which is the 4th cell in that row):
+
+The pattern in row 8, column D is: `● ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪`
+
+Wait, let me look at the image more carefully.
+
+Actually, looking at the image, in row 8, column D, the cell contains a pattern that looks like a diamond or a square with dots. But specifically, I need to count the dots.
+
+Looking at the cell in row 8, column D, I can see it has a pattern that is identical to the other cells in that row and column, except for one thing: in row 8, column D, there is a single dot at the top center, and then a pattern of dots below it.
+
+Wait, let me re-examine the image.
+
+Actually, looking at the image, in row 8, column D, the cell contains a pattern that looks like a diamond or a square with dots. But specifically, I need to count the dots.
+
+Looking at the cell in row 8, column D, I can see it has a pattern that is identical to the other cells in that row and column, except for one thing: in row 8, column D, there is a single dot at the top center, and then a pattern of dots below it.
+
+Wait, let me re-examine the image.
+
+Actually, looking at the image, in row 8, column D, the cell contains a pattern that looks like a diamond or a square with dots. But specifically, I need to count the dots.
+
+Looking at the cell in row 8, column D, I can see it has a pattern that is identical to the other cells in that row and column, except for one thing: in row 8, column D, there is a single dot at the top center, and then a pattern of dots below it.
+
+Wait, let me re-examine the image.
+
+Actually, looking at the image, in row 8, column D, the"
+dice_014_replace_notitle_px768_prompt2,{5}
+tally_001_remove_notitle_px768_prompt1,{3}
+tally_001_remove_notitle_px768_prompt2,{3}
+tally_001_add_notitle_px768_prompt1,{4}
+tally_001_add_notitle_px768_prompt2,{4}
+tally_002_remove_notitle_px768_prompt1,{2}
+tally_002_remove_notitle_px768_prompt2,{2}
+tally_002_add_notitle_px768_prompt1,{4}
+tally_002_add_notitle_px768_prompt2,{4}
+tally_003_remove_notitle_px768_prompt1,{4}
+tally_003_remove_notitle_px768_prompt2,{4}
+tally_003_add_notitle_px768_prompt1,{5}
+tally_003_add_notitle_px768_prompt2,{5}
+tally_004_remove_notitle_px768_prompt1,"Looking at the grid, I need to find the cell at row 5 and column F.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+
+So, I need to go to row 5 and column F.
+
+Looking at row 5:
+- Column A: 1 line
+- Column B: 2 lines
+- Column C: 3 lines
+- Column D: 4 lines
+- Column E: 5 lines (it has a diagonal line, but in Roman numerals, this is typically represented as ""V"" which is 5, but visually it's shown as 5 vertical lines with a diagonal through the middle, which is a common way to represent 5 in tally marks)
+- Column F: 3 lines
+- Column G: 3 lines
+- Column H: 2 lines
+- Column I: 1 line
+
+The question asks for the number of lines in cell F5.
+
+In cell F5, there are 3 vertical lines.
+
+{3}"
+tally_004_remove_notitle_px768_prompt2,{4}
+tally_004_add_notitle_px768_prompt1,"Looking at the grid, I need to find the cell at row 5 and column F.
+
+- The rows are numbered 1 through 9 on the left side.
+- The columns are labeled A through I at the bottom.
+
+So, I need to go to row 5 and column F.
+
+Looking at row 5:
+- Column A: 1 line
+- Column B: 2 lines
+- Column C: 3 lines
+- Column D: 4 lines
+- Column E: 5 lines (it looks like a 'V' or 'N' shape, but counting the strokes, it's 5 lines)
+- Column F: 3 lines (it's three vertical lines)
+- Column G: 4 lines
+- Column H: 2 lines
+- Column I: 1 line
+
+The question asks for the number of lines in cell F5.
+
+Cell F5 contains 3 lines.
+
+{3}"
+tally_004_add_notitle_px768_prompt2,{4}
+tally_005_remove_notitle_px768_prompt1,"Looking at the grid provided, I need to find the number of lines in cell G4.
+
+- The rows are numbered 1 through 10 on the left side.
+- The columns are labeled A through J at the bottom.
+- Cell G4 is located at row 4, column G.
+
+Looking at row 4, I can see the contents of each column:
+- Column A (row 4): 1 line
+- Column B (row 4): 2 lines
+- Column C (row 4): 3 lines
+- Column D (row 4): 4 lines
+- Column E (row 4): 2 lines (crossed out, but still 2 lines)
+- Column F (row 4): 2 lines (crossed out, but still 2 lines)
+- Column G (row 4): 3 lines
+- Column H (row 4): 3 lines
+- Column I (row 4): 2 lines
+- Column J (row 4): 1 line
+
+Therefore, cell G4 contains 3 lines.
+
+{3}"
+tally_005_remove_notitle_px768_prompt2,{3}
+tally_005_add_notitle_px768_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 to 10 on the left side.
+- The columns are labeled A to J at the bottom.
+
+So, row 4, column G.
+
+Looking at row 4, I see the pattern for each column:
+
+- A: 1 line
+- B: 2 lines
+- C: 3 lines
+- D: 4 lines
+- E: 2 lines (crossed)
+- F: 2 lines (crossed)
+- G: 3 lines
+- H: 3 lines
+- I: 2 lines
+- J: 1 line
+
+In row 4, column G, there are 3 lines.
+
+{3}"
+tally_005_add_notitle_px768_prompt2,{3}
+tally_006_remove_notitle_px768_prompt1,{4}
+tally_006_remove_notitle_px768_prompt2,{4}
+tally_006_add_notitle_px768_prompt1,{4}
+tally_006_add_notitle_px768_prompt2,{4}
+tally_007_remove_notitle_px768_prompt1,{4}
+tally_007_remove_notitle_px768_prompt2,{4}
+tally_007_add_notitle_px768_prompt1,{4}
+tally_007_add_notitle_px768_prompt2,{4}
+tally_008_remove_notitle_px768_prompt1,{4}
+tally_008_remove_notitle_px768_prompt2,{4}
+tally_008_add_notitle_px768_prompt1,{4}
+tally_008_add_notitle_px768_prompt2,{4}
+tally_009_remove_notitle_px768_prompt1,{4}
+tally_009_remove_notitle_px768_prompt2,{4}
+tally_009_add_notitle_px768_prompt1,{2}
+tally_009_add_notitle_px768_prompt2,{2}
+tally_010_remove_notitle_px768_prompt1,{4}
+tally_010_remove_notitle_px768_prompt2,{5}
+tally_010_add_notitle_px768_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are numbered 1 through 8 on the left side.
+- The columns are labeled A through H at the bottom.
+
+So, E4 means row 4, column E.
+
+Looking at row 4, the cells are:
+- A4: one line
+- B4: two lines
+- C4: three lines
+- D4: four lines
+- E4: This is the cell we're looking for
+- F4: three lines
+- G4: two lines
+- H4: one line
+
+In cell E4, I can see that there are five lines drawn vertically.
+
+{5}"
+tally_010_add_notitle_px768_prompt2,{5}
+tally_011_remove_notitle_px768_prompt1,"Looking at the grid, I need to find cell F6.
+
+- The rows are numbered 1 to 9 on the left side.
+- The columns are labeled A to I at the bottom.
+
+So, F6 means row 6, column F.
+
+Looking at row 6:
+- Column A: 1 line
+- Column B: 2 lines
+- Column C: 3 lines
+- Column D: 4 lines
+- Column E: 5 lines (it has a diagonal line, which counts as one line, but looking at the pattern, it's actually 5 vertical lines crossed by a diagonal, but the question asks for ""lines"", which likely means the total number of strokes. However, looking at the pattern, cell E has 5 vertical lines (one of them crossed by a diagonal, but the diagonal is one line, so total 6? Wait, let me re-examine.)
+
+Actually, looking at the pattern, each cell has a certain number of vertical lines, and in column E, there is a diagonal line crossing the vertical lines. But the question is asking for ""lines"" in cell F6.
+
+Looking at cell F6:
+- It's in row 6, column F.
+- Looking at the image, cell F6 has 3 vertical lines.
+
+Let me verify by looking at other cells in row 6:
+- A6: 1 line
+- B6: 2 lines
+- C6: 3 lines
+- D6: 4 lines
+- E6: 5 lines (with a diagonal)
+- F6: 3 lines
+- G6: 3 lines
+- H6: 2 lines
+- I6: 1 line
+
+Yes, cell F6 has 3 vertical lines.
+
+{3}"
+tally_011_remove_notitle_px768_prompt2,{4}
+tally_011_add_notitle_px768_prompt1,"Looking at the grid, I need to find cell F6.
+
+- The columns are labeled A through I at the bottom.
+- The rows are labeled 1 through 9 on the left.
+
+So, F is the 6th column (A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8, I=9).
+And 6 is the 6th row.
+
+Now, looking at cell F6, which is the 6th column and 6th row.
+
+In that cell, I see a pattern of vertical lines. It looks like there are 4 vertical lines stacked together.
+
+Looking at the image more carefully, in row 6, column F, there are four vertical lines.
+
+Therefore, the number of lines in cell F6 is 4.
+
+{4}"
+tally_011_add_notitle_px768_prompt2,{4}
+tally_012_remove_notitle_px768_prompt1,{4}
+tally_012_remove_notitle_px768_prompt2,{4}
+tally_012_add_notitle_px768_prompt1,{4}
+tally_012_add_notitle_px768_prompt2,{4}
+tally_013_remove_notitle_px768_prompt1,{4}
+tally_013_remove_notitle_px768_prompt2,{4}
+tally_013_add_notitle_px768_prompt1,"Looking at the grid, I need to find the cell at row 6 and column H.
+
+- The rows are numbered 1 to 11 on the left side.
+- The columns are labeled A to K at the bottom.
+
+So, I need to go to row 6 (the 6th row from the top) and column H (the 8th column from the left, since A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8).
+
+Looking at row 6, column H, the cell contains three vertical lines.
+
+Therefore, the number of lines in cell H6 is 3.
+
+{3}"
+tally_013_add_notitle_px768_prompt2,{4}
+tally_014_remove_notitle_px768_prompt1,{4}
+tally_014_remove_notitle_px768_prompt2,{4}
+tally_014_add_notitle_px768_prompt1,{4}
+tally_014_add_notitle_px768_prompt2,{4}
+animal_001_horse_notitle_Q1_px384,{4}
+animal_001_horse_notitle_Q2_px384,{4}
+animal_002_zebra_notitle_Q1_px384,{4}
+animal_002_zebra_notitle_Q2_px384,{4}
+animal_003_donkey_notitle_Q1_px384,{4}
+animal_003_donkey_notitle_Q2_px384,{4}
+animal_004_mule_notitle_Q1_px384,{4}
+animal_004_mule_notitle_Q2_px384,{4}
+animal_005_cow_notitle_Q1_px384,{4}
+animal_005_cow_notitle_Q2_px384,{4}
+animal_006_buffalo_notitle_Q1_px384,{4}
+animal_006_buffalo_notitle_Q2_px384,{4}
+animal_007_yak_notitle_Q1_px384,{4}
+animal_007_yak_notitle_Q2_px384,{4}
+animal_008_waterbuffalo_notitle_Q1_px384,{4}
+animal_008_waterbuffalo_notitle_Q2_px384,{4}
+animal_009_deer_notitle_Q1_px384,{4}
+animal_009_deer_notitle_Q2_px384,{4}
+animal_0010_elk_notitle_Q1_px384,{4}
+animal_0010_elk_notitle_Q2_px384,{4}
+animal_011_moose_notitle_Q1_px384,{4}
+animal_011_moose_notitle_Q2_px384,{4}
+animal_012_reindeer_notitle_Q1_px384,{4}
+animal_012_reindeer_notitle_Q2_px384,{4}
+animal_013_caribou_notitle_Q1_px384,{4}
+animal_013_caribou_notitle_Q2_px384,{4}
+animal_014_gazelle_notitle_Q1_px384,{4}
+animal_014_gazelle_notitle_Q2_px384,{4}
+animal_015_giraffe_notitle_Q1_px384,{4}
+animal_015_giraffe_notitle_Q2_px384,{4}
+animal_016_camel_notitle_Q1_px384,{4}
+animal_016_camel_notitle_Q2_px384,{4}
+animal_017_dromedarycamel_notitle_Q1_px384,{4}
+animal_017_dromedarycamel_notitle_Q2_px384,{4}
+animal_018_bactriancamel_notitle_Q1_px384,{4}
+animal_018_bactriancamel_notitle_Q2_px384,{4}
+animal_019_llama_notitle_Q1_px384,{4}
+animal_019_llama_notitle_Q2_px384,{4}
+animal_020_alpaca_notitle_Q1_px384,{4}
+animal_020_alpaca_notitle_Q2_px384,{4}
+animal_021_goat_notitle_Q1_px384,{4}
+animal_021_goat_notitle_Q2_px384,{4}
+animal_022_ibex_notitle_Q1_px384,{4}
+animal_022_ibex_notitle_Q2_px384,{4}
+animal_023_mountaingoat_notitle_Q1_px384,{4}
+animal_023_mountaingoat_notitle_Q2_px384,{4}
+animal_024_pronghorn_notitle_Q1_px384,{4}
+animal_024_pronghorn_notitle_Q2_px384,{4}
+animal_025_bighornsheep_notitle_Q1_px384,{4}
+animal_025_bighornsheep_notitle_Q2_px384,{4}
+animal_026_wildboar_notitle_Q1_px384,{4}
+animal_026_wildboar_notitle_Q2_px384,{4}
+animal_027_pig_notitle_Q1_px384,{4}
+animal_027_pig_notitle_Q2_px384,{4}
+animal_028_warthog_notitle_Q1_px384,{4}
+animal_028_warthog_notitle_Q2_px384,{4}
+animal_029_coyote_notitle_Q1_px384,{4}
+animal_029_coyote_notitle_Q2_px384,{4}
+animal_030_lynx_notitle_Q1_px384,{4}
+animal_030_lynx_notitle_Q2_px384,{4}
+animal_031_bobcat_notitle_Q1_px384,{4}
+animal_031_bobcat_notitle_Q2_px384,{4}
+animal_032_leopard_notitle_Q1_px384,{4}
+animal_032_leopard_notitle_Q2_px384,{4}
+animal_033_tiger_notitle_Q1_px384,{4}
+animal_033_tiger_notitle_Q2_px384,{4}
+animal_034_lion_notitle_Q1_px384,{4}
+animal_034_lion_notitle_Q2_px384,{4}
+animal_035_jaguar_notitle_Q1_px384,{4}
+animal_035_jaguar_notitle_Q2_px384,{4}
+animal_036_puma_notitle_Q1_px384,{4}
+animal_036_puma_notitle_Q2_px384,{4}
+animal_037_ocelot_notitle_Q1_px384,{4}
+animal_037_ocelot_notitle_Q2_px384,{4}
+animal_038_caracal_notitle_Q1_px384,{4}
+animal_038_caracal_notitle_Q2_px384,{4}
+animal_039_hyena_notitle_Q1_px384,{4}
+animal_039_hyena_notitle_Q2_px384,{4}
+animal_040_rabbit_notitle_Q1_px384,{4}
+animal_040_rabbit_notitle_Q2_px384,{4}
+animal_041_impala_notitle_Q1_px384,{4}
+animal_041_impala_notitle_Q2_px384,{4}
+animal_042_springbok_notitle_Q1_px384,{4}
+animal_042_springbok_notitle_Q2_px384,{4}
+animal_043_kudu_notitle_Q1_px384,{4}
+animal_043_kudu_notitle_Q2_px384,{4}
+animal_044_eland_notitle_Q1_px384,{4}
+animal_044_eland_notitle_Q2_px384,{4}
+animal_045_wildebeest_notitle_Q1_px384,{4}
+animal_045_wildebeest_notitle_Q2_px384,{4}
+animal_046_okapi_notitle_Q1_px384,{4}
+animal_046_okapi_notitle_Q2_px384,{4}
+animal_047_hippopotamus_notitle_Q1_px384,{4}
+animal_047_hippopotamus_notitle_Q2_px384,{4}
+animal_048_africanelephant_notitle_Q1_px384,{4}
+animal_048_africanelephant_notitle_Q2_px384,{4}
+animal_049_asianelephant_notitle_Q1_px384,{4}
+animal_049_asianelephant_notitle_Q2_px384,{4}
+animal_050_indianrhinoceros_notitle_Q1_px384,{4}
+animal_050_indianrhinoceros_notitle_Q2_px384,{4}
+animal_051_gnu_notitle_Q1_px384,{4}
+animal_051_gnu_notitle_Q2_px384,{4}
+animal_052_manedwolf_notitle_Q1_px384,{4}
+animal_052_manedwolf_notitle_Q2_px384,{4}
+animal_053_arcticfox_notitle_Q1_px384,{4}
+animal_053_arcticfox_notitle_Q2_px384,{4}
+animal_054_redfox_notitle_Q1_px384,{4}
+animal_054_redfox_notitle_Q2_px384,{4}
+animal_055_fennecfox_notitle_Q1_px384,{4}
+animal_055_fennecfox_notitle_Q2_px384,{4}
+animal_056_redwolf_notitle_Q1_px384,{4}
+animal_056_redwolf_notitle_Q2_px384,{4}
+animal_057_domesticdog_notitle_Q1_px384,{4}
+animal_057_domesticdog_notitle_Q2_px384,{4}
+animal_058_domesticcat_notitle_Q1_px384,{4}
+animal_058_domesticcat_notitle_Q2_px384,{4}
+animal_059_africanwilddog_notitle_Q1_px384,{4}
+animal_059_africanwilddog_notitle_Q2_px384,{4}
+animal_060_dingo_notitle_Q1_px384,{4}
+animal_060_dingo_notitle_Q2_px384,{4}
+animal_061_jackal_notitle_Q1_px384,{4}
+animal_061_jackal_notitle_Q2_px384,{4}
+animal_062_ostrich_notitle_Q1_px384,{2}
+animal_062_ostrich_notitle_Q2_px384,{2}
+animal_063_emu_notitle_Q1_px384,{2}
+animal_063_emu_notitle_Q2_px384,{2}
+animal_064_rhea_notitle_Q1_px384,{2}
+animal_064_rhea_notitle_Q2_px384,{2}
+animal_065_cassowary_notitle_Q1_px384,{2}
+animal_065_cassowary_notitle_Q2_px384,{2}
+animal_066_heron_notitle_Q1_px384,{2}
+animal_066_heron_notitle_Q2_px384,{2}
+animal_067_stork_notitle_Q1_px384,{2}
+animal_067_stork_notitle_Q2_px384,{2}
+animal_068_crane_notitle_Q1_px384,{2}
+animal_068_crane_notitle_Q2_px384,{2}
+animal_069_egret_notitle_Q1_px384,{2}
+animal_069_egret_notitle_Q2_px384,{2}
+animal_070_ibis_notitle_Q1_px384,{2}
+animal_070_ibis_notitle_Q2_px384,{2}
+animal_071_spoonbill_notitle_Q1_px384,{2}
+animal_071_spoonbill_notitle_Q2_px384,{2}
+animal_072_turkey_notitle_Q1_px384,{2}
+animal_072_turkey_notitle_Q2_px384,{2}
+animal_073_chicken_notitle_Q1_px384,{2}
+animal_073_chicken_notitle_Q2_px384,{2}
+animal_074_rooster_notitle_Q1_px384,{2}
+animal_074_rooster_notitle_Q2_px384,{2}
+animal_075_duck_notitle_Q1_px384,{2}
+animal_075_duck_notitle_Q2_px384,{2}
+animal_076_swan_notitle_Q1_px384,{2}
+animal_076_swan_notitle_Q2_px384,{2}
+animal_077_peacock_notitle_Q1_px384,{2}
+animal_077_peacock_notitle_Q2_px384,{2}
+animal_078_sandpiper_notitle_Q1_px384,{2}
+animal_078_sandpiper_notitle_Q2_px384,{2}
+animal_079_avocet_notitle_Q1_px384,{2}
+animal_079_avocet_notitle_Q2_px384,{2}
+animal_080_stilt_notitle_Q1_px384,{2}
+animal_080_stilt_notitle_Q2_px384,{2}
+animal_081_plover_notitle_Q1_px384,{2}
+animal_081_plover_notitle_Q2_px384,{2}
+animal_082_lapwing_notitle_Q1_px384,{2}
+animal_082_lapwing_notitle_Q2_px384,{2}
+animal_083_oystercatcher_notitle_Q1_px384,{2}
+animal_083_oystercatcher_notitle_Q2_px384,{2}
+animal_084_graywolf_notitle_Q1_px384,{4}
+animal_084_graywolf_notitle_Q2_px384,{4}
+animal_085_hare_notitle_Q1_px384,{4}
+animal_085_hare_notitle_Q2_px384,{4}
+animal_086_cheetah_notitle_Q1_px384,{4}
+animal_086_cheetah_notitle_Q2_px384,{4}
+animal_087_antelope_notitle_Q1_px384,{4}
+animal_087_antelope_notitle_Q2_px384,{4}
+animal_088_bison_notitle_Q1_px384,{4}
+animal_088_bison_notitle_Q2_px384,{4}
+animal_089_secretarybird_notitle_Q1_px384,{2}
+animal_089_secretarybird_notitle_Q2_px384,{2}
+animal_090_sheep_notitle_Q1_px384,{4}
+animal_090_sheep_notitle_Q2_px384,{4}
+animal_091_serval_notitle_Q1_px384,{4}
+animal_091_serval_notitle_Q2_px384,{4}
+shoe_001_notitle_Q1_px384,{2}
+shoe_001_notitle_Q2_px384,{2}
+shoe_002_notitle_Q1_px384,{1}
+shoe_002_notitle_Q2_px384,{1}
+shoe_003_notitle_Q1_px384,{2}
+shoe_003_notitle_Q2_px384,{2}
+shoe_004_notitle_Q1_px384,{1}
+shoe_004_notitle_Q2_px384,{1}
+shoe_005_notitle_Q1_px384,{1}
+shoe_005_notitle_Q2_px384,{1}
+shoe_006_notitle_Q1_px384,{1}
+shoe_006_notitle_Q2_px384,{1}
+shoe_007_notitle_Q1_px384,{1}
+shoe_007_notitle_Q2_px384,{1}
+shoe_008_notitle_Q1_px384,{3}
+shoe_008_notitle_Q2_px384,{3}
+shoe_009_notitle_Q1_px384,{3}
+shoe_009_notitle_Q2_px384,{3}
+shoe_0010_notitle_Q1_px384,{3}
+shoe_0010_notitle_Q2_px384,{3}
+shoe_011_notitle_Q1_px384,{3}
+shoe_011_notitle_Q2_px384,{3}
+shoe_012_notitle_Q1_px384,{1}
+shoe_012_notitle_Q2_px384,{1}
+shoe_013_notitle_Q1_px384,{3}
+shoe_013_notitle_Q2_px384,{3}
+shoe_014_notitle_Q1_px384,{3}
+shoe_014_notitle_Q2_px384,{3}
+shoe_015_notitle_Q1_px384,{3}
+shoe_015_notitle_Q2_px384,{3}
+shoe_016_notitle_Q1_px384,{3}
+shoe_016_notitle_Q2_px384,{3}
+shoe_017_notitle_Q1_px384,{3}
+shoe_017_notitle_Q2_px384,{3}
+shoe_018_notitle_Q1_px384,{3}
+shoe_018_notitle_Q2_px384,{3}
+shoe_019_notitle_Q1_px384,{3}
+shoe_019_notitle_Q2_px384,{3}
+shoe_020_notitle_Q1_px384,{1}
+shoe_020_notitle_Q2_px384,{2}
+shoe_021_notitle_Q1_px384,{2}
+shoe_021_notitle_Q2_px384,{2}
+shoe_022_notitle_Q1_px384,{1}
+shoe_022_notitle_Q2_px384,{1}
+shoe_023_notitle_Q1_px384,{1}
+shoe_023_notitle_Q2_px384,{1}
+shoe_024_notitle_Q1_px384,{3}
+shoe_024_notitle_Q2_px384,{3}
+car_001_notitle_Q1_px384,{3}
+car_001_notitle_Q2_px384,{5}
+car_002_notitle_Q1_px384,{3}
+car_002_notitle_Q2_px384,{5}
+car_003_notitle_Q1_px384,{3}
+car_003_notitle_Q2_px384,{5}
+car_004_notitle_Q1_px384,{5}
+car_004_notitle_Q2_px384,{5}
+car_005_notitle_Q1_px384,{3}
+car_005_notitle_Q2_px384,{5}
+car_006_notitle_Q1_px384,{3}
+car_006_notitle_Q2_px384,{5}
+car_007_notitle_Q1_px384,{5}
+car_007_notitle_Q2_px384,{5}
+car_008_notitle_Q1_px384,{5}
+car_008_notitle_Q2_px384,{5}
+car_009_notitle_Q1_px384,{3}
+car_009_notitle_Q2_px384,{5}
+car_0010_notitle_Q1_px384,{3}
+car_0010_notitle_Q2_px384,{5}
+car_011_notitle_Q1_px384,{3}
+car_011_notitle_Q2_px384,{3}
+car_012_notitle_Q1_px384,{3}
+car_012_notitle_Q2_px384,{5}
+car_013_notitle_Q1_px384,{3}
+car_013_notitle_Q2_px384,{5}
+car_044_notitle_Q1_px384,{3}
+car_044_notitle_Q2_px384,{3}
+car_045_notitle_Q1_px384,{3}
+car_045_notitle_Q2_px384,{3}
+car_046_notitle_Q1_px384,{3}
+car_046_notitle_Q2_px384,{3}
+car_047_notitle_Q1_px384,{3}
+car_047_notitle_Q2_px384,{3}
+car_048_notitle_Q1_px384,{3}
+car_048_notitle_Q2_px384,{3}
+car_049_notitle_Q1_px384,{3}
+car_049_notitle_Q2_px384,{3}
+car_050_notitle_Q1_px384,{3}
+car_050_notitle_Q2_px384,{3}
+car_051_notitle_Q1_px384,{3}
+car_051_notitle_Q2_px384,{3}
+car_052_notitle_Q1_px384,{3}
+car_052_notitle_Q2_px384,{3}
+car_053_notitle_Q1_px384,{3}
+car_053_notitle_Q2_px384,{3}
+car_054_notitle_Q1_px384,{3}
+car_054_notitle_Q2_px384,{3}
+car_055_notitle_Q1_px384,{3}
+car_055_notitle_Q2_px384,{3}
+car_056_notitle_Q1_px384,{3}
+car_056_notitle_Q2_px384,{3}
+car_057_notitle_Q1_px384,{3}
+car_057_notitle_Q2_px384,{3}
+car_058_notitle_Q1_px384,{3}
+car_058_notitle_Q2_px384,{3}
+car_059_notitle_Q1_px384,{4}
+car_059_notitle_Q2_px384,{4}
+car_060_notitle_Q1_px384,{4}
+car_060_notitle_Q2_px384,{4}
+car_061_notitle_Q1_px384,{4}
+car_061_notitle_Q2_px384,{4}
+car_062_notitle_Q1_px384,{4}
+car_062_notitle_Q2_px384,{4}
+car_063_notitle_Q1_px384,{4}
+car_063_notitle_Q2_px384,{4}
+car_064_notitle_Q1_px384,{4}
+car_064_notitle_Q2_px384,{4}
+car_065_notitle_Q1_px384,{4}
+car_065_notitle_Q2_px384,{4}
+car_066_notitle_Q1_px384,{4}
+car_066_notitle_Q2_px384,{4}
+car_067_notitle_Q1_px384,{4}
+car_067_notitle_Q2_px384,{4}
+car_068_notitle_Q1_px384,{4}
+car_068_notitle_Q2_px384,{4}
+car_069_notitle_Q1_px384,{4}
+car_069_notitle_Q2_px384,{4}
+car_070_notitle_Q1_px384,{4}
+car_070_notitle_Q2_px384,{4}
+car_071_notitle_Q1_px384,{4}
+car_071_notitle_Q2_px384,{4}
+car_072_notitle_Q1_px384,{4}
+car_072_notitle_Q2_px384,{4}
+car_073_notitle_Q1_px384,{4}
+car_073_notitle_Q2_px384,{4}
+car_074_notitle_Q1_px384,{3}
+car_074_notitle_Q2_px384,{5}
+car_075_notitle_Q1_px384,{3}
+car_075_notitle_Q2_px384,{5}
+flag_stars_001_notitle_Q1_px384,{12}
+flag_stars_001_notitle_Q2_px384,{12}
+flag_stars_002_notitle_Q1_px384,{10}
+flag_stars_002_notitle_Q2_px384,{7}
+flag_stars_003_notitle_Q1_px384,{5}
+flag_stars_003_notitle_Q2_px384,{5}
+flag_stars_004_notitle_Q1_px384,{4}
+flag_stars_004_notitle_Q2_px384,{4}
+flag_stars_005_notitle_Q1_px384,{4}
+flag_stars_005_notitle_Q2_px384,{4}
+flag_stars_006_notitle_Q1_px384,{3}
+flag_stars_006_notitle_Q2_px384,{3}
+flag_stars_007_notitle_Q1_px384,{3}
+flag_stars_007_notitle_Q2_px384,{3}
+flag_stars_008_notitle_Q1_px384,{5}
+flag_stars_008_notitle_Q2_px384,{5}
+flag_stars_009_notitle_Q1_px384,{3}
+flag_stars_009_notitle_Q2_px384,{3}
+flag_stars_0010_notitle_Q1_px384,{8}
+flag_stars_0010_notitle_Q2_px384,{8}
+flag_stars_011_notitle_Q1_px384,{10}
+flag_stars_011_notitle_Q2_px384,{10}
+flag_stars_012_notitle_Q1_px384,{9}
+flag_stars_012_notitle_Q2_px384,{9}
+flag_stars_013_notitle_Q1_px384,{5}
+flag_stars_013_notitle_Q2_px384,{5}
+flag_stars_014_notitle_Q1_px384,{5}
+flag_stars_014_notitle_Q2_px384,{5}
+flag_stars_015_notitle_Q1_px384,{17}
+flag_stars_015_notitle_Q2_px384,{17}
+flag_stars_016_notitle_Q1_px384,{10}
+flag_stars_016_notitle_Q2_px384,{10}
+flag_stars_017_notitle_Q1_px384,{5}
+flag_stars_017_notitle_Q2_px384,{5}
+flag_stars_018_notitle_Q1_px384,{2}
+flag_stars_018_notitle_Q2_px384,{2}
+flag_stars_019_notitle_Q1_px384,{7}
+flag_stars_019_notitle_Q2_px384,{7}
+flag_stars_020_notitle_Q1_px384,{7}
+flag_stars_020_notitle_Q2_px384,{7}
+flag_stars_021_notitle_Q1_px384,{50}
+flag_stars_021_notitle_Q2_px384,{50}
+flag_stars_022_notitle_Q1_px384,{12}
+flag_stars_022_notitle_Q2_px384,{12}
+flag_stars_023_notitle_Q1_px384,{50}
+flag_stars_023_notitle_Q2_px384,{50}
+flag_stars_024_notitle_Q1_px384,{5}
+flag_stars_024_notitle_Q2_px384,{5}
+flag_stars_025_notitle_Q1_px384,{8}
+flag_stars_025_notitle_Q2_px384,{8}
+flag_stars_026_notitle_Q1_px384,{5}
+flag_stars_026_notitle_Q2_px384,{5}
+Flag_of_Uruguay_stripes_8_384,{9}
+Flag_of_Uruguay_stripes_8_384_1,{9}
+Flag_of_Cuba_stripes_4_384,{3}
+Flag_of_Cuba_stripes_4_384_1,{3}
+Flag_of_Malaysia_stripes_13_384,{14}
+Flag_of_Malaysia_stripes_13_384_1,{14}
+Flag_of_Cuba_stripes_6_384,{5}
+Flag_of_Cuba_stripes_6_384_1,{5}
+Flag_of_Uruguay_stripes_10_384,{9}
+Flag_of_Uruguay_stripes_10_384_1,{9}
+Flag_of_Zimbabwe_stripes_8_384,{7}
+Flag_of_Zimbabwe_stripes_8_384_1,{7}
+Flag_of_the_United_States_stripes_14_384,{13}
+Flag_of_the_United_States_stripes_14_384_1,{13}
+Flag_of_Thailand_stripes_4_384,{4}
+Flag_of_Thailand_stripes_4_384_1,{4}
+Flag_of_Thailand_stripes_6_384,{5}
+Flag_of_Thailand_stripes_6_384_1,{5}
+Flag_of_Greece_stripes_8_384,{9}
+Flag_of_Greece_stripes_8_384_1,{9}
+Flag_of_the_United_States_stripes_12_384,{13}
+Flag_of_the_United_States_stripes_12_384_1,{13}
+Flag_of_Malaysia_stripes_15_384,{14}
+Flag_of_Malaysia_stripes_15_384_1,{14}
+Flag_of_Greece_stripes_10_384,{9}
+Flag_of_Greece_stripes_10_384_1,{9}
+Flag_of_Zimbabwe_stripes_6_384,{5}
+Flag_of_Zimbabwe_stripes_6_384_1,{5}
+chess_pieces_001_remove_notitle_px384_prompt1,{16}
+chess_pieces_001_remove_notitle_px384_prompt2,{16}
+chess_pieces_001_replace_notitle_px384_prompt1,{2}
+chess_pieces_001_replace_notitle_px384_prompt2,{2}
+chess_pieces_002_remove_notitle_px384_prompt1,{16}
+chess_pieces_002_remove_notitle_px384_prompt2,{16}
+chess_pieces_002_replace_notitle_px384_prompt1,{2}
+chess_pieces_002_replace_notitle_px384_prompt2,{2}
+chess_pieces_003_remove_notitle_px384_prompt1,{16}
+chess_pieces_003_remove_notitle_px384_prompt2,{16}
+chess_pieces_003_replace_notitle_px384_prompt1,{2}
+chess_pieces_003_replace_notitle_px384_prompt2,{2}
+chess_pieces_004_remove_notitle_px384_prompt1,{16}
+chess_pieces_004_remove_notitle_px384_prompt2,{16}
+chess_pieces_004_replace_notitle_px384_prompt1,{0}
+chess_pieces_004_replace_notitle_px384_prompt2,{0}
+chess_pieces_005_remove_notitle_px384_prompt1,{16}
+chess_pieces_005_remove_notitle_px384_prompt2,{16}
+chess_pieces_005_replace_notitle_px384_prompt1,{2}
+chess_pieces_005_replace_notitle_px384_prompt2,{4}
+chess_pieces_006_remove_notitle_px384_prompt1,{16}
+chess_pieces_006_remove_notitle_px384_prompt2,{16}
+chess_pieces_006_replace_notitle_px384_prompt1,{2}
+chess_pieces_006_replace_notitle_px384_prompt2,{2}
+chess_pieces_007_remove_notitle_px384_prompt1,{16}
+chess_pieces_007_remove_notitle_px384_prompt2,{16}
+chess_pieces_007_replace_notitle_px384_prompt1,{2}
+chess_pieces_007_replace_notitle_px384_prompt2,{2}
+chess_pieces_008_remove_notitle_px384_prompt1,{16}
+chess_pieces_008_remove_notitle_px384_prompt2,{16}
+chess_pieces_008_replace_notitle_px384_prompt1,{2}
+chess_pieces_008_replace_notitle_px384_prompt2,{2}
+chess_pieces_009_remove_notitle_px384_prompt1,{16}
+chess_pieces_009_remove_notitle_px384_prompt2,{16}
+chess_pieces_009_replace_notitle_px384_prompt1,{4}
+chess_pieces_009_replace_notitle_px384_prompt2,{4}
+chess_pieces_010_remove_notitle_px384_prompt1,{16}
+chess_pieces_010_remove_notitle_px384_prompt2,{16}
+chess_pieces_010_replace_notitle_px384_prompt1,{2}
+chess_pieces_010_replace_notitle_px384_prompt2,{4}
+chess_pieces_011_remove_notitle_px384_prompt1,{16}
+chess_pieces_011_remove_notitle_px384_prompt2,{16}
+chess_pieces_011_replace_notitle_px384_prompt1,{2}
+chess_pieces_011_replace_notitle_px384_prompt2,{4}
+chess_pieces_012_remove_notitle_px384_prompt1,{16}
+chess_pieces_012_remove_notitle_px384_prompt2,{16}
+chess_pieces_012_replace_notitle_px384_prompt1,{4}
+chess_pieces_012_replace_notitle_px384_prompt2,{4}
+xiangqi_pieces_001_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_001_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_001_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_001_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_002_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_002_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_002_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_002_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_003_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_003_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_003_replace_notitle_px384_prompt1,{4}
+xiangqi_pieces_003_replace_notitle_px384_prompt2,{4}
+xiangqi_pieces_004_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_004_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_004_replace_notitle_px384_prompt1,{4}
+xiangqi_pieces_004_replace_notitle_px384_prompt2,{4}
+xiangqi_pieces_005_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_005_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_005_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_005_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_006_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_006_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_006_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_006_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_007_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_007_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_007_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_007_replace_notitle_px384_prompt2,{4}
+xiangqi_pieces_008_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_008_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_008_replace_notitle_px384_prompt1,{4}
+xiangqi_pieces_008_replace_notitle_px384_prompt2,{4}
+xiangqi_pieces_009_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_009_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_009_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_009_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_010_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_010_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_010_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_010_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_011_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_011_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_011_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_011_replace_notitle_px384_prompt2,{2}
+xiangqi_pieces_012_remove_notitle_px384_prompt1,{32}
+xiangqi_pieces_012_remove_notitle_px384_prompt2,{32}
+xiangqi_pieces_012_replace_notitle_px384_prompt1,{2}
+xiangqi_pieces_012_replace_notitle_px384_prompt2,{2}
+sudoku_grid_01_row_add_first_row_notitle_px384_Q1,{9}
+sudoku_grid_01_row_add_first_row_notitle_px384_Q2,{9}
+sudoku_grid_02_row_add_last_row_notitle_px384_Q1,{9}
+sudoku_grid_02_row_add_last_row_notitle_px384_Q2,{9}
+sudoku_grid_03_col_add_first_col_notitle_px384_Q1,{9}
+sudoku_grid_03_col_add_first_col_notitle_px384_Q2,{9}
+sudoku_grid_04_col_add_last_col_notitle_px384_Q1,{9}
+sudoku_grid_04_col_add_last_col_notitle_px384_Q2,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px384_Q1,{9}
+sudoku_grid_05_row_remove_first_row_notitle_px384_Q2,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px384_Q1,{9}
+sudoku_grid_06_row_remove_last_row_notitle_px384_Q2,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px384_Q1,{9}
+sudoku_grid_07_col_remove_first_col_notitle_px384_Q2,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px384_Q1,{9}
+sudoku_grid_08_col_remove_last_col_notitle_px384_Q2,{9}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px384_Q1,{9}
+xiangqi_grid_01_row_remove_row_before_river_notitle_px384_Q2,{11}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px384_Q1,{9}
+xiangqi_grid_02_row_remove_row_after_river_notitle_px384_Q2,{11}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px384_Q1,{11}
+xiangqi_grid_03_row_add_row_in_river_top_notitle_px384_Q2,{11}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px384_Q1,{9}
+xiangqi_grid_04_row_add_row_in_river_bottom_notitle_px384_Q2,{11}
+xiangqi_grid_05_col_remove_first_col_notitle_px384_Q1,{19}
+xiangqi_grid_05_col_remove_first_col_notitle_px384_Q2,{19}
+xiangqi_grid_06_col_remove_last_col_notitle_px384_Q1,{19}
+xiangqi_grid_06_col_remove_last_col_notitle_px384_Q2,{19}
+xiangqi_grid_07_col_add_first_col_notitle_px384_Q1,{19}
+xiangqi_grid_07_col_add_first_col_notitle_px384_Q2,{19}
+xiangqi_grid_08_col_add_last_col_notitle_px384_Q1,{19}
+xiangqi_grid_08_col_add_last_col_notitle_px384_Q2,{19}
+chess_grid_01_row_remove_first_row_notitle_px384_Q1,{8}
+chess_grid_01_row_remove_first_row_notitle_px384_Q2,{8}
+chess_grid_02_row_remove_last_row_notitle_px384_Q1,{8}
+chess_grid_02_row_remove_last_row_notitle_px384_Q2,{8}
+chess_grid_03_row_add_first_row_notitle_px384_Q1,{8}
+chess_grid_03_row_add_first_row_notitle_px384_Q2,{8}
+chess_grid_04_row_add_last_row_notitle_px384_Q1,{8}
+chess_grid_04_row_add_last_row_notitle_px384_Q2,{8}
+chess_grid_05_col_remove_first_col_notitle_px384_Q1,{8}
+chess_grid_05_col_remove_first_col_notitle_px384_Q2,{8}
+chess_grid_06_col_remove_last_col_notitle_px384_Q1,{8}
+chess_grid_06_col_remove_last_col_notitle_px384_Q2,{8}
+chess_grid_07_col_add_first_col_notitle_px384_Q1,{8}
+chess_grid_07_col_add_first_col_notitle_px384_Q2,{8}
+chess_grid_08_col_add_last_col_notitle_px384_Q1,{8}
+chess_grid_08_col_add_last_col_notitle_px384_Q2,{8}
+go_grid_01_remove_row_px384_Q1,{19}
+go_grid_01_remove_row_px384_Q2,{19}
+go_grid_02_remove_col_px384_Q1,{19}
+go_grid_02_remove_col_px384_Q2,{19}
+go_grid_03_add_row_px384_Q1,{19}
+go_grid_03_add_row_px384_Q2,{19}
+go_grid_04_add_col_px384_Q1,{19}
+go_grid_04_add_col_px384_Q2,{19}
+VerticalHorizontal_001_Q1_notitle_px384,{No}
+VerticalHorizontal_001_Q2_notitle_px384,{No}
+VerticalHorizontal_002_Q1_notitle_px384,{No}
+VerticalHorizontal_002_Q2_notitle_px384,{No}
+VerticalHorizontal_003_Q1_notitle_px384,{No}
+VerticalHorizontal_003_Q2_notitle_px384,{No}
+VerticalHorizontal_004_Q1_notitle_px384,{No}
+VerticalHorizontal_004_Q2_notitle_px384,{No}
+VerticalHorizontal_005_Q1_notitle_px384,{No}
+VerticalHorizontal_005_Q2_notitle_px384,{No}
+VerticalHorizontal_006_Q1_notitle_px384,{No}
+VerticalHorizontal_006_Q2_notitle_px384,{No}
+VerticalHorizontal_007_Q1_notitle_px384,{No}
+VerticalHorizontal_007_Q2_notitle_px384,{No}
+VerticalHorizontal_008_Q1_notitle_px384,{No}
+VerticalHorizontal_008_Q2_notitle_px384,{No}
+VerticalHorizontal_009_Q1_notitle_px384,{No}
+VerticalHorizontal_009_Q2_notitle_px384,{No}
+VerticalHorizontal_010_Q1_notitle_px384,{No}
+VerticalHorizontal_010_Q2_notitle_px384,{No}
+VerticalHorizontal_011_Q1_notitle_px384,{No}
+VerticalHorizontal_011_Q2_notitle_px384,{No}
+VerticalHorizontal_012_Q1_notitle_px384,{No}
+VerticalHorizontal_012_Q2_notitle_px384,{No}
+MullerLyer_001_Q1_notitle_px384,{Yes}
+MullerLyer_001_Q2_notitle_px384,{Yes}
+MullerLyer_002_Q1_notitle_px384,{No}
+MullerLyer_002_Q2_notitle_px384,{No}
+MullerLyer_003_Q1_notitle_px384,{No}
+MullerLyer_003_Q2_notitle_px384,{Yes}
+MullerLyer_004_Q1_notitle_px384,{No}
+MullerLyer_004_Q2_notitle_px384,{No}
+MullerLyer_005_Q1_notitle_px384,{No}
+MullerLyer_005_Q2_notitle_px384,{Yes}
+MullerLyer_006_Q1_notitle_px384,{No}
+MullerLyer_006_Q2_notitle_px384,{No}
+MullerLyer_007_Q1_notitle_px384,{No}
+MullerLyer_007_Q2_notitle_px384,{Yes}
+MullerLyer_008_Q1_notitle_px384,{No}
+MullerLyer_008_Q2_notitle_px384,{No}
+MullerLyer_009_Q1_notitle_px384,{Yes}
+MullerLyer_009_Q2_notitle_px384,{Yes}
+MullerLyer_010_Q1_notitle_px384,{No}
+MullerLyer_010_Q2_notitle_px384,{No}
+MullerLyer_011_Q1_notitle_px384,{Yes}
+MullerLyer_011_Q2_notitle_px384,{Yes}
+MullerLyer_012_Q1_notitle_px384,{No}
+MullerLyer_012_Q2_notitle_px384,{No}
+MullerLyer_013_Q1_notitle_px384,{Yes}
+MullerLyer_013_Q2_notitle_px384,{Yes}
+MullerLyer_014_Q1_notitle_px384,{No}
+MullerLyer_014_Q2_notitle_px384,{No}
+MullerLyer_015_Q1_notitle_px384,{Yes}
+MullerLyer_015_Q2_notitle_px384,{Yes}
+MullerLyer_016_Q1_notitle_px384,{No}
+MullerLyer_016_Q2_notitle_px384,{No}
+MullerLyer_017_Q1_notitle_px384,{No}
+MullerLyer_017_Q2_notitle_px384,{Yes}
+MullerLyer_018_Q1_notitle_px384,{No}
+MullerLyer_018_Q2_notitle_px384,{Yes}
+MullerLyer_019_Q1_notitle_px384,{No}
+MullerLyer_019_Q2_notitle_px384,{Yes}
+MullerLyer_020_Q1_notitle_px384,{No}
+MullerLyer_020_Q2_notitle_px384,{No}
+MullerLyer_021_Q1_notitle_px384,{No}
+MullerLyer_021_Q2_notitle_px384,{Yes}
+MullerLyer_022_Q1_notitle_px384,{No}
+MullerLyer_022_Q2_notitle_px384,{No}
+MullerLyer_023_Q1_notitle_px384,{Yes}
+MullerLyer_023_Q2_notitle_px384,{Yes}
+MullerLyer_024_Q1_notitle_px384,{No}
+MullerLyer_024_Q2_notitle_px384,{No}
+Ebbinghaus_001_Q1_notitle_px384,{Yes}
+Ebbinghaus_001_Q2_notitle_px384,{Yes}
+Ebbinghaus_002_Q1_notitle_px384,{Yes}
+Ebbinghaus_002_Q2_notitle_px384,{Yes}
+Ebbinghaus_003_Q1_notitle_px384,{Yes}
+Ebbinghaus_003_Q2_notitle_px384,{Yes}
+Ebbinghaus_004_Q1_notitle_px384,{Yes}
+Ebbinghaus_004_Q2_notitle_px384,{Yes}
+Ebbinghaus_005_Q1_notitle_px384,{Yes}
+Ebbinghaus_005_Q2_notitle_px384,{Yes}
+Ebbinghaus_006_Q1_notitle_px384,{Yes}
+Ebbinghaus_006_Q2_notitle_px384,{Yes}
+Ebbinghaus_007_Q1_notitle_px384,{Yes}
+Ebbinghaus_007_Q2_notitle_px384,{Yes}
+Ebbinghaus_008_Q1_notitle_px384,{Yes}
+Ebbinghaus_008_Q2_notitle_px384,{Yes}
+Ebbinghaus_009_Q1_notitle_px384,{Yes}
+Ebbinghaus_009_Q2_notitle_px384,{Yes}
+Ebbinghaus_010_Q1_notitle_px384,{Yes}
+Ebbinghaus_010_Q2_notitle_px384,{Yes}
+Ebbinghaus_011_Q1_notitle_px384,{Yes}
+Ebbinghaus_011_Q2_notitle_px384,{Yes}
+Ebbinghaus_012_Q1_notitle_px384,{Yes}
+Ebbinghaus_012_Q2_notitle_px384,{Yes}
+Ebbinghaus_013_Q1_notitle_px384,{Yes}
+Ebbinghaus_013_Q2_notitle_px384,{Yes}
+Ebbinghaus_014_Q1_notitle_px384,{Yes}
+Ebbinghaus_014_Q2_notitle_px384,{Yes}
+Ebbinghaus_015_Q1_notitle_px384,{Yes}
+Ebbinghaus_015_Q2_notitle_px384,{Yes}
+Ebbinghaus_016_Q1_notitle_px384,{Yes}
+Ebbinghaus_016_Q2_notitle_px384,{Yes}
+Ebbinghaus_017_Q1_notitle_px384,{Yes}
+Ebbinghaus_017_Q2_notitle_px384,{Yes}
+Ebbinghaus_018_Q1_notitle_px384,{Yes}
+Ebbinghaus_018_Q2_notitle_px384,{Yes}
+Ebbinghaus_019_Q1_notitle_px384,{Yes}
+Ebbinghaus_019_Q2_notitle_px384,{Yes}
+Ebbinghaus_020_Q1_notitle_px384,{Yes}
+Ebbinghaus_020_Q2_notitle_px384,{Yes}
+Ebbinghaus_021_Q1_notitle_px384,{Yes}
+Ebbinghaus_021_Q2_notitle_px384,{Yes}
+Ebbinghaus_022_Q1_notitle_px384,{Yes}
+Ebbinghaus_022_Q2_notitle_px384,{No}
+Ebbinghaus_023_Q1_notitle_px384,{Yes}
+Ebbinghaus_023_Q2_notitle_px384,{Yes}
+Ebbinghaus_024_Q1_notitle_px384,{Yes}
+Ebbinghaus_024_Q2_notitle_px384,{No}
+Ponzo_001_Q1_notitle_px384,{Yes}
+Ponzo_001_Q2_notitle_px384,{Yes}
+Ponzo_002_Q1_notitle_px384,{Yes}
+Ponzo_002_Q2_notitle_px384,{Yes}
+Ponzo_003_Q1_notitle_px384,{Yes}
+Ponzo_003_Q2_notitle_px384,{Yes}
+Ponzo_004_Q1_notitle_px384,{Yes}
+Ponzo_004_Q2_notitle_px384,{Yes}
+Ponzo_005_Q1_notitle_px384,{Yes}
+Ponzo_005_Q2_notitle_px384,{Yes}
+Ponzo_006_Q1_notitle_px384,{Yes}
+Ponzo_006_Q2_notitle_px384,{Yes}
+Ponzo_007_Q1_notitle_px384,{No}
+Ponzo_007_Q2_notitle_px384,{No}
+Ponzo_008_Q1_notitle_px384,{Yes}
+Ponzo_008_Q2_notitle_px384,{Yes}
+Ponzo_009_Q1_notitle_px384,{No}
+Ponzo_009_Q2_notitle_px384,{No}
+Ponzo_010_Q1_notitle_px384,{Yes}
+Ponzo_010_Q2_notitle_px384,{No}
+Ponzo_011_Q1_notitle_px384,{No}
+Ponzo_011_Q2_notitle_px384,{No}
+Ponzo_012_Q1_notitle_px384,{Yes}
+Ponzo_012_Q2_notitle_px384,{No}
+Ponzo_013_Q1_notitle_px384,{Yes}
+Ponzo_013_Q2_notitle_px384,{Yes}
+Ponzo_014_Q1_notitle_px384,{Yes}
+Ponzo_014_Q2_notitle_px384,{Yes}
+Ponzo_015_Q1_notitle_px384,{Yes}
+Ponzo_015_Q2_notitle_px384,{Yes}
+Ponzo_016_Q1_notitle_px384,{Yes}
+Ponzo_016_Q2_notitle_px384,{Yes}
+Ponzo_017_Q1_notitle_px384,{Yes}
+Ponzo_017_Q2_notitle_px384,{No}
+Ponzo_018_Q1_notitle_px384,{Yes}
+Ponzo_018_Q2_notitle_px384,{Yes}
+Ponzo_019_Q1_notitle_px384,{No}
+Ponzo_019_Q2_notitle_px384,{No}
+Ponzo_020_Q1_notitle_px384,{Yes}
+Ponzo_020_Q2_notitle_px384,{Yes}
+Ponzo_021_Q1_notitle_px384,{No}
+Ponzo_021_Q2_notitle_px384,{No}
+Ponzo_022_Q1_notitle_px384,{Yes}
+Ponzo_022_Q2_notitle_px384,{Yes}
+Ponzo_023_Q1_notitle_px384,{No}
+Ponzo_023_Q2_notitle_px384,{No}
+Ponzo_024_Q1_notitle_px384,{Yes}
+Ponzo_024_Q2_notitle_px384,{No}
+Poggendorff_001_Q1_notitle_px384,{No}
+Poggendorff_001_Q2_notitle_px384,{No}
+Poggendorff_002_Q1_notitle_px384,{No}
+Poggendorff_002_Q2_notitle_px384,{Yes}
+Poggendorff_003_Q1_notitle_px384,{No}
+Poggendorff_003_Q2_notitle_px384,{No}
+Poggendorff_004_Q1_notitle_px384,{No}
+Poggendorff_004_Q2_notitle_px384,{No}
+Poggendorff_005_Q1_notitle_px384,{No}
+Poggendorff_005_Q2_notitle_px384,{No}
+Poggendorff_006_Q1_notitle_px384,{No}
+Poggendorff_006_Q2_notitle_px384,{No}
+Poggendorff_007_Q1_notitle_px384,{No}
+Poggendorff_007_Q2_notitle_px384,{No}
+Poggendorff_008_Q1_notitle_px384,{No}
+Poggendorff_008_Q2_notitle_px384,{No}
+Poggendorff_009_Q1_notitle_px384,{No}
+Poggendorff_009_Q2_notitle_px384,{No}
+Poggendorff_010_Q1_notitle_px384,{No}
+Poggendorff_010_Q2_notitle_px384,{No}
+Poggendorff_011_Q1_notitle_px384,{No}
+Poggendorff_011_Q2_notitle_px384,{No}
+Poggendorff_012_Q1_notitle_px384,{No}
+Poggendorff_012_Q2_notitle_px384,{No}
+Poggendorff_013_Q1_notitle_px384,{No}
+Poggendorff_013_Q2_notitle_px384,{No}
+Poggendorff_014_Q1_notitle_px384,{No}
+Poggendorff_014_Q2_notitle_px384,{No}
+Poggendorff_015_Q1_notitle_px384,{No}
+Poggendorff_015_Q2_notitle_px384,{No}
+Poggendorff_016_Q1_notitle_px384,{No}
+Poggendorff_016_Q2_notitle_px384,{No}
+Poggendorff_017_Q1_notitle_px384,{No}
+Poggendorff_017_Q2_notitle_px384,{No}
+Poggendorff_018_Q1_notitle_px384,{No}
+Poggendorff_018_Q2_notitle_px384,{No}
+Poggendorff_019_Q1_notitle_px384,{No}
+Poggendorff_019_Q2_notitle_px384,{No}
+Poggendorff_020_Q1_notitle_px384,{No}
+Poggendorff_020_Q2_notitle_px384,{No}
+Poggendorff_021_Q1_notitle_px384,{No}
+Poggendorff_021_Q2_notitle_px384,{No}
+Poggendorff_022_Q1_notitle_px384,{No}
+Poggendorff_022_Q2_notitle_px384,{No}
+Poggendorff_023_Q1_notitle_px384,{No}
+Poggendorff_023_Q2_notitle_px384,{No}
+Poggendorff_024_Q1_notitle_px384,{No}
+Poggendorff_024_Q2_notitle_px384,{No}
+Zollner_001_Q1_notitle_px384,{Yes}
+Zollner_001_Q2_notitle_px384,{Yes}
+Zollner_002_Q1_notitle_px384,{Yes}
+Zollner_002_Q2_notitle_px384,{Yes}
+Zollner_003_Q1_notitle_px384,{Yes}
+Zollner_003_Q2_notitle_px384,{Yes}
+Zollner_004_Q1_notitle_px384,{Yes}
+Zollner_004_Q2_notitle_px384,{Yes}
+Zollner_005_Q1_notitle_px384,{Yes}
+Zollner_005_Q2_notitle_px384,{Yes}
+Zollner_006_Q1_notitle_px384,{Yes}
+Zollner_006_Q2_notitle_px384,{Yes}
+Zollner_007_Q1_notitle_px384,{Yes}
+Zollner_007_Q2_notitle_px384,{Yes}
+Zollner_008_Q1_notitle_px384,{Yes}
+Zollner_008_Q2_notitle_px384,{Yes}
+Zollner_009_Q1_notitle_px384,{Yes}
+Zollner_009_Q2_notitle_px384,{Yes}
+Zollner_010_Q1_notitle_px384,{Yes}
+Zollner_010_Q2_notitle_px384,{Yes}
+Zollner_011_Q1_notitle_px384,{Yes}
+Zollner_011_Q2_notitle_px384,{Yes}
+Zollner_012_Q1_notitle_px384,{Yes}
+Zollner_012_Q2_notitle_px384,{Yes}
+Zollner_013_Q1_notitle_px384,{Yes}
+Zollner_013_Q2_notitle_px384,{Yes}
+Zollner_014_Q1_notitle_px384,{Yes}
+Zollner_014_Q2_notitle_px384,{Yes}
+Zollner_015_Q1_notitle_px384,{Yes}
+Zollner_015_Q2_notitle_px384,{Yes}
+Zollner_016_Q1_notitle_px384,{Yes}
+Zollner_016_Q2_notitle_px384,{Yes}
+Zollner_017_Q1_notitle_px384,{Yes}
+Zollner_017_Q2_notitle_px384,{Yes}
+Zollner_018_Q1_notitle_px384,{Yes}
+Zollner_018_Q2_notitle_px384,{Yes}
+Zollner_019_Q1_notitle_px384,{No}
+Zollner_019_Q2_notitle_px384,{Yes}
+Zollner_020_Q1_notitle_px384,{Yes}
+Zollner_020_Q2_notitle_px384,{Yes}
+Zollner_021_Q1_notitle_px384,{No}
+Zollner_021_Q2_notitle_px384,{Yes}
+Zollner_022_Q1_notitle_px384,{Yes}
+Zollner_022_Q2_notitle_px384,{Yes}
+Zollner_023_Q1_notitle_px384,{No}
+Zollner_023_Q2_notitle_px384,{Yes}
+Zollner_024_Q1_notitle_px384,{Yes}
+Zollner_024_Q2_notitle_px384,{Yes}
+dice_001_remove_notitle_px384_prompt1,{3}
+dice_001_remove_notitle_px384_prompt2,{3}
+dice_001_replace_notitle_px384_prompt1,{4}
+dice_001_replace_notitle_px384_prompt2,{5}
+dice_002_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell E5.
+
+- The rows are numbered 1 to 7 from top to bottom.
+- The columns are labeled A to G from left to right.
+
+So, cell E5 is the 5th row and the 5th column (E).
+
+Looking at row 5, the cells are:
+- A5: 1 circle
+- B5: 2 circles
+- C5: 3 circles
+- D5: 4 circles
+- E5: ? circles (this is what we need)
+- F5: 1 circle
+- G5: 1 circle
+
+Looking at the pattern in column E:
+- E1: 4 circles
+- E2: 4 circles
+- E3: 4 circles
+- E4: 4 circles
+- E5: 4 circles
+- E6: 4 circles
+- E7: 4 circles
+
+All cells in column E have exactly 4 circles.
+
+Therefore, cell E5 has 4 circles.
+
+{4}"
+dice_002_remove_notitle_px384_prompt2,{7}
+dice_002_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell E5.
+
+- The rows are numbered 1 through 7 from top to bottom.
+- The columns are labeled A through G from left to right.
+
+So, cell E5 is the 5th row (row 5) and the 5th column (column E).
+
+Looking at row 5, the cells are:
+- A5: has 1 circle
+- B5: has 2 circles
+- C5: has 3 circles
+- D5: has 4 circles
+- E5: has 4 circles (but one is missing or different)
+- F5: has 3 circles
+- G5: has 1 circle
+
+Wait, let me look more carefully at E5.
+
+In row 5, column E, I see a pattern. Looking at the grid, in row 5, column E, there are 4 circles arranged in a diagonal, but one of them is replaced by a square (or a different symbol).
+
+Looking at the image again, in cell E5, there is a square where a circle should be. So, instead of 4 circles, there are 3 circles and 1 square.
+
+The question asks for the number of circles. So, I need to count only the circles, not the square.
+
+In cell E5, there are 3 circles.
+
+{3}"
+dice_002_replace_notitle_px384_prompt2,{9}
+dice_003_remove_notitle_px384_prompt1,{9}
+dice_003_remove_notitle_px384_prompt2,{9}
+dice_003_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The columns are labeled A through H at the bottom.
+- The rows are labeled 1 through 8 at the top.
+
+So, cell D4 is the intersection of row 4 and column D.
+
+Looking at row 4, column D:
+- The cell contains a pattern of dots.
+- It appears to be a 3x3 grid with dots in all positions except the center.
+
+Counting the dots in cell D4:
+- Top row: 3 dots
+- Middle row: 1 dot (the center is empty)
+- Bottom row: 3 dots
+
+Wait, let me re-examine the image.
+
+Looking at cell D4 more carefully:
+- It's a square cell.
+- I can see 3 dots in the top row.
+- 1 dot in the middle row (center position).
+- 3 dots in the bottom row.
+
+That's 3 + 1 + 3 = 7 dots.
+
+But let me check if the center is actually empty. Looking at the image, in row 4, column D, the middle cell is empty, and the other 8 cells have dots.
+
+So, total dots in cell D4: 8.
+
+Wait, let me count again.
+
+Actually, looking at the image, cell D4 has 3 dots in the top row, 3 dots in the bottom row, and 1 dot in the middle row (not the center, but the middle of the cell?).
+
+No, looking at the grid, it's a 3x3 grid of dots within the cell.
+
+In cell D4:
+- Top row: 3 dots
+- Middle row: 3 dots
+- Bottom row: 3 dots
+
+That's 9 dots.
+
+But looking at the image, the middle row has 3 dots, not 1.
+
+Actually, looking at the image again, in row 4, column D, there are 3 dots in the top row, 3 dots in the middle row, and 3 dots in the bottom row.
+
+That's 9 dots.
+
+But let me check the pattern. The cell is a 3x3 grid, and it appears to be filled with dots.
+
+Looking at the image, in cell D4, all 9 positions have dots.
+
+So, the answer is 9.
+
+{9}"
+dice_003_replace_notitle_px384_prompt2,{9}
+dice_004_remove_notitle_px384_prompt1,{5}
+dice_004_remove_notitle_px384_prompt2,{9}
+dice_004_replace_notitle_px384_prompt1,{9}
+dice_004_replace_notitle_px384_prompt2,{9}
+dice_005_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 to 10 from top to bottom.
+- The columns are labeled A to J from left to right.
+
+So, G4 is the cell in row 4, column G.
+
+Looking at row 4, I can see the pattern of dots in each column:
+
+- Column A (leftmost): has 1 dot in row 4.
+- Column B: has 1 dot in row 4.
+- Column C: has 1 dot in row 4.
+- Column D: has 1 dot in row 4.
+- Column E: has 1 dot in row 4.
+- Column F: has 1 dot in row 4.
+- Column G: has 1 dot in row 4.
+- Column H: has 1 dot in row 4.
+- Column I: has 1 dot in row 4.
+- Column J: has 1 dot in row 4.
+
+Wait, that doesn't seem right. Let me look again.
+
+Actually, looking at the grid more carefully, I see that in row 4, each column has exactly one dot, and it's positioned at the same relative location in each column.
+
+But the question is specifically about cell G4, which is column G, row 4.
+
+Looking at column G (the 7th column from the left, since A=1, B=2, ..., G=7), and row 4.
+
+In row 4, column G, there is one dot.
+
+{1}"
+dice_005_remove_notitle_px384_prompt2,{9}
+dice_005_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell G4.
+
+- The rows are numbered 1 to 10 from top to bottom.
+- The columns are labeled A to J from left to right.
+
+So, G4 is the cell in row 4, column G.
+
+Looking at row 4, I can see the pattern of dots in each column:
+
+- Column A (leftmost): has 1 dot in row 4
+- Column B: has 1 dot in row 4
+- Column C: has 1 dot in row 4
+- Column D: has 1 dot in row 4
+- Column E: has 1 dot in row 4
+- Column F: has 1 dot in row 4
+- Column G: has 1 dot in row 4
+- Column H: has 1 dot in row 4
+- Column I: has 1 dot in row 4
+- Column J: has 1 dot in row 4
+
+Wait, let me re-examine the image. In row 4, each column has exactly one dot. So cell G4, being the 7th column (G) in row 4, should have one dot.
+
+Looking at the pattern more carefully, I see that in each row, the dots form a diagonal pattern. For example, in row 1, dots are in columns C, D, E, F, G, H, I. In row 2, dots are in columns C, D, E, F, G, H, I. Actually, looking at row 4, I see that the dots are in columns C, D, E, F, G, H, I. So column G has a dot in row 4.
+
+Therefore, there is 1 circle in cell G4.
+
+{1}"
+dice_005_replace_notitle_px384_prompt2,{9}
+dice_006_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 from top to bottom.
+- The columns are labeled A to K from left to right.
+
+So, cell D7 is the 7th row (row 7) and the 4th column (column D).
+
+Looking at row 7, which is the 7th row from the top, and column D, which is the 4th column from the left.
+
+In row 7, column D, I see a pattern that looks like a dot in the top-left position of the cell, then a diagonal line of dots going down to the right, and then a dot in the bottom-right position.
+
+Counting the dots in that specific cell:
+
+- Top-left corner: 1 dot
+- Then a diagonal: there are 3 dots along the diagonal (including the top-left and bottom-right)
+- The bottom-right corner: 1 dot
+
+Wait, let me re-examine the cell. Looking at the pattern in row 7, column D, it appears to be a single dot in the top-left, then a diagonal line of dots going down to the right, and then a dot in the bottom-right. But the diagonal seems to have 3 dots: one at the top-left, one in the middle, and one at the bottom-right.
+
+Actually, looking at the grid more carefully, the cell D7 contains a pattern that looks like a diagonal line from top-left to bottom-right, with dots at positions that form a diagonal. But let's count them precisely.
+
+Looking at the cell D7, I see:
+- A dot in the top-left position
+- A dot in the middle position (center of the cell)
+- A dot in the bottom-right position
+
+That's 3 dots.
+
+{3}"
+dice_006_remove_notitle_px384_prompt2,{3}
+dice_006_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell D7.
+
+- The rows are numbered 1 to 11 from top to bottom.
+- The columns are labeled A to K from left to right.
+
+So, D7 is the cell in row 7, column D.
+
+Looking at row 7, I see the pattern for each column:
+
+- Column A (row 7): has 1 dot
+- Column B (row 7): has 1 dot
+- Column C (row 7): has 1 dot
+- Column D (row 7): has 1 dot
+- Column E (row 7): has 1 dot
+- Column F (row 7): has 1 dot
+- Column G (row 7): has 1 dot
+- Column H (row 7): has 1 dot
+- Column I (row 7): has 1 dot
+- Column J (row 7): has 1 dot
+- Column K (row 7): has 1 dot
+
+Wait, that doesn't seem right. Let me look more carefully.
+
+Actually, looking at row 7:
+
+- Column A (row 7): one dot on the left side
+- Column B (row 7): one dot on the left side
+- Column C (row 7): one dot on the left side
+- Column D (row 7): one dot on the left side
+- Column E (row 7): one dot on the left side
+- Column F (row 7): one dot on the left side
+- Column G (row 7): one dot on the left side
+- Column H (row 7): one dot on the left side
+- Column I (row 7): one dot on the left side
+- Column J (row 7): one dot on the left side
+- Column K (row 7): one dot on the left side
+
+But that's not what I see. Let me look at the actual image.
+
+Looking at row 7, column D:
+
+The cell D7 is the 4th cell in row 7 (since A=1, B=2, C=3, D=4).
+
+In row 7, column D, I see a pattern that looks like a single dot in the top-left corner of the cell.
+
+Actually, looking at the entire row 7, I see that each cell in row 7 has a single dot in the top-left"
+dice_006_replace_notitle_px384_prompt2,{5}
+dice_007_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The rows are numbered 1 to 12 from top to bottom.
+- The columns are labeled A to L from left to right.
+
+So, row 6, column D.
+
+Looking at row 6, which is the 6th row from the top, and column D, which is the 4th column from the left (A=1st, B=2nd, C=3rd, D=4th).
+
+In row 6, column D, I see a pattern of dots. It looks like a diagonal line going from the top-left to bottom-right of that cell, but with some dots missing.
+
+Counting the dots in cell D6:
+
+- Top row of the cell: 1 dot
+- Second row: 1 dot
+- Third row: 1 dot
+- Fourth row: 1 dot
+- Fifth row: 1 dot
+- Sixth row: 1 dot
+
+Wait, let me re-examine the image.
+
+Actually, looking at cell D6 more carefully, it appears to have a pattern that looks like a diagonal line of dots, but let's count them properly.
+
+In cell D6, I see:
+- The top-left corner has a dot.
+- Then moving right, there are dots in the first, second, third, fourth, and fifth positions of the row, but not all are filled.
+
+Actually, looking at the entire cell D6, it seems to have a pattern of dots forming a diagonal, but let's count them accurately.
+
+Looking at the image again, in cell D6, I can see 6 dots arranged in a diagonal pattern from top-left to bottom-right.
+
+Let me count them:
+- Top-left: 1 dot
+- Next: 1 dot
+- Next: 1 dot
+- Next: 1 dot
+- Next: 1 dot
+- Bottom-right: 1 dot
+
+That's 6 dots.
+
+Wait, let me check other cells to make sure I'm interpreting correctly.
+
+Looking at cell D3, I see a diagonal pattern with 3 dots.
+Looking at cell D7, I see a diagonal pattern with 3 dots.
+Looking at cell D9, I see a diagonal pattern with 3 dots.
+
+So, for row 6, column D, I see a diagonal pattern with 6 dots.
+
+Actually, let me count them again in D6.
+
+In cell D6, I see:
+- Row 1:"
+dice_007_remove_notitle_px384_prompt2,{10}
+dice_007_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell D6.
+
+- The rows are numbered 1 to 12 from top to bottom.
+- The columns are labeled A to L from left to right.
+
+So, D6 is the cell in row 6, column D.
+
+Looking at row 6, I can see the pattern in each column:
+
+- Column A (first column): has 1 dot in row 6.
+- Column B (second column): has 1 dot in row 6.
+- Column C (third column): has 1 dot in row 6.
+- Column D (fourth column): has 1 dot in row 6.
+
+In row 6, column D, there is exactly one dot.
+
+Therefore, there is 1 circle in cell D6.
+
+{1}"
+dice_007_replace_notitle_px384_prompt2,{10}
+dice_008_remove_notitle_px384_prompt1,{4}
+dice_008_remove_notitle_px384_prompt2,{4}
+dice_008_replace_notitle_px384_prompt1,{4}
+dice_008_replace_notitle_px384_prompt2,{4}
+dice_009_remove_notitle_px384_prompt1,{5}
+dice_009_remove_notitle_px384_prompt2,{4}
+dice_009_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell D4.
+
+- The columns are labeled A through G from left to right.
+- The rows are labeled 1 through 7 from top to bottom.
+
+So, cell D4 is the 4th row (row 4) and the 4th column (column D).
+
+Looking at row 4, the cells are:
+- A4: one black dot
+- B4: three black dots in a diagonal
+- C4: five black dots in a diagonal pattern
+- D4: I need to count the dots here
+- E4: five black dots in a diagonal pattern
+- F4: one black dot
+- G4: one black dot
+
+In cell D4, I can see a pattern of dots. It appears to be a 3x3 grid with dots in all positions except the center. The center position has a triangle (▲) instead of a dot.
+
+So, in cell D4, there are 8 dots (since 9 positions minus 1 for the triangle).
+
+{8}"
+dice_009_replace_notitle_px384_prompt2,{9}
+dice_010_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are numbered 1 through 8 from top to bottom.
+- The columns are labeled A through H from left to right.
+
+So, cell E4 is the 4th row (row 4) and the 5th column (column E).
+
+Looking at row 4, column E, I see a cell that contains a pattern of dots. It looks like a 3x3 grid with all 9 cells filled with dots.
+
+Counting them: 3 dots in the top row, 3 in the middle, 3 in the bottom row. That's 9 dots.
+
+{9}"
+dice_010_remove_notitle_px384_prompt2,{9}
+dice_010_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell E4.
+
+- The rows are numbered 1 to 8 from top to bottom.
+- The columns are labeled A to H from left to right.
+
+So, cell E4 is the 4th row (row 4) and 5th column (column E).
+
+Looking at row 4, column E, I see a cell that contains a 3x3 grid of dots (9 dots) and one star in the center.
+
+The question asks for the number of **circles**. In this context, the dots are being referred to as circles.
+
+In cell E4, there are 9 dots (which are circles) and 1 star.
+
+Since the question asks for the number of circles, I count only the dots.
+
+{9}"
+dice_010_replace_notitle_px384_prompt2,{9}
+dice_011_remove_notitle_px384_prompt1,{5}
+dice_011_remove_notitle_px384_prompt2,{5}
+dice_011_replace_notitle_px384_prompt1,{5}
+dice_011_replace_notitle_px384_prompt2,{5}
+dice_012_remove_notitle_px384_prompt1,{5}
+dice_012_remove_notitle_px384_prompt2,{9}
+dice_012_replace_notitle_px384_prompt1,{5}
+dice_012_replace_notitle_px384_prompt2,{9}
+dice_013_remove_notitle_px384_prompt1,"Looking at the grid, I need to find cell H6.
+
+- The rows are numbered 1 to 11 from top to bottom.
+- The columns are labeled A to K from left to right.
+
+So, H6 is the cell in row 6, column H.
+
+Looking at row 6, the pattern in column H (the 8th column from A) is a column of dots that looks like a ""7"" or a ""1"" rotated, but counting the dots in that specific cell:
+
+In row 6, column H, there are 5 dots arranged vertically.
+
+Therefore, the number of circles in cell H6 is 5.
+
+{5}"
+dice_013_remove_notitle_px384_prompt2,{8}
+dice_013_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell H6.
+
+- The rows are numbered 1 to 11 from top to bottom.
+- The columns are labeled A to K from left to right.
+
+So, H6 is the cell in row 6, column H.
+
+Looking at row 6, I can see the pattern of dots in each column.
+
+In row 6, column H (which is the 8th column, since A=1, B=2, ..., H=8) has a specific pattern.
+
+Looking at the image, in row 6, column H, there are 5 dots arranged vertically in the center of the cell.
+
+Therefore, there are 5 circles in cell H6.
+
+{5}"
+dice_013_replace_notitle_px384_prompt2,{9}
+dice_014_remove_notitle_px384_prompt1,{5}
+dice_014_remove_notitle_px384_prompt2,{3}
+dice_014_replace_notitle_px384_prompt1,"Looking at the grid, I need to find cell D8.
+
+- The rows are numbered 1 to 12 from top to bottom.
+- The columns are labeled A to L from left to right.
+
+So, D8 is the cell in row 8, column D.
+
+Looking at row 8, the pattern in column D is a diagonal line of dots going from top-left to bottom-right. Specifically, it's a diagonal with dots at positions (8,4), (8,5), (8,6), (8,7), (8,8), (8,9), (8,10), (8,11), (8,12) — but since it's a diagonal, it's actually the dots that form the diagonal line.
+
+Actually, let me count the dots in column D, row 8.
+
+In row 8, column D, I see a pattern that looks like a diagonal line of dots. Counting them, I see 5 dots in that cell.
+
+Let me verify by looking at other similar cells. For example, in row 4, column D, there are 5 dots. In row 6, column D, there are 5 dots. In row 10, column D, there are 5 dots. In row 12, column D, there are 5 dots.
+
+So, in cell D8, there are 5 circles.
+
+{5}"
+dice_014_replace_notitle_px384_prompt2,{5}
+tally_001_remove_notitle_px384_prompt1,{3}
+tally_001_remove_notitle_px384_prompt2,{3}
+tally_001_add_notitle_px384_prompt1,{4}
+tally_001_add_notitle_px384_prompt2,{4}
+tally_002_remove_notitle_px384_prompt1,{4}
+tally_002_remove_notitle_px384_prompt2,{2}
+tally_002_add_notitle_px384_prompt1,{5}
+tally_002_add_notitle_px384_prompt2,{5}
+tally_003_remove_notitle_px384_prompt1,{4}
+tally_003_remove_notitle_px384_prompt2,{5}
+tally_003_add_notitle_px384_prompt1,{1}
+tally_003_add_notitle_px384_prompt2,{3}
+tally_004_remove_notitle_px384_prompt1,{5}
+tally_004_remove_notitle_px384_prompt2,{7}
+tally_004_add_notitle_px384_prompt1,{7}
+tally_004_add_notitle_px384_prompt2,{7}
+tally_005_remove_notitle_px384_prompt1,{5}
+tally_005_remove_notitle_px384_prompt2,{4}
+tally_005_add_notitle_px384_prompt1,{3}
+tally_005_add_notitle_px384_prompt2,{3}
+tally_006_remove_notitle_px384_prompt1,{3}
+tally_006_remove_notitle_px384_prompt2,{3}
+tally_006_add_notitle_px384_prompt1,{3}
+tally_006_add_notitle_px384_prompt2,{3}
+tally_007_remove_notitle_px384_prompt1,{3}
+tally_007_remove_notitle_px384_prompt2,{3}
+tally_007_add_notitle_px384_prompt1,{3}
+tally_007_add_notitle_px384_prompt2,{3}
+tally_008_remove_notitle_px384_prompt1,{4}
+tally_008_remove_notitle_px384_prompt2,{4}
+tally_008_add_notitle_px384_prompt1,{5}
+tally_008_add_notitle_px384_prompt2,{5}
+tally_009_remove_notitle_px384_prompt1,{4}
+tally_009_remove_notitle_px384_prompt2,{5}
+tally_009_add_notitle_px384_prompt1,{4}
+tally_009_add_notitle_px384_prompt2,{4}
+tally_010_remove_notitle_px384_prompt1,{5}
+tally_010_remove_notitle_px384_prompt2,{5}
+tally_010_add_notitle_px384_prompt1,{5}
+tally_010_add_notitle_px384_prompt2,{5}
+tally_011_remove_notitle_px384_prompt1,{5}
+tally_011_remove_notitle_px384_prompt2,{5}
+tally_011_add_notitle_px384_prompt1,{5}
+tally_011_add_notitle_px384_prompt2,{5}
+tally_012_remove_notitle_px384_prompt1,{5}
+tally_012_remove_notitle_px384_prompt2,{5}
+tally_012_add_notitle_px384_prompt1,{3}
+tally_012_add_notitle_px384_prompt2,{3}
+tally_013_remove_notitle_px384_prompt1,{3}
+tally_013_remove_notitle_px384_prompt2,{3}
+tally_013_add_notitle_px384_prompt1,{3}
+tally_013_add_notitle_px384_prompt2,{3}
+tally_014_remove_notitle_px384_prompt1,{3}
+tally_014_remove_notitle_px384_prompt2,{3}
+tally_014_add_notitle_px384_prompt1,{3}
+tally_014_add_notitle_px384_prompt2,{3}
+african_elephant_prompt1|african elephant,{4}
+african_wild_dog_prompt1|african wild dog,{4}
+alpaca_prompt1|alpaca,{4}
+antelope_prompt1|antelope,{4}
+arctic_fox_prompt1|arctic fox,{4}
+asian_elephant_prompt1|asian elephant,{4}
+avocet_prompt1|avocet,{2}
+bactrian_camel_prompt1|bactrian camel,{4}
+bighorn_sheep_prompt1|bighorn sheep,{4}
+bison_prompt1|bison,{4}
+bobcat_prompt1|bobcat,{4}
+buffalo_prompt1|buffalo,{4}
+camel_prompt1|camel,{4}
+caracal_prompt1|caracal,{4}
+caribou_prompt1|caribou,{4}
+cassowary_prompt1|cassowary,{2}
+cheetah_prompt1|cheetah,{4}
+chicken_prompt1|chicken,{2}
+cow_prompt1|cow,{4}
+coyote_prompt1|coyote,{4}
+crane_prompt1|crane,{2}
+deer_prompt1|deer,{4}
+dingo_prompt1|dingo,{4}
+domestic_cat_prompt1|domestic cat,{4}
+domestic_dog_prompt1|domestic dog,{4}
+donkey_prompt1|donkey,{4}
+dromedary_camel_prompt1|dromedary camel,{4}
+duck_prompt1|duck,{2}
+egret_prompt1|egret,{2}
+eland_prompt1|eland,{4}
+elk_prompt1|elk,{4}
+emu_prompt1|emu,{2}
+fennec_fox_prompt1|fennec fox,{4}
+gazelle_prompt1|gazelle,{4}
+giraffe_prompt1|giraffe,{4}
+gnu_prompt1|gnu,{4}
+goat_prompt1|goat,{4}
+gray_wolf_prompt1|gray wolf,{4}
+hare_prompt1|hare,{4}
+heron_prompt1|heron,{2}
+hippopotamus_prompt1|hippopotamus,{4}
+horse_prompt1|horse,{4}
+hyena_prompt1|hyena,{4}
+ibex_prompt1|ibex,{4}
+ibis_prompt1|ibis,{2}
+impala_prompt1|impala,{4}
+indian_rhinoceros_prompt1|indian rhinoceros,{4}
+jackal_prompt1|jackal,{4}
+jaguar_prompt1|jaguar,{4}
+kudu_prompt1|kudu,{4}
+lapwing_prompt1|lapwing,{2}
+leopard_prompt1|leopard,{4}
+lion_prompt1|lion,{4}
+llama_prompt1|llama,{4}
+lynx_prompt1|lynx,{4}
+maned_wolf_prompt1|maned wolf,{4}
+moose_prompt1|moose,{4}
+mountain_goat_prompt1|mountain goat,{4}
+mule_prompt1|mule,{4}
+ocelot_prompt1|ocelot,{4}
+okapi_prompt1|okapi,{4}
+ostrich_prompt1|ostrich,{2}
+oystercatcher_prompt1|oystercatcher,{2}
+peacock_prompt1|peacock,{2}
+pig_prompt1|pig,{4}
+plover_prompt1|plover,{2}
+pronghorn_prompt1|pronghorn,{4}
+puma_prompt1|puma,{4}
+rabbit_prompt1|rabbit,{4}
+red_fox_prompt1|red fox,{4}
+red_wolf_prompt1|red wolf,{4}
+reindeer_prompt1|reindeer,{4}
+rhea_prompt1|rhea,{2}
+rooster_prompt1|rooster,{2}
+sandpiper_prompt1|sandpiper,{2}
+secretary_bird_prompt1|secretary bird,{2}
+serval_prompt1|serval,{4}
+sheep_prompt1|sheep,{4}
+spoonbill_prompt1|spoonbill,{2}
+springbok_prompt1|springbok,{4}
+stilt_prompt1|stilt,{2}
+stork_prompt1|stork,{2}
+swan_prompt1|swan,{2}
+tiger_prompt1|tiger,{4}
+turkey_prompt1|turkey,{2}
+warthog_prompt1|warthog,{4}
+water_buffalo_prompt1|water buffalo,{4}
+wild_boar_prompt1|wild boar,{4}
+wildebeest_prompt1|wildebeest,{4}
+yak_prompt1|yak,{4}
+zebra_prompt1|zebra,{4}
+audi_prompt1|audi_black_convertible_0,{4}
+audi_prompt1|audi_black_coupe_0,{4}
+audi_prompt1|audi_black_hatchback_0,{4}
+audi_prompt1|audi_black_sedan_0,{4}
+audi_prompt1|audi_black_suv_0,{4}
+audi_prompt1|audi_gray_convertible_0,{4}
+audi_prompt1|audi_gray_coupe_0,{4}
+audi_prompt1|audi_gray_hatchback_0,{4}
+audi_prompt1|audi_gray_sedan_0,{4}
+audi_prompt1|audi_gray_suv_0,{4}
+audi_prompt1|audi_white_convertible_0,{4}
+audi_prompt1|audi_white_coupe_0,{4}
+audi_prompt1|audi_white_hatchback_0,{4}
+audi_prompt1|audi_white_sedan_0,{4}
+audi_prompt1|audi_white_suv_0,{4}
+maserati_prompt1|maserati_black_convertible_0,{3}
+maserati_prompt1|maserati_black_coupe_0,{3}
+maserati_prompt1|maserati_black_sedan_0,{3}
+maserati_prompt1|maserati_black_sports car_0,{3}
+maserati_prompt1|maserati_black_suv_0,{3}
+maserati_prompt1|maserati_gray_convertible_0,{3}
+maserati_prompt1|maserati_gray_coupe_0,{3}
+maserati_prompt1|maserati_gray_sedan_0,{3}
+maserati_prompt1|maserati_gray_sports car_0,{3}
+maserati_prompt1|maserati_gray_suv_0,{3}
+maserati_prompt1|maserati_white_convertible_0,{3}
+maserati_prompt1|maserati_white_coupe_0,{3}
+maserati_prompt1|maserati_white_sedan_0,{10}
+maserati_prompt1|maserati_white_sports car_0,{3}
+maserati_prompt1|maserati_white_suv_0,{3}
+mercedes_prompt1|mercedes-benz_black_convertible_0,{3}
+mercedes_prompt1|mercedes-benz_black_coupe_0,{3}
+mercedes_prompt1|mercedes-benz_black_hatchback_0,{3}
+mercedes_prompt1|mercedes-benz_black_suv_0,{3}
+mercedes_prompt1|mercedes-benz_gray_convertible_0,{3}
+mercedes_prompt1|mercedes-benz_gray_coupe_0,{3}
+mercedes_prompt1|mercedes-benz_gray_hatchback_0,{3}
+mercedes_prompt1|mercedes-benz_gray_sedan_0,{3}
+mercedes_prompt1|mercedes-benz_gray_suv_0,{3}
+mercedes_prompt1|mercedes-benz_white_convertible_0,{3}
+mercedes_prompt1|mercedes-benz_white_coupe_0,{3}
+mercedes_prompt1|mercedes-benz_white_hatchback_0,{3}
+mercedes_prompt1|mercedes-benz_white_sedan_0,{3}
+mercedes_prompt1|mercedes-benz_white_suv_0,{3}
+mercedes_prompt1|mercedes,{3}
+adidas_prompt1|adidas,{3}
+nike_prompt1|nike,{1}
+flag_of_australia_prompt1|Flag of Australia,{7}
+flag_of_burundi_prompt1|Flag of Burundi,{4}
+flag_of_cape_verde_prompt1|Flag of Cape Verde,{10}
+flag_of_china_prompt1|Flag of China,{5}
+flag_of_comoros_prompt1|Flag of Comoros,{5}
+flag_of_cuba_prompt1|Flag of Cuba,{3}
+flag_of_europe_prompt1|Flag of Europe,{12}
+flag_of_greece_prompt1|Flag of Greece,{9}
+flag_of_grenada_prompt1|Flag of Grenada,{6}
+flag_of_malaysia_prompt1|Flag of Malaysia,{14}
+flag_of_new_zealand_prompt1|Flag of New Zealand,{4}
+flag_of_singapore_prompt1|Flag of Singapore,{5}
+flag_of_thailand_prompt1|Flag of Thailand,{5}
+flag_of_uruguay_prompt1|Flag of Uruguay,{9}
+flag_of_uzbekistan_prompt1|Flag of Uzbekistan,{9}
+flag_of_venezuela_prompt1|Flag of Venezuela,{8}
+flag_of_zimbabwe_prompt1|Flag of Zimbabwe,{5}
+flag_of_the_philippines_prompt1|Flag of the Philippines,{3}
+flag_of_the_united_states_prompt1|Flag of the United States,{50}
+chess_pieces_notitle_px1152_Q1|chess_pieces_notitle_px1152,{16}
+xiangqi_pieces_notitle_px1152_Q1|xiangqi_pieces_notitle_px1152,{32}
+chess_grid_standard_notitle_px1152_Q1|chess_grid_standard_notitle_px1152,{8}
+go_grid_standard_notitle_px1152_Q1|go_grid_standard_notitle_px1152,{19}
+sudoku_grid_standard_notitle_px1152_Q1|sudoku_grid_standard_notitle_px1152,{9}
+xiangqi_grid_standard_notitle_px1152_Q1|xiangqi_grid_standard_notitle_px1152,{9}

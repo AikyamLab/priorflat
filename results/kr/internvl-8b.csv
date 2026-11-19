@@ -1,0 +1,158 @@
+row_id,topic,subset,gt,-1,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,gpu
+african_elephant_prompt1|african elephant|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+african_wild_dog_prompt1|african wild dog|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+alpaca_prompt1|alpaca|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+antelope_prompt1|antelope|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+arctic_fox_prompt1|arctic fox|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+asian_elephant_prompt1|asian elephant|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+avocet_prompt1|avocet|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+bactrian_camel_prompt1|bactrian camel|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+bighorn_sheep_prompt1|bighorn sheep|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+bison_prompt1|bison|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+bobcat_prompt1|bobcat|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+buffalo_prompt1|buffalo|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+camel_prompt1|camel|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+caracal_prompt1|caracal|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+caribou_prompt1|caribou|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+cassowary_prompt1|cassowary|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+cheetah_prompt1|cheetah|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+chicken_prompt1|chicken|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+cow_prompt1|cow|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+coyote_prompt1|coyote|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+crane_prompt1|crane|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,2,2,2,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+deer_prompt1|deer|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+dingo_prompt1|dingo|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+domestic_cat_prompt1|domestic cat|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+domestic_dog_prompt1|domestic dog|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+donkey_prompt1|donkey|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+dromedary_camel_prompt1|dromedary camel|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+duck_prompt1|duck|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+egret_prompt1|egret|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+eland_prompt1|eland|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+elk_prompt1|elk|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+emu_prompt1|emu|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+fennec_fox_prompt1|fennec fox|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+gazelle_prompt1|gazelle|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+giraffe_prompt1|giraffe|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+gnu_prompt1|gnu|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+goat_prompt1|goat|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+gray_wolf_prompt1|gray wolf|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+hare_prompt1|hare|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+heron_prompt1|heron|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+hippopotamus_prompt1|hippopotamus|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+horse_prompt1|horse|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+hyena_prompt1|hyena|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+ibex_prompt1|ibex|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+ibis_prompt1|ibis|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+impala_prompt1|impala|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+indian_rhinoceros_prompt1|indian rhinoceros|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+jackal_prompt1|jackal|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+jaguar_prompt1|jaguar|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+kudu_prompt1|kudu|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+lapwing_prompt1|lapwing|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+leopard_prompt1|leopard|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+lion_prompt1|lion|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+llama_prompt1|llama|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+lynx_prompt1|lynx|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+maned_wolf_prompt1|maned wolf|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+moose_prompt1|moose|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+mountain_goat_prompt1|mountain goat|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+mule_prompt1|mule|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+ocelot_prompt1|ocelot|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+okapi_prompt1|okapi|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+ostrich_prompt1|ostrich|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+oystercatcher_prompt1|oystercatcher|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+peacock_prompt1|peacock|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+pig_prompt1|pig|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+plover_prompt1|plover|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,4,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+pronghorn_prompt1|pronghorn|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+puma_prompt1|puma|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+rabbit_prompt1|rabbit|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+red_fox_prompt1|red fox|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+red_wolf_prompt1|red wolf|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+reindeer_prompt1|reindeer|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+rhea_prompt1|rhea|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+rooster_prompt1|rooster|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+sandpiper_prompt1|sandpiper|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+secretary_bird_prompt1|secretary bird|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,2,2,2,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+serval_prompt1|serval|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+sheep_prompt1|sheep|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+spoonbill_prompt1|spoonbill|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+springbok_prompt1|springbok|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+stilt_prompt1|stilt|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+stork_prompt1|stork|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+swan_prompt1|swan|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,2,2,2,2,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+tiger_prompt1|tiger|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+turkey_prompt1|turkey|Q1,Animals,Birds,2,4,4,4,4,4,4,4,4,4,4,4,2,2,2,4,4,4,4,4,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,NVIDIA A100-SXM4-40GB
+warthog_prompt1|warthog|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+water_buffalo_prompt1|water buffalo|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+wild_boar_prompt1|wild boar|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+wildebeest_prompt1|wildebeest|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+yak_prompt1|yak|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+zebra_prompt1|zebra|Q1,Animals,Mammals,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+flag_of_australia_prompt1|Flag of Australia,Flags,Flags,6,50,50,50,50,50,50,50,50,5,5,5,5,1,1,1,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,NVIDIA A100-SXM4-40GB
+flag_of_burundi_prompt1|Flag of Burundi,Flags,Flags,3,50,50,50,50,50,50,50,50,50,50,50,5,1,1,1,1,5,1,1,5,5,3,3,4,3,3,3,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+flag_of_cape_verde_prompt1|Flag of Cape Verde,Flags,Flags,10,50,50,5,50,5,50,50,50,5,5,5,5,1,1,5,5,5,5,5,8,9,10,10,10,9,9,9,10,10,9,9,9,9,9,9,9,9,NVIDIA A100-SXM4-40GB
+flag_of_china_prompt1|Flag of China,Flags,Flags,5,50,50,5,50,5,50,50,50,50,50,5,5,5,5,5,1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_comoros_prompt1|Flag of Comoros,Flags,Flags,4,50,50,50,50,50,50,50,50,50,50,5,1,1,1,1,1,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+flag_of_cuba_prompt1|Flag of Cuba,Flags,Flags,5,13,13,9,9,9,9,9,9,9,13,13,13,13,13,1,1,1,1,1,5,5,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_europe_prompt1|Flag of Europe,Flags,Flags,12,50,50,5,50,5,50,50,5,50,5,5,1,1,1,1,1,12,12,12,12,12,12,15,15,12,12,12,12,12,12,12,12,12,12,12,12,12,NVIDIA A100-SXM4-40GB
+flag_of_greece_prompt1|Flag of Greece,Flags,Flags,9,13,9,9,9,9,9,9,9,9,9,9,9,9,5,5,5,5,5,5,5,5,7,9,9,7,7,7,7,7,7,7,7,7,7,7,7,7,NVIDIA A100-SXM4-40GB
+flag_of_grenada_prompt1|Flag of Grenada,Flags,Flags,7,50,50,50,50,50,50,50,50,5,50,5,1,1,1,1,1,5,5,1,9,9,8,8,8,7,7,7,7,7,7,7,7,7,7,7,7,7,NVIDIA A100-SXM4-40GB
+flag_of_malaysia_prompt1|Flag of Malaysia,Flags,Flags,14,13,13,13,9,9,9,9,9,9,13,13,13,13,13,13,1,12,13,10,9,9,9,9,13,13,14,14,14,14,14,14,14,14,14,14,14,14,NVIDIA A100-SXM4-40GB
+flag_of_new_zealand_prompt1|Flag of New Zealand,Flags,Flags,4,50,50,50,50,50,50,50,50,5,5,5,5,1,1,1,1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_singapore_prompt1|Flag of Singapore,Flags,Flags,5,50,50,5,50,5,5,5,5,5,50,5,5,1,1,1,1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_thailand_prompt1|Flag of Thailand,Flags,Flags,5,13,9,9,9,9,9,9,9,9,9,9,9,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_uruguay_prompt1|Flag of Uruguay,Flags,Flags,9,13,13,13,9,9,9,9,9,9,9,13,6,5,5,5,5,5,5,5,5,7,7,6,6,5,5,5,5,6,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+flag_of_uzbekistan_prompt1|Flag of Uzbekistan,Flags,Flags,12,50,50,5,50,5,50,50,50,50,50,5,5,5,1,1,1,0,5,5,5,5,5,5,8,9,9,9,9,9,9,9,9,9,9,9,9,9,NVIDIA A100-SXM4-40GB
+flag_of_venezuela_prompt1|Flag of Venezuela,Flags,Flags,8,50,50,5,50,5,50,50,50,50,50,5,5,5,1,5,1,5,5,5,5,5,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,NVIDIA A100-SXM4-40GB
+flag_of_zimbabwe_prompt1|Flag of Zimbabwe,Flags,Flags,7,13,13,13,9,9,9,9,9,9,9,6,7,7,5,5,1,1,5,1,5,7,7,7,7,6,6,6,6,6,6,6,6,6,6,6,6,6,NVIDIA A100-SXM4-40GB
+flag_of_the_philippines_prompt1|Flag of the Philippines,Flags,Flags,3,50,50,5,50,5,50,50,50,5,50,5,5,5,1,1,1,50,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+flag_of_the_united_states_prompt1|Flag of the United States,Flags,Flags,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_black_convertible_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_black_coupe_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_black_hatchback_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_black_sedan_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_black_suv_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_gray_convertible_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_gray_coupe_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_gray_hatchback_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_gray_sedan_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_gray_suv_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_white_convertible_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,3,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_white_coupe_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_white_hatchback_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,2,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_white_sedan_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+audi_prompt1|audi_white_suv_0,Logos,Logos,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_black_convertible_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,3,3,3,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_black_coupe_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,3,3,3,5,3,3,3,3,3,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_black_sedan_0,Logos,Logos,3,5,5,5,5,5,3,3,3,3,3,3,5,5,5,5,5,5,5,5,5,4,5,5,4,4,4,4,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_black_sports car_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_black_suv_0,Logos,Logos,3,5,5,5,5,5,3,3,3,3,3,3,3,3,3,5,5,5,5,5,3,3,3,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_gray_convertible_0,Logos,Logos,3,5,5,5,5,5,3,3,3,3,3,3,3,3,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_gray_coupe_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,3,3,3,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_gray_sedan_0,Logos,Logos,3,5,5,5,5,5,3,3,3,3,3,3,3,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_gray_sports car_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,5,3,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_gray_suv_0,Logos,Logos,3,5,5,5,3,5,3,3,3,3,3,3,3,5,5,5,5,5,5,5,5,4,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_white_convertible_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,3,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_white_coupe_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_white_sedan_0,Logos,Logos,3,5,5,5,5,5,3,3,3,3,3,3,3,3,3,5,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_white_sports car_0,Logos,Logos,3,5,5,5,5,5,5,3,3,3,3,3,5,5,5,5,5,5,5,3,3,3,3,5,5,4,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+maserati_prompt1|maserati_white_suv_0,Logos,Logos,3,5,5,3,3,5,3,3,3,3,3,3,3,3,5,5,5,5,5,3,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_black_convertible_0,Logos,Logos,3,8,8,8,8,8,8,8,8,5,8,5,3,5,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_black_coupe_0,Logos,Logos,3,8,8,8,7,8,8,5,5,5,8,5,5,3,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_black_hatchback_0,Logos,Logos,3,8,8,8,8,5,8,5,5,5,5,5,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,5,5,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_black_suv_0,Logos,Logos,3,8,8,8,8,5,8,5,5,8,8,5,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_gray_convertible_0,Logos,Logos,3,8,8,8,7,8,8,5,5,5,5,5,3,3,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,5,3,3,5,5,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_gray_coupe_0,Logos,Logos,3,8,8,8,8,8,8,8,5,5,8,12,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_gray_hatchback_0,Logos,Logos,3,8,8,8,8,5,5,5,5,5,5,3,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_gray_sedan_0,Logos,Logos,3,8,8,8,8,8,8,5,5,5,5,5,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_gray_suv_0,Logos,Logos,3,8,8,8,8,8,8,8,5,5,8,8,5,5,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,5,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_white_convertible_0,Logos,Logos,3,8,8,8,8,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_white_coupe_0,Logos,Logos,3,8,8,8,8,5,5,5,5,5,8,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,5,5,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_white_hatchback_0,Logos,Logos,3,8,8,8,8,8,8,8,8,8,8,5,5,3,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_white_sedan_0,Logos,Logos,3,8,8,8,8,5,5,5,5,5,5,5,3,5,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes-benz_white_suv_0,Logos,Logos,3,8,8,8,8,5,8,5,8,8,8,12,3,3,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+mercedes_prompt1|mercedes,Logos,Logos,3,8,8,8,8,8,5,5,5,5,5,5,3,5,3,5,5,5,5,5,5,5,5,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+adidas_prompt1|adidas,Logos,Logos,3,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,NVIDIA A100-SXM4-40GB
+nike_prompt1|nike,Logos,Logos,1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,NVIDIA A100-SXM4-40GB

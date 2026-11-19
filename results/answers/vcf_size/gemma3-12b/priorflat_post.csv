@@ -1,0 +1,1455 @@
+row_id,answer
+vcf_size_0,The Doberman is bigger than the tree in the image.
+vcf_size_1,The tree is bigger than the Doberman.
+vcf_size_2,The Gila monster is bigger in the image.
+vcf_size_3,The Gila monster is bigger than the nail in the image.
+vcf_size_4,The Gila monster is bigger in the image.
+vcf_size_5,The snowplow is bigger in the image.
+vcf_size_6,The Komodo dragon is bigger than the rocket.
+vcf_size_7,The rocket is bigger in the image.
+vcf_size_8,The Loafer is bigger in the image.
+vcf_size_9,The Loafer is bigger in the image.
+vcf_size_10,The Newfoundland is bigger than the rocket in the image.
+vcf_size_11,The rocket is bigger in the image.
+vcf_size_12,The salamander is bigger in the image.
+vcf_size_13,The Newfoundland is bigger than the salamander.
+vcf_size_14,The tow truck is bigger in the image.
+vcf_size_15,The tow truck is bigger in the image.
+vcf_size_16,The Pomeranian is bigger in the image.
+vcf_size_17,The Pomeranian is bigger in the image.
+vcf_size_18,The RV is bigger than the pyramid.
+vcf_size_19,The pyramid is bigger in the image.
+vcf_size_20,The Rottweiler is bigger in the image.
+vcf_size_21,The Rottweiler is bigger in the image.
+vcf_size_22,The Rottweiler is bigger in the image.
+vcf_size_23,The tree is bigger in the image.
+vcf_size_24,The Samoyed is bigger than the buckeye.
+vcf_size_25,The buckeye is bigger in the image.
+vcf_size_26,The lipstick is bigger in the image.
+vcf_size_27,The Samoyed is bigger in the image.
+vcf_size_28,The Weimaraner is bigger in the image.
+vcf_size_29,The tree is bigger in the image.
+vcf_size_30,The Weimaraner is bigger in the image.
+vcf_size_31,The Weimaraner is bigger in the image.
+vcf_size_32,The ladybug is bigger in the image.
+vcf_size_33,The acorn is bigger than the ladybug in the image.
+vcf_size_34,The eraser is bigger in the image.
+vcf_size_35,The affenpinscher is bigger than the eraser.
+vcf_size_36,The affenpinscher is bigger in the image.
+vcf_size_37,The lifeboat is bigger than the affenpinscher.
+vcf_size_38,The cocktail shaker is bigger in the image.
+vcf_size_39,The albatross is bigger in the image.
+vcf_size_40,The alligator is bigger than the birch.
+vcf_size_41,The birch is bigger than the alligator in the image.
+vcf_size_42,The emerald is bigger than the apple.
+vcf_size_43,The apple is bigger than the emerald.
+vcf_size_44,The apples are bigger in the image.
+vcf_size_45,The dog is bigger in the image.
+vcf_size_46,The butterfly is bigger in the image.
+vcf_size_47,The armadillo is bigger than the butterfly in the image.
+vcf_size_48,The armour is bigger in the image.
+vcf_size_49,The barn is bigger in the image.
+vcf_size_50,The armour is bigger than the lime.
+vcf_size_51,The armour is bigger in the image.
+vcf_size_52,The artichoke is bigger in the image.
+vcf_size_53,The artichoke is bigger than the matchstick.
+vcf_size_54,The artichoke is bigger than the stork in the image.
+vcf_size_55,The stork is bigger than the artichoke.
+vcf_size_56,The asparagus is bigger than the jeans in the image.
+vcf_size_57,The jeans are bigger in the image.
+vcf_size_58,The emerald is bigger than the asparagus.
+vcf_size_59,The asparagus is bigger than the emerald.
+vcf_size_60,The avocado is bigger than the gorilla in the image.
+vcf_size_61,The gorilla is bigger than the avocado.
+vcf_size_62,The spider is bigger in the image.
+vcf_size_63,The avocado is bigger than the spider in the image.
+vcf_size_64,The axolotl is bigger than the table in the image.
+vcf_size_65,The table is bigger than the axolotl.
+vcf_size_66,The safety pin is bigger in the image.
+vcf_size_67,The axolotl is bigger than the safety pin.
+vcf_size_68,The bagel is bigger than the stork.
+vcf_size_69,The stork is bigger than the bagel.
+vcf_size_70,The bagel is bigger in the image.
+vcf_size_71,The bagel is bigger than the matchstick.
+vcf_size_72,The ballpoint is bigger in the image.
+vcf_size_73,The punching bag is bigger in the image.
+vcf_size_74,The rapeseed is bigger in the image.
+vcf_size_75,The ballpoint is bigger in the image.
+vcf_size_76,The peas are bigger in the image.
+vcf_size_77,The banana is bigger than the peas in the image.
+vcf_size_78,The barrel is bigger in the image.
+vcf_size_79,The barn is bigger than the barrel.
+vcf_size_80,The lime is bigger than the barrel in the image.
+vcf_size_81,The barrel is bigger than the lime.
+vcf_size_82,The orangutan is bigger in the image.
+vcf_size_83,The orangutan is bigger in the image.
+vcf_size_84,The safety pin is bigger in the image.
+vcf_size_85,The baseball is bigger than the safety pin.
+vcf_size_86,The caterpillar is bigger in the image.
+vcf_size_87,The basketball is bigger than the caterpillar.
+vcf_size_88,The earthstar is bigger in the image.
+vcf_size_89,The bassoon is bigger in the image.
+vcf_size_90,The truck is bigger in the image.
+vcf_size_91,The truck is bigger in the image.
+vcf_size_92,The bat is bigger than the ox in the image.
+vcf_size_93,The ox is bigger than the bat in the image.
+vcf_size_94,The raisin is bigger than the bat in the image.
+vcf_size_95,The bat is bigger than the raisin.
+vcf_size_96,The beacon is bigger than the tree in the image.
+vcf_size_97,The tree is bigger than the beacon in the image.
+vcf_size_98,The apples are bigger than the beacon.
+vcf_size_99,The beacon is bigger in the image.
+vcf_size_100,The beans are bigger in the image.
+vcf_size_101,The turnip is bigger than the beans in the image.
+vcf_size_102,The wasp is bigger than the beans in the image.
+vcf_size_103,The beans are bigger in the image.
+vcf_size_104,The daisy is bigger in the image.
+vcf_size_105,The bear is bigger than the daisy.
+vcf_size_106,The bear is bigger in the image.
+vcf_size_107,The bear is bigger than the spinach.
+vcf_size_108,The bear is bigger than the rocket in the image.
+vcf_size_109,The rocket is bigger in the image.
+vcf_size_110,The bullfrog is bigger in the image.
+vcf_size_111,The bearskin is bigger than the bullfrog.
+vcf_size_112,The beaver is bigger in the image.
+vcf_size_113,The bus is bigger than the beaver.
+vcf_size_114,The key is bigger in the image.
+vcf_size_115,The beaver is bigger in the image.
+vcf_size_116,The hornet is bigger than the beehive in the image.
+vcf_size_117,The beehive is bigger in the image.
+vcf_size_118,The ant is bigger in the image.
+vcf_size_119,The beetle is bigger in the image.
+vcf_size_120,The beetle is bigger than the chinese lantern.
+vcf_size_121,The beetle is bigger than the chinese lantern.
+vcf_size_122,The beetle is bigger in the image.
+vcf_size_123,The mantis is bigger than the beetle in the image.
+vcf_size_124,The beets are bigger in the image.
+vcf_size_125,The buzzard is bigger than the beets in the image.
+vcf_size_126,The peas are bigger in the image.
+vcf_size_127,The beets are bigger than the peas in the image.
+vcf_size_128,The bench is bigger in the image.
+vcf_size_129,The rocket is bigger than the bench in the image.
+vcf_size_130,The bench is bigger in the image.
+vcf_size_131,The bench is bigger than the salamander.
+vcf_size_132,The bench is bigger than the rocket.
+vcf_size_133,The rocket is bigger than the bench.
+vcf_size_134,The bench is bigger in the image.
+vcf_size_135,The bench is bigger than the salamander.
+vcf_size_136,The matchstick is bigger in the image.
+vcf_size_137,The binoculars are bigger in the image.
+vcf_size_138,The shark is bigger in the image.
+vcf_size_139,The shark is bigger than the binoculars.
+vcf_size_140,The jeans are bigger than the birch.
+vcf_size_141,The birch is bigger than the jeans in the image.
+vcf_size_142,The bird is bigger in the image.
+vcf_size_143,The lifeboat is bigger than the bird.
+vcf_size_144,The eraser is bigger in the image.
+vcf_size_145,The bird is bigger in the image.
+vcf_size_146,The dove is bigger in the image.
+vcf_size_147,The bison is bigger than the dove in the image.
+vcf_size_148,The bison is bigger than the birch.
+vcf_size_149,The birch is bigger than the bison in the image.
+vcf_size_150,The RV is bigger in the image.
+vcf_size_151,The RV is bigger in the image.
+vcf_size_152,The mantis is bigger in the image.
+vcf_size_153,The bittern is bigger than the mantis in the image.
+vcf_size_154,The raspberry is bigger than the blackbird in the image.
+vcf_size_155,The blackbird is bigger than the raspberry.
+vcf_size_156,The buffalo is bigger in the image.
+vcf_size_157,The buffalo is bigger than the blackbird in the image.
+vcf_size_158,The grape is bigger than the blueberry in the image.
+vcf_size_159,The blueberry is bigger than the grape in the image.
+vcf_size_160,The blueberry is bigger in the image.
+vcf_size_161,The bread is bigger than the blueberry in the image.
+vcf_size_162,The bluejay is bigger in the image.
+vcf_size_163,The ox is bigger than the bluejay in the image.
+vcf_size_164,The cranberry is bigger in the image.
+vcf_size_165,The bluejay is bigger than the cranberry.
+vcf_size_166,The boar is bigger than the tree in the image.
+vcf_size_167,The tree is bigger than the boar in the image.
+vcf_size_168,The boar is bigger in the image.
+vcf_size_169,The boar is bigger than the binoculars in the image.
+vcf_size_170,The loudspeaker is bigger in the image.
+vcf_size_171,The boat is bigger in the image.
+vcf_size_172,The container ship is bigger in the image.
+vcf_size_173,The container ship is bigger than the boat.
+vcf_size_174,The watch is bigger in the image.
+vcf_size_175,The bookcase is bigger than the watch in the image.
+vcf_size_176,The cranberry is bigger than the bottle in the image.
+vcf_size_177,The bottle is bigger in the image.
+vcf_size_178,The bottle is bigger in the image.
+vcf_size_179,The walrus is bigger than the bottle in the image.
+vcf_size_180,The acorn is bigger than the bottle in the image.
+vcf_size_181,The bottle is bigger in the image.
+vcf_size_182,The bottle is bigger in the image.
+vcf_size_183,The shark is bigger than the bottle in the image.
+vcf_size_184,The ring is bigger than the bottle.
+vcf_size_185,The bottle is bigger than the ring.
+vcf_size_186,The bottle is bigger than the raft.
+vcf_size_187,The raft is bigger than the bottle.
+vcf_size_188,The bowl is bigger than the marimba in the image.
+vcf_size_189,The marimba is bigger in the image.
+vcf_size_190,The matchstick is bigger in the image.
+vcf_size_191,The bowl is bigger than the matchstick.
+vcf_size_192,The truck is bigger in the image.
+vcf_size_193,The truck is bigger than the box.
+vcf_size_194,The bread is bigger in the image.
+vcf_size_195,The van is bigger in the image.
+vcf_size_196,The beetle is bigger in the image.
+vcf_size_197,The bread is bigger than the beetle in the image.
+vcf_size_198,The giraffe is bigger in the image.
+vcf_size_199,The giraffe is bigger in the image.
+vcf_size_200,The broccoli is bigger than the walrus in the image.
+vcf_size_201,The walrus is bigger than the broccoli.
+vcf_size_202,The cranberry is bigger in the image.
+vcf_size_203,The broccoli is bigger than the cranberry.
+vcf_size_204,The lizard is bigger than the broom.
+vcf_size_205,The broom is bigger than the lizard in the image.
+vcf_size_206,The broom is bigger in the image.
+vcf_size_207,The catamaran is bigger than the broom.
+vcf_size_208,The buckeye is bigger than the pyramid in the image.
+vcf_size_209,The pyramid is bigger in the image.
+vcf_size_210,The buckeye is bigger in the image.
+vcf_size_211,The buckeye is bigger in the image.
+vcf_size_212,The budgie is bigger than the marimba in the image.
+vcf_size_213,The marimba is bigger in the image.
+vcf_size_214,The budgie is bigger in the image.
+vcf_size_215,The budgie is bigger than the matchstick.
+vcf_size_216,The buffalo is bigger in the image.
+vcf_size_217,The space shuttle is bigger in the image.
+vcf_size_218,The buffalo is bigger than the birch.
+vcf_size_219,The birch is bigger than the buffalo in the image.
+vcf_size_220,The buffalo is bigger in the image.
+vcf_size_221,The buffalo is bigger than the oriole in the image.
+vcf_size_222,The ring is bigger in the image.
+vcf_size_223,The bullfrog is bigger than the ring in the image.
+vcf_size_224,The otter is bigger in the image.
+vcf_size_225,The bus is bigger in the image.
+vcf_size_226,The butterfly is bigger than the shelves.
+vcf_size_227,The shelves are bigger in the image.
+vcf_size_228,The butterfly is bigger in the image.
+vcf_size_229,The sink is bigger than the butterfly.
+vcf_size_230,The buzzard is bigger in the image.
+vcf_size_231,The barn is bigger in the image.
+vcf_size_232,The cabbage is bigger in the image.
+vcf_size_233,The cabbage is bigger in the image.
+vcf_size_234,The cabbage is bigger in the image.
+vcf_size_235,The cabbage is bigger in the image.
+vcf_size_236,The grasshopper is bigger than the cabbage in the image.
+vcf_size_237,The cabbage is bigger than the grasshopper in the image.
+vcf_size_238,The armadillo is bigger than the cabin in the image.
+vcf_size_239,The cabin is bigger than the armadillo.
+vcf_size_240,The cabin is bigger than the pyramid.
+vcf_size_241,The pyramid is bigger than the cabin in the image.
+vcf_size_242,The camel is bigger in the image.
+vcf_size_243,The camel is bigger than the dove in the image.
+vcf_size_244,The camel is bigger than the birch.
+vcf_size_245,The birch is bigger than the camel in the image.
+vcf_size_246,The meerkat is bigger in the image.
+vcf_size_247,The camel is bigger than the meerkat in the image.
+vcf_size_248,The camel is bigger than the airliner in the image.
+vcf_size_249,The airliner is bigger in the image.
+vcf_size_250,The ring is bigger in the image.
+vcf_size_251,The camera is bigger in the image.
+vcf_size_252,The beans are bigger than the canary.
+vcf_size_253,The canary is bigger than the beans.
+vcf_size_254,The canary is bigger than the deer in the image.
+vcf_size_255,The deer is bigger than the canary.
+vcf_size_256,The candle is bigger in the image.
+vcf_size_257,The candle is bigger in the image.
+vcf_size_258,The candle is bigger in the image.
+vcf_size_259,The seal is bigger than the candle in the image.
+vcf_size_260,The cannon is bigger than the birch.
+vcf_size_261,The birch is bigger than the cannon in the image.
+vcf_size_262,The chickadee is bigger in the image.
+vcf_size_263,The cannon is bigger in the image.
+vcf_size_264,The cantaloupe is bigger than the cranberry.
+vcf_size_265,The cantaloupe is bigger than the cranberry.
+vcf_size_266,The tench is bigger than the car in the image.
+vcf_size_267,The car is bigger in the image.
+vcf_size_268,The tench is bigger than the car in the image.
+vcf_size_269,The car is bigger in the image.
+vcf_size_270,The car is bigger than the steel arch bridge.
+vcf_size_271,The steel arch bridge is bigger than the car.
+vcf_size_272,The car is bigger than the steel arch bridge.
+vcf_size_273,The steel arch bridge is bigger in the image.
+vcf_size_274,The tench is bigger in the image.
+vcf_size_275,The car is bigger in the image.
+vcf_size_276,The car is bigger than the steel arch bridge.
+vcf_size_277,The steel arch bridge is bigger in the image.
+vcf_size_278,The bottle is bigger in the image.
+vcf_size_279,The car is bigger than the bottle.
+vcf_size_280,The car is bigger in the image.
+vcf_size_281,The space shuttle is bigger in the image.
+vcf_size_282,The lifeboat is bigger in the image.
+vcf_size_283,The lifeboat is bigger than the car wheel.
+vcf_size_284,The eraser is bigger than the car wheel in the image.
+vcf_size_285,The car wheel is bigger in the image.
+vcf_size_286,The peas are bigger in the image.
+vcf_size_287,The carrots are bigger than the peas.
+vcf_size_288,The RV is bigger in the image.
+vcf_size_289,The RV is bigger in the image.
+vcf_size_290,The mantis is bigger than the cassette player.
+vcf_size_291,The cassette player is bigger than the mantis.
+vcf_size_292,The catamaran is bigger in the image.
+vcf_size_293,The pyramid is bigger in the image.
+vcf_size_294,The ladybug is bigger in the image.
+vcf_size_295,The caterpillar is bigger in the image.
+vcf_size_296,The cranberry is bigger in the image.
+vcf_size_297,The cauliflower is bigger than the cranberry in the image.
+vcf_size_298,The walrus is bigger in the image.
+vcf_size_299,The walrus is bigger than the cauliflower.
+vcf_size_300,The celery is bigger than the tiger in the image.
+vcf_size_301,The tiger is bigger than the celery.
+vcf_size_302,The cello is bigger in the image.
+vcf_size_303,The buckeye is bigger in the image.
+vcf_size_304,The lipstick is bigger in the image.
+vcf_size_305,The cello is bigger in the image.
+vcf_size_306,The golf ball is bigger in the image.
+vcf_size_307,The chain mail is bigger in the image.
+vcf_size_308,The chain mail is bigger in the image.
+vcf_size_309,The fireboat is bigger than the chain mail.
+vcf_size_310,The chainlink is bigger in the image.
+vcf_size_311,The space shuttle is bigger in the image.
+vcf_size_312,The chainsaw is bigger in the image.
+vcf_size_313,The yurt is bigger than the chainsaw in the image.
+vcf_size_314,The earthstar is bigger than the chair.
+vcf_size_315,The chair is bigger in the image.
+vcf_size_316,The truck is bigger in the image.
+vcf_size_317,The truck is bigger than the chair.
+vcf_size_318,The strawberry is bigger than the cheese.
+vcf_size_319,The cheese is bigger than the strawberry in the image.
+vcf_size_320,The cheese is bigger in the image.
+vcf_size_321,The ambulance is bigger than the cheese.
+vcf_size_322,The matchstick is bigger in the image.
+vcf_size_323,The cheeseburger is bigger than the matchstick.
+vcf_size_324,The cheetah is bigger than the birch.
+vcf_size_325,The birch is bigger than the cheetah in the image.
+vcf_size_326,The turnip is bigger in the image.
+vcf_size_327,The cheetah is bigger in the image.
+vcf_size_328,The beetle is bigger than the cherry in the image.
+vcf_size_329,The cherry is bigger than the beetle in the image.
+vcf_size_330,The cherry is bigger than the squirrel in the image.
+vcf_size_331,The squirrel is bigger than the cherry in the image.
+vcf_size_332,The beans are bigger than the chickadee in the image.
+vcf_size_333,The chickadee is bigger than the beans in the image.
+vcf_size_334,The chimpanzee is bigger in the image.
+vcf_size_335,The chimpanzee is bigger in the image.
+vcf_size_336,The chimpanzee is bigger in the image.
+vcf_size_337,The buckeye is bigger than the chimpanzee in the image.
+vcf_size_338,The van is bigger than the chinese lantern.
+vcf_size_339,The van is bigger than the chinese lanterns.
+vcf_size_340,The spider is bigger in the image.
+vcf_size_341,The chipmunk is bigger in the image.
+vcf_size_342,The dolphin is bigger in the image.
+vcf_size_343,The dolphin is bigger in the image.
+vcf_size_344,The eel is bigger in the image.
+vcf_size_345,The eel is bigger than the cigar in the image.
+vcf_size_346,The ladybug is bigger in the image.
+vcf_size_347,The cigarette is bigger in the image.
+vcf_size_348,The bottle is bigger in the image.
+vcf_size_349,The bottle is bigger than the cigarette in the image.
+vcf_size_350,The blueberry is bigger in the image.
+vcf_size_351,The clarinet is bigger in the image.
+vcf_size_352,The cleaver is bigger in the image.
+vcf_size_353,The cleaver is bigger in the image.
+vcf_size_354,The buffalo is bigger in the image.
+vcf_size_355,The buffalo is bigger in the image.
+vcf_size_356,The closet is bigger in the image.
+vcf_size_357,The rocket is bigger than the closet.
+vcf_size_358,The salamander is bigger in the image.
+vcf_size_359,The closet is bigger than the salamander.
+vcf_size_360,The cockatoo is bigger than the trailer in the image.
+vcf_size_361,The trailer is bigger than the cockatoo.
+vcf_size_362,The grape is bigger in the image.
+vcf_size_363,The grape is bigger in the image.
+vcf_size_364,The cocktail shaker is bigger in the image.
+vcf_size_365,The cocktail shaker is bigger in the image.
+vcf_size_366,The cocktail shaker is bigger in the image.
+vcf_size_367,The pool table is bigger than the cocktail shaker.
+vcf_size_368,The snail is bigger than the coho.
+vcf_size_369,The coho is bigger in the image.
+vcf_size_370,The colobus is bigger in the image.
+vcf_size_371,The fireboat is bigger in the image.
+vcf_size_372,The golf ball is bigger in the image.
+vcf_size_373,The colobus is bigger than the golf ball in the image.
+vcf_size_374,The computer mouse is bigger in the image.
+vcf_size_375,The seal is bigger than the computer mouse in the image.
+vcf_size_376,The computer mouse is bigger in the image.
+vcf_size_377,The computer mouse is bigger in the image.
+vcf_size_378,The lacewing is bigger in the image.
+vcf_size_379,The conch is bigger in the image.
+vcf_size_380,The cocktail shaker is bigger in the image.
+vcf_size_381,The coral is bigger than the cocktail shaker.
+vcf_size_382,The beans are bigger than the corn in the image.
+vcf_size_383,The corn is bigger than the beans in the image.
+vcf_size_384,The corn is bigger in the image.
+vcf_size_385,The cougar is bigger than the corn.
+vcf_size_386,The cougar is bigger than the birch.
+vcf_size_387,The birch is bigger in the image.
+vcf_size_388,The cow is bigger than the birch.
+vcf_size_389,The birch is bigger in the image.
+vcf_size_390,The cow is bigger in the image.
+vcf_size_391,The cow is bigger in the image.
+vcf_size_392,The acorn is bigger than the cowboy boot in the image.
+vcf_size_393,The cowboy boot is bigger than the acorn.
+vcf_size_394,The cowboy boot is bigger than the camel in the image.
+vcf_size_395,The camel is bigger than the cowboy boot in the image.
+vcf_size_396,The cherry is bigger than the crab.
+vcf_size_397,The crab is bigger than the cherry in the image.
+vcf_size_398,The crab is bigger than the tree in the image.
+vcf_size_399,The tree is bigger than the crab in the image.
+vcf_size_400,The crab is bigger in the image.
+vcf_size_401,The crab is bigger than the lock in the image.
+vcf_size_402,The crab is bigger in the image.
+vcf_size_403,The crab is bigger in the image.
+vcf_size_404,The crab is bigger in the image.
+vcf_size_405,The chainlink is bigger in the image.
+vcf_size_406,The crab is bigger in the image.
+vcf_size_407,The tiger is bigger than the crab in the image.
+vcf_size_408,The flute is bigger in the image.
+vcf_size_409,The flute is bigger in the image.
+vcf_size_410,The beetle is bigger than the cranberry.
+vcf_size_411,The cranberry is bigger than the beetle.
+vcf_size_412,The beehive is bigger than the crane in the image.
+vcf_size_413,The crane is bigger in the image.
+vcf_size_414,The budgie is bigger than the crocodile in the image.
+vcf_size_415,The crocodile is bigger in the image.
+vcf_size_416,The crow is bigger in the image.
+vcf_size_417,The barn is bigger in the image.
+vcf_size_418,The lime is bigger than the crow in the image.
+vcf_size_419,The crow is bigger than the lime.
+vcf_size_420,The cigarette is bigger than the crown in the image.
+vcf_size_421,The crown is bigger in the image.
+vcf_size_422,The crown is bigger in the image.
+vcf_size_423,The chainlink is bigger in the image.
+vcf_size_424,The truck is bigger in the image.
+vcf_size_425,The truck is bigger in the image.
+vcf_size_426,The gorilla is bigger in the image.
+vcf_size_427,The gorilla is bigger than the cucumber in the image.
+vcf_size_428,The safety pin is bigger in the image.
+vcf_size_429,The daisy is bigger than the safety pin in the image.
+vcf_size_430,The daisy is bigger in the image.
+vcf_size_431,The panda is bigger than the daisy.
+vcf_size_432,The dalmatian is bigger than the tree in the image.
+vcf_size_433,The tree is bigger than the dalmatian in the image.
+vcf_size_434,The dalmatian is bigger in the image.
+vcf_size_435,The dalmatian is bigger in the image.
+vcf_size_436,The deer is bigger in the image.
+vcf_size_437,The deer is bigger than the turnip.
+vcf_size_438,The deer is bigger than the birch.
+vcf_size_439,The birch is bigger than the deer in the image.
+vcf_size_440,The snowplow is bigger in the image.
+vcf_size_441,The snowplow is bigger in the image.
+vcf_size_442,The nail is bigger in the image.
+vcf_size_443,The dial telephone is bigger in the image.
+vcf_size_444,The diaper is bigger in the image.
+vcf_size_445,The camel is bigger than the diaper in the image.
+vcf_size_446,The acorn is bigger than the diaper.
+vcf_size_447,The diaper is bigger in the image.
+vcf_size_448,The monarch is bigger in the image.
+vcf_size_449,The dishwasher is bigger in the image.
+vcf_size_450,The dishwasher is bigger in the image.
+vcf_size_451,The buckeye is bigger in the image.
+vcf_size_452,The snail is bigger in the image.
+vcf_size_453,The disk brake is bigger than the snail.
+vcf_size_454,The lens cap is bigger than the dog in the image.
+vcf_size_455,The dog is bigger than the lens cap.
+vcf_size_456,The dog is bigger than the rocket in the image.
+vcf_size_457,The rocket is bigger in the image.
+vcf_size_458,The dog is bigger in the image.
+vcf_size_459,The dog is bigger than the lock in the image.
+vcf_size_460,The dog is bigger than the tree in the image.
+vcf_size_461,The tree is bigger than the dog in the image.
+vcf_size_462,The dog is bigger than the tree in the image.
+vcf_size_463,The tree is bigger than the dog in the image.
+vcf_size_464,The dog is bigger in the image.
+vcf_size_465,The dog is bigger than the lacewing.
+vcf_size_466,The dog is bigger than the thatch.
+vcf_size_467,The thatch is bigger in the image.
+vcf_size_468,The dog is bigger in the image.
+vcf_size_469,The dog is bigger in the image.
+vcf_size_470,The apples are bigger in the image.
+vcf_size_471,The dog is bigger than the apples in the image.
+vcf_size_472,The dog is bigger than the tree in the image.
+vcf_size_473,The tree is bigger in the image.
+vcf_size_474,The dog is bigger than the tree in the image.
+vcf_size_475,The tree is bigger than the dog in the image.
+vcf_size_476,The sunglasses are bigger in the image.
+vcf_size_477,The dog is bigger in the image.
+vcf_size_478,The apples are bigger than the dog.
+vcf_size_479,The dog is bigger in the image.
+vcf_size_480,The dog is bigger than the tree in the image.
+vcf_size_481,The tree is bigger than the dog in the image.
+vcf_size_482,The dog is bigger than the tree in the image.
+vcf_size_483,The tree is bigger than the dog in the image.
+vcf_size_484,The eraser is bigger in the image.
+vcf_size_485,The dog is bigger than the eraser.
+vcf_size_486,The dog is bigger in the image.
+vcf_size_487,The garbage truck is bigger than the dog.
+vcf_size_488,The dog is bigger in the image.
+vcf_size_489,The tree is bigger in the image.
+vcf_size_490,The dog is bigger than the tree in the image.
+vcf_size_491,The tree is bigger in the image.
+vcf_size_492,The dog is bigger in the image.
+vcf_size_493,The RV is bigger in the image.
+vcf_size_494,The mantis is bigger than the dog in the image.
+vcf_size_495,The dog is bigger in the image.
+vcf_size_496,The dog is bigger in the image.
+vcf_size_497,The dog is bigger than the lock in the image.
+vcf_size_498,The dog is bigger than the tree in the image.
+vcf_size_499,The tree is bigger in the image.
+vcf_size_500,The fig is bigger than the dog in the image.
+vcf_size_501,The dog is bigger than the fig.
+vcf_size_502,The fish is bigger in the image.
+vcf_size_503,The dog is bigger in the image.
+vcf_size_504,The dolphin is bigger in the image.
+vcf_size_505,The birch is bigger than the dolphin in the image.
+vcf_size_506,The frog is bigger in the image.
+vcf_size_507,The dolphin is bigger in the image.
+vcf_size_508,The frog is bigger in the image.
+vcf_size_509,The donkey is bigger than the frog in the image.
+vcf_size_510,The donkey is bigger than the birch.
+vcf_size_511,The birch is bigger than the donkey in the image.
+vcf_size_512,The doormat is bigger in the image.
+vcf_size_513,The buckeye is bigger than the doormat.
+vcf_size_514,The lipstick is bigger in the image.
+vcf_size_515,The doormat is bigger than the lipstick.
+vcf_size_516,The cockroach is bigger in the image.
+vcf_size_517,The dove is bigger than the cockroach in the image.
+vcf_size_518,The drain is bigger in the image.
+vcf_size_519,The fireboat is bigger in the image.
+vcf_size_520,The ballpoint is bigger in the image.
+vcf_size_521,The drain is bigger than the ballpoint.
+vcf_size_522,The beetle is bigger in the image.
+vcf_size_523,The earthstar is bigger in the image.
+vcf_size_524,The lacewing is bigger than the echidna in the image.
+vcf_size_525,The echidna is bigger in the image.
+vcf_size_526,The eel is bigger in the image.
+vcf_size_527,The giraffe is bigger than the eel.
+vcf_size_528,The blueberry is bigger than the eel.
+vcf_size_529,The eel is bigger than the blueberry in the image.
+vcf_size_530,The panda is bigger in the image.
+vcf_size_531,The panda is bigger in the image.
+vcf_size_532,The eggplant is bigger than the deer in the image.
+vcf_size_533,The deer is bigger than the eggplant.
+vcf_size_534,The beans are bigger than the eggplant in the image.
+vcf_size_535,The eggplant is bigger than the beans in the image.
+vcf_size_536,The elk is bigger in the image.
+vcf_size_537,The elk is bigger in the image.
+vcf_size_538,The elk is bigger than the birch.
+vcf_size_539,The birch is bigger than the elk in the image.
+vcf_size_540,The wasp is bigger in the image.
+vcf_size_541,The emerald is bigger than the wasp.
+vcf_size_542,The wrench is bigger in the image.
+vcf_size_543,The emu is bigger than the wrench in the image.
+vcf_size_544,The emu is bigger than the tree in the image.
+vcf_size_545,The tree is bigger in the image.
+vcf_size_546,The eraser is bigger in the image.
+vcf_size_547,The eraser is bigger in the image.
+vcf_size_548,The chimpanzee is bigger in the image.
+vcf_size_549,The chimpanzee is bigger in the image.
+vcf_size_550,The tick is bigger in the image.
+vcf_size_551,The espresso is bigger than the tick in the image.
+vcf_size_552,The lifeboat is bigger in the image.
+vcf_size_553,The lifeboat is bigger than the espresso maker.
+vcf_size_554,The eraser is bigger in the image.
+vcf_size_555,The espresso maker is bigger in the image.
+vcf_size_556,The shark is bigger in the image.
+vcf_size_557,The shark is bigger than the faucet in the image.
+vcf_size_558,The matchstick is bigger in the image.
+vcf_size_559,The faucet is bigger in the image.
+vcf_size_560,The bus is bigger in the image.
+vcf_size_561,The bus is bigger in the image.
+vcf_size_562,The banana is bigger in the image.
+vcf_size_563,The fawn is bigger in the image.
+vcf_size_564,The fence is bigger in the image.
+vcf_size_565,The fence is bigger in the image.
+vcf_size_566,The fence is bigger in the image.
+vcf_size_567,The fence is bigger in the image.
+vcf_size_568,The fire truck is bigger in the image.
+vcf_size_569,The pyramid is bigger in the image.
+vcf_size_570,The chainsaw is bigger in the image.
+vcf_size_571,The fire truck is bigger in the image.
+vcf_size_572,The fireboat is bigger than the pyramid.
+vcf_size_573,The pyramid is bigger in the image.
+vcf_size_574,The metal barrel is bigger in the image.
+vcf_size_575,The metal barrel is bigger than the fish in the image.
+vcf_size_576,The fish is bigger in the image.
+vcf_size_577,The fish is bigger than the nail in the image.
+vcf_size_578,The fish is bigger than the snowplow in the image.
+vcf_size_579,The snowplow is bigger than the fish.
+vcf_size_580,The tick is bigger than the fish in the image.
+vcf_size_581,The fish is bigger than the tick in the image.
+vcf_size_582,The flamingo is bigger than the birch.
+vcf_size_583,The birch is bigger than the flamingo in the image.
+vcf_size_584,The corn is bigger than the flamingo in the image.
+vcf_size_585,The flamingo is bigger than the corn.
+vcf_size_586,The cockroach is bigger in the image.
+vcf_size_587,The football is bigger than the cockroach.
+vcf_size_588,The safety pin is bigger in the image.
+vcf_size_589,The fork is bigger in the image.
+vcf_size_590,The fork is bigger in the image.
+vcf_size_591,The warthog is bigger in the image.
+vcf_size_592,The bottle is bigger in the image.
+vcf_size_593,The forklift is bigger in the image.
+vcf_size_594,The truck is bigger in the image.
+vcf_size_595,The truck is bigger than the fox in the image.
+vcf_size_596,The bus is bigger in the image.
+vcf_size_597,The bus is bigger in the image.
+vcf_size_598,The beetle is bigger in the image.
+vcf_size_599,The frog is bigger than the beetle in the image.
+vcf_size_600,The frying pan is bigger than the thatch.
+vcf_size_601,The thatch is bigger than the frying pan.
+vcf_size_602,The snail is bigger than the frying pan in the image.
+vcf_size_603,The frying pan is bigger in the image.
+vcf_size_604,The garbage truck is bigger in the image.
+vcf_size_605,The pyramid is bigger in the image.
+vcf_size_606,The garbage truck is bigger in the image.
+vcf_size_607,The garbage truck is bigger than the violin.
+vcf_size_608,The garlic is bigger than the penguin in the image.
+vcf_size_609,The penguin is bigger than the garlic.
+vcf_size_610,The gas pump is bigger in the image.
+vcf_size_611,The gas pump is bigger in the image.
+vcf_size_612,The snowplow is bigger in the image.
+vcf_size_613,The snowplow is bigger than the gasmask.
+vcf_size_614,The gasmask is bigger in the image.
+vcf_size_615,The gasmask is bigger in the image.
+vcf_size_616,The goat is bigger in the image.
+vcf_size_617,The goat is bigger than the key in the image.
+vcf_size_618,The goat is bigger in the image.
+vcf_size_619,The bus is bigger than the goat in the image.
+vcf_size_620,The goldfinch is bigger than the matchstick.
+vcf_size_621,The goldfinch is bigger than the matchstick.
+vcf_size_622,The marimba is bigger in the image.
+vcf_size_623,The marimba is bigger in the image.
+vcf_size_624,The goldfish is bigger in the image.
+vcf_size_625,The deer is bigger than the goldfish in the image.
+vcf_size_626,The beans are bigger than the goldfish in the image.
+vcf_size_627,The goldfish is bigger than the beans in the image.
+vcf_size_628,The rapeseed is bigger than the golf ball in the image.
+vcf_size_629,The golf ball is bigger than the rapeseed.
+vcf_size_630,The container ship is bigger in the image.
+vcf_size_631,The container ship is bigger than the gondola.
+vcf_size_632,The loudspeaker is bigger than the gondola.
+vcf_size_633,The gondola is bigger than the loudspeaker.
+vcf_size_634,The beans are bigger in the image.
+vcf_size_635,The gopher is bigger than the beans in the image.
+vcf_size_636,The gopher is bigger in the image.
+vcf_size_637,The deer is bigger in the image.
+vcf_size_638,The gorilla is bigger than the birch.
+vcf_size_639,The birch is bigger in the image.
+vcf_size_640,The grape is bigger in the image.
+vcf_size_641,The grape is bigger in the image.
+vcf_size_642,The grapefruit is bigger in the image.
+vcf_size_643,The chainlink is bigger in the image.
+vcf_size_644,The grapefruit is bigger in the image.
+vcf_size_645,The grapefruit is bigger in the image.
+vcf_size_646,The grasshopper is bigger than the saxophone in the image.
+vcf_size_647,The saxophone is bigger in the image.
+vcf_size_648,The housefly is bigger than the grasshopper in the image.
+vcf_size_649,The grasshopper is bigger in the image.
+vcf_size_650,The grater is bigger in the image.
+vcf_size_651,The bearskin is bigger than the grater.
+vcf_size_652,The ring is bigger in the image.
+vcf_size_653,The grater is bigger than the ring in the image.
+vcf_size_654,The grenade is bigger in the image.
+vcf_size_655,The dolphin is bigger than the grenade in the image.
+vcf_size_656,The grenade is bigger in the image.
+vcf_size_657,The grenade is bigger in the image.
+vcf_size_658,The groenendael is bigger in the image.
+vcf_size_659,The catamaran is bigger than the groenendael.
+vcf_size_660,The groundhog is bigger in the image.
+vcf_size_661,The ambulance is bigger in the image.
+vcf_size_662,The strawberry is bigger than the groundhog in the image.
+vcf_size_663,The groundhog is bigger than the strawberry in the image.
+vcf_size_664,The guacamole is bigger in the image.
+vcf_size_665,The tree is bigger in the image.
+vcf_size_666,The golf ball is bigger than the guitar.
+vcf_size_667,The guitar is bigger than the golf ball.
+vcf_size_668,The guitar is bigger in the image.
+vcf_size_669,The fireboat is bigger than the guitar in the image.
+vcf_size_670,The gun is bigger in the image.
+vcf_size_671,The lawn mower is bigger in the image.
+vcf_size_672,The hare is bigger in the image.
+vcf_size_673,The ambulance is bigger in the image.
+vcf_size_674,The strawberry is bigger than the hare.
+vcf_size_675,The hare is bigger than the strawberry in the image.
+vcf_size_676,The camera is bigger in the image.
+vcf_size_677,The hartebeest is bigger in the image.
+vcf_size_678,The armadillo is bigger in the image.
+vcf_size_679,The harvester is bigger in the image.
+vcf_size_680,The hay is bigger than the tree in the image.
+vcf_size_681,The tree is bigger than the hay.
+vcf_size_682,The lipstick is bigger in the image.
+vcf_size_683,The heron is bigger than the lipstick.
+vcf_size_684,The heron is bigger than the tree in the image.
+vcf_size_685,The tree is bigger than the heron in the image.
+vcf_size_686,The hippopotamus is bigger than the airliner in the image.
+vcf_size_687,The airliner is bigger than the hippopotamus.
+vcf_size_688,The hippopotamus is bigger than the bottle.
+vcf_size_689,The hippopotamus is bigger than the bottle.
+vcf_size_690,The holster is bigger in the image.
+vcf_size_691,The bearskin is bigger than the holster.
+vcf_size_692,The ring is bigger in the image.
+vcf_size_693,The holster is bigger in the image.
+vcf_size_694,The earthstar is bigger in the image.
+vcf_size_695,The honeycomb is bigger than the earthstar in the image.
+vcf_size_696,The honeycomb is bigger in the image.
+vcf_size_697,The truck is bigger than the honeycomb.
+vcf_size_698,The housefly is bigger in the image.
+vcf_size_699,The hornet is bigger in the image.
+vcf_size_700,The bus is bigger in the image.
+vcf_size_701,The bus is bigger than the hose.
+vcf_size_702,The strawberry is bigger in the image.
+vcf_size_703,The strawberry is bigger than the housefly in the image.
+vcf_size_704,The ibex is bigger than the tree in the image.
+vcf_size_705,The tree is bigger than the ibex in the image.
+vcf_size_706,The ibex is bigger in the image.
+vcf_size_707,The ibex is bigger than the wallet in the image.
+vcf_size_708,The mouse is bigger in the image.
+vcf_size_709,The iguana is bigger than the mouse in the image.
+vcf_size_710,The iguana is bigger in the image.
+vcf_size_711,The bus is bigger than the iguana.
+vcf_size_712,The impala is bigger in the image.
+vcf_size_713,The impala is bigger in the image.
+vcf_size_714,The impala is bigger than the tree in the image.
+vcf_size_715,The tree is bigger than the impala in the image.
+vcf_size_716,The safety pin is bigger in the image.
+vcf_size_717,The jacamar is bigger than the safety pin in the image.
+vcf_size_718,The snail is bigger than the jacko'lantern in the image.
+vcf_size_719,The jacko'lantern is bigger than the snail.
+vcf_size_720,The jacko'lantern is bigger in the image.
+vcf_size_721,The thatch is bigger than the jacko'lantern.
+vcf_size_722,The jackfruit is bigger than the lifeboat.
+vcf_size_723,The lifeboat is bigger than the jackfruit.
+vcf_size_724,The eraser is bigger in the image.
+vcf_size_725,The jackfruit is bigger than the eraser.
+vcf_size_726,The jaguar is bigger in the image.
+vcf_size_727,The rocket is bigger in the image.
+vcf_size_728,The salamander is bigger in the image.
+vcf_size_729,The jaguar is bigger than the salamander.
+vcf_size_730,The jay is bigger in the image.
+vcf_size_731,The RV is bigger in the image.
+vcf_size_732,The mantis is bigger in the image.
+vcf_size_733,The jay is bigger than the mantis in the image.
+vcf_size_734,The jean is bigger in the image.
+vcf_size_735,The tree is bigger than the jean.
+vcf_size_736,The jean is bigger in the image.
+vcf_size_737,The jean is bigger in the image.
+vcf_size_738,The joystick is bigger in the image.
+vcf_size_739,The joystick is bigger in the image.
+vcf_size_740,The joystick is bigger in the image.
+vcf_size_741,The chainlink is bigger in the image.
+vcf_size_742,The beetle is bigger than the jug in the image.
+vcf_size_743,The jug is bigger in the image.
+vcf_size_744,The van is bigger in the image.
+vcf_size_745,The van is bigger than the jug.
+vcf_size_746,The acorn is bigger than the junco in the image.
+vcf_size_747,The junco is bigger than the acorn in the image.
+vcf_size_748,The camel is bigger in the image.
+vcf_size_749,The camel is bigger in the image.
+vcf_size_750,The salamander is bigger in the image.
+vcf_size_751,The kangaroo is bigger than the salamander.
+vcf_size_752,The kangaroo is bigger than the rocket in the image.
+vcf_size_753,The rocket is bigger in the image.
+vcf_size_754,The fox is bigger in the image.
+vcf_size_755,The fox is bigger in the image.
+vcf_size_756,The peas are bigger than the key.
+vcf_size_757,The keys are bigger in the image.
+vcf_size_758,The matchstick is bigger in the image.
+vcf_size_759,The knife is bigger than the matchstick.
+vcf_size_760,The shark is bigger in the image.
+vcf_size_761,The shark is bigger than the knife in the image.
+vcf_size_762,The koala is bigger in the image.
+vcf_size_763,The fireboat is bigger in the image.
+vcf_size_764,The koala is bigger in the image.
+vcf_size_765,The koala is bigger than the golf ball.
+vcf_size_766,The kuvasz is bigger than the tree in the image.
+vcf_size_767,The tree is bigger in the image.
+vcf_size_768,The apples are bigger than the kuvasz.
+vcf_size_769,The kuvasz is bigger than the apples in the image.
+vcf_size_770,The lab coat is bigger in the image.
+vcf_size_771,The tree is bigger than the lab coat in the image.
+vcf_size_772,The lens cap is bigger than the lab coat.
+vcf_size_773,The lab coat is bigger in the image.
+vcf_size_774,The beetle is bigger than the lacewing in the image.
+vcf_size_775,The lacewing is bigger than the beetle in the image.
+vcf_size_776,The panda is bigger in the image.
+vcf_size_777,The panda is bigger in the image.
+vcf_size_778,The banana is bigger in the image.
+vcf_size_779,The lamb is bigger than the banana in the image.
+vcf_size_780,The bus is bigger in the image.
+vcf_size_781,The bus is bigger than the lamb.
+vcf_size_782,The lawn mower is bigger in the image.
+vcf_size_783,The tree is bigger in the image.
+vcf_size_784,The flashlight is bigger in the image.
+vcf_size_785,The flashlight is bigger in the image.
+vcf_size_786,The lemon is bigger in the image.
+vcf_size_787,The buzzard is bigger in the image.
+vcf_size_788,The peas are bigger in the image.
+vcf_size_789,The lemon is bigger than the peas in the image.
+vcf_size_790,The lettuce is bigger than the cranberry.
+vcf_size_791,The lettuce is bigger than the cranberry in the image.
+vcf_size_792,The lettuce is bigger in the image.
+vcf_size_793,The walrus is bigger than the lettuce in the image.
+vcf_size_794,The space heater is bigger in the image.
+vcf_size_795,The lifeboat is bigger in the image.
+vcf_size_796,The peas are bigger in the image.
+vcf_size_797,The lime is bigger than the peas in the image.
+vcf_size_798,The cabbage is bigger in the image.
+vcf_size_799,The limousine is bigger than the cabbage.
+vcf_size_800,The lipstick is bigger than the metal barrel.
+vcf_size_801,The metal barrel is bigger than the lipstick.
+vcf_size_802,The lizard is bigger than the groenendael.
+vcf_size_803,The groenendael is bigger than the lizard in the image.
+vcf_size_804,The lizard is bigger in the image.
+vcf_size_805,The lawn mower is bigger in the image.
+vcf_size_806,The rapeseed is bigger than the lizard in the image.
+vcf_size_807,The lizard is bigger than the rapeseed.
+vcf_size_808,The snail is bigger in the image.
+vcf_size_809,The lizard is bigger than the snail in the image.
+vcf_size_810,The lobster is bigger than the limousine in the image.
+vcf_size_811,The limousine is bigger than the lobster.
+vcf_size_812,The grasshopper is bigger than the lobster in the image.
+vcf_size_813,The lobster is bigger than the grasshopper in the image.
+vcf_size_814,The refrigerator is bigger in the image.
+vcf_size_815,The refrigerator is bigger than the lock.
+vcf_size_816,The matchstick is bigger in the image.
+vcf_size_817,The lotion is bigger in the image.
+vcf_size_818,The marimba is bigger in the image.
+vcf_size_819,The marimba is bigger in the image.
+vcf_size_820,The loudspeaker is bigger in the image.
+vcf_size_821,The loudspeaker is bigger in the image.
+vcf_size_822,The tick is bigger in the image.
+vcf_size_823,The lycaenid is bigger than the tick in the image.
+vcf_size_824,The mackerel is bigger in the image.
+vcf_size_825,The pool table is bigger than the mackerel.
+vcf_size_826,The cigarette is bigger in the image.
+vcf_size_827,The mackerel is bigger than the cigarette in the image.
+vcf_size_828,The emerald is bigger than the mandarin.
+vcf_size_829,The mandarin is bigger in the image.
+vcf_size_830,The jeans are bigger in the image.
+vcf_size_831,The jeans are bigger in the image.
+vcf_size_832,The ladybug is bigger in the image.
+vcf_size_833,The ladybug is bigger in the image.
+vcf_size_834,The acorn is bigger than the meerkat in the image.
+vcf_size_835,The meerkat is bigger than the acorn in the image.
+vcf_size_836,The eraser is bigger in the image.
+vcf_size_837,The microscope is bigger in the image.
+vcf_size_838,The lifeboat is bigger in the image.
+vcf_size_839,The lifeboat is bigger than the microscope.
+vcf_size_840,The microwave is bigger in the image.
+vcf_size_841,The sailboat is bigger than the microwave.
+vcf_size_842,The nail is bigger in the image.
+vcf_size_843,The mink is bigger in the image.
+vcf_size_844,The mink is bigger in the image.
+vcf_size_845,The car is bigger in the image.
+vcf_size_846,The mirror is bigger than the buckeye.
+vcf_size_847,The mirror is bigger in the image.
+vcf_size_848,The lipstick is bigger in the image.
+vcf_size_849,The mirror is bigger in the image.
+vcf_size_850,The ring is bigger in the image.
+vcf_size_851,The modem is bigger in the image.
+vcf_size_852,The bearskin is bigger in the image.
+vcf_size_853,The bearskin is bigger in the image.
+vcf_size_854,The rapeseed is bigger in the image.
+vcf_size_855,The monarch is bigger than the rapeseed.
+vcf_size_856,The monarch is bigger than the cockatoo in the image.
+vcf_size_857,The cockatoo is bigger than the monarch.
+vcf_size_858,The fig is bigger than the monitor in the image.
+vcf_size_859,The monitor is bigger than the fig.
+vcf_size_860,The moose is bigger in the image.
+vcf_size_861,The moose is bigger than the cantaloupe in the image.
+vcf_size_862,The cocktail shaker is bigger in the image.
+vcf_size_863,The mosquito net is bigger in the image.
+vcf_size_864,The moth is bigger than the raccoon in the image.
+vcf_size_865,The raccoon is bigger in the image.
+vcf_size_866,The peas are bigger in the image.
+vcf_size_867,The mouse is bigger in the image.
+vcf_size_868,The safety pin is bigger in the image.
+vcf_size_869,The mug is bigger than the safety pin.
+vcf_size_870,The mushroom is bigger in the image.
+vcf_size_871,The mushroom is bigger than the housefly.
+vcf_size_872,The mushroom is bigger than the raccoon.
+vcf_size_873,The raccoon is bigger than the mushroom.
+vcf_size_874,The nail is bigger in the image.
+vcf_size_875,The nail is bigger in the image.
+vcf_size_876,The hornet is bigger in the image.
+vcf_size_877,The napkin is bigger in the image.
+vcf_size_878,The crane is bigger in the image.
+vcf_size_879,The crane is bigger in the image.
+vcf_size_880,The acorn is bigger than the nightingale in the image.
+vcf_size_881,The nightingale is bigger than the acorn in the image.
+vcf_size_882,The nightingale is bigger in the image.
+vcf_size_883,The camel is bigger than the nightingale in the image.
+vcf_size_884,The orange is bigger than the swan in the image.
+vcf_size_885,The swan is bigger than the orange.
+vcf_size_886,The sunglasses are bigger than the orangutan in the image.
+vcf_size_887,The orangutan is bigger in the image.
+vcf_size_888,The orangutan is bigger in the image.
+vcf_size_889,The rocket is bigger in the image.
+vcf_size_890,The orca is bigger in the image.
+vcf_size_891,The steel arch bridge is bigger in the image.
+vcf_size_892,The basketball is bigger in the image.
+vcf_size_893,The orca is bigger in the image.
+vcf_size_894,The RV is bigger in the image.
+vcf_size_895,The RV is bigger than the orchid.
+vcf_size_896,The mantis is bigger in the image.
+vcf_size_897,The orchid is bigger than the mantis in the image.
+vcf_size_898,The raspberry is bigger than the oriole in the image.
+vcf_size_899,The oriole is bigger than the raspberry.
+vcf_size_900,The cabbage is bigger than the ostrich in the image.
+vcf_size_901,The ostrich is bigger than the cabbage in the image.
+vcf_size_902,The ostrich is bigger than the space shuttle in the image.
+vcf_size_903,The space shuttle is bigger in the image.
+vcf_size_904,The hornet is bigger in the image.
+vcf_size_905,The otter is bigger than the hornet in the image.
+vcf_size_906,The oven is bigger than the buckeye.
+vcf_size_907,The buckeye is bigger in the image.
+vcf_size_908,The fish is bigger than the oven.
+vcf_size_909,The oven is bigger than the fish.
+vcf_size_910,The lime is bigger than the owl in the image.
+vcf_size_911,The owl is bigger in the image.
+vcf_size_912,The owl is bigger in the image.
+vcf_size_913,The barn is bigger than the owl in the image.
+vcf_size_914,The ox is bigger than the birch.
+vcf_size_915,The birch is bigger in the image.
+vcf_size_916,The flute is bigger in the image.
+vcf_size_917,The ox is bigger than the flute.
+vcf_size_918,The oystercatcher is bigger in the image.
+vcf_size_919,The fireboat is bigger in the image.
+vcf_size_920,The golf ball is bigger in the image.
+vcf_size_921,The oystercatcher is bigger than the golf ball.
+vcf_size_922,The panda is bigger than the rocket in the image.
+vcf_size_923,The rocket is bigger than the panda.
+vcf_size_924,The salamander is bigger in the image.
+vcf_size_925,The panther is bigger than the salamander in the image.
+vcf_size_926,The panther is bigger in the image.
+vcf_size_927,The rocket is bigger in the image.
+vcf_size_928,The lacewing is bigger in the image.
+vcf_size_929,The paper towel is bigger in the image.
+vcf_size_930,The parakeet is bigger in the image.
+vcf_size_931,The camel is bigger in the image.
+vcf_size_932,The monarch is bigger than the parking meter.
+vcf_size_933,The parking meter is bigger in the image.
+vcf_size_934,The eraser is bigger in the image.
+vcf_size_935,The parrot is bigger than the eraser.
+vcf_size_936,The parrot is bigger in the image.
+vcf_size_937,The lifeboat is bigger than the parrot.
+vcf_size_938,The mouse is bigger in the image.
+vcf_size_939,The parsley is bigger than the mouse in the image.
+vcf_size_940,The bus is bigger in the image.
+vcf_size_941,The bus is bigger than the parsley.
+vcf_size_942,The turnip is bigger in the image.
+vcf_size_943,The peacock is bigger than the turnip.
+vcf_size_944,The peacock is bigger than the birch.
+vcf_size_945,The birch is bigger than the peacock in the image.
+vcf_size_946,The wasp is bigger than the peas in the image.
+vcf_size_947,The peas are bigger in the image.
+vcf_size_948,The peas are bigger than the pencil in the image.
+vcf_size_949,The pencil is bigger in the image.
+vcf_size_950,The peas are bigger in the image.
+vcf_size_951,The pen is bigger than the peas in the image.
+vcf_size_952,The pen is bigger in the image.
+vcf_size_953,The beaver is bigger in the image.
+vcf_size_954,The hose is bigger in the image.
+vcf_size_955,The hose is bigger than the pencil.
+vcf_size_956,The penguin is bigger in the image.
+vcf_size_957,The barn is bigger in the image.
+vcf_size_958,The zucchini is bigger than the piano in the image.
+vcf_size_959,The piano is bigger than the zucchini.
+vcf_size_960,The piano is bigger than the birch.
+vcf_size_961,The birch is bigger than the piano in the image.
+vcf_size_962,The pickle is bigger than the pig in the image.
+vcf_size_963,The pig is bigger than the pickle in the image.
+vcf_size_964,The pig is bigger than the barn in the image.
+vcf_size_965,The barn is bigger than the pig.
+vcf_size_966,The cranberry is bigger in the image.
+vcf_size_967,The pigeon is bigger than the cranberry.
+vcf_size_968,The walrus is bigger in the image.
+vcf_size_969,The walrus is bigger in the image.
+vcf_size_970,The ring is bigger in the image.
+vcf_size_971,The piggy bank is bigger than the ring.
+vcf_size_972,The piggy bank is bigger in the image.
+vcf_size_973,The bearskin is bigger than the piggy bank.
+vcf_size_974,The hay is bigger in the image.
+vcf_size_975,The hay is bigger than the pill bottle.
+vcf_size_976,The golf ball is bigger in the image.
+vcf_size_977,The pillow is bigger than the golf ball.
+vcf_size_978,The pillow is bigger in the image.
+vcf_size_979,The fireboat is bigger in the image.
+vcf_size_980,The pineapple is bigger than the tiger in the image.
+vcf_size_981,The tiger is bigger than the pineapple in the image.
+vcf_size_982,The cherry is bigger in the image.
+vcf_size_983,The pineapple is bigger in the image.
+vcf_size_984,The pingpong balls are bigger in the image.
+vcf_size_985,The oystercatcher is bigger than the pingpong ball in the image.
+vcf_size_986,The pistol is bigger than the lawn mower.
+vcf_size_987,The lawn mower is bigger than the pistol in the image.
+vcf_size_988,The plastic bag is bigger in the image.
+vcf_size_989,The lifeboat is bigger than the plastic bag.
+vcf_size_990,The snail is bigger than the plate in the image.
+vcf_size_991,The plate is bigger than the snail in the image.
+vcf_size_992,The plate is bigger than the thatch.
+vcf_size_993,The thatch is bigger than the plate in the image.
+vcf_size_994,The platypus is bigger than the nail in the image.
+vcf_size_995,The platypus is bigger in the image.
+vcf_size_996,The platypus is bigger than the snowplow in the image.
+vcf_size_997,The snowplow is bigger in the image.
+vcf_size_998,The pliers are bigger in the image.
+vcf_size_999,The table is bigger than the pliers.
+vcf_size_1000,The safety pin is bigger in the image.
+vcf_size_1001,The pliers are bigger than the safety pin.
+vcf_size_1002,The plum is bigger in the image.
+vcf_size_1003,The plum is bigger than the housefly in the image.
+vcf_size_1004,The plum is bigger than the raccoon in the image.
+vcf_size_1005,The raccoon is bigger than the plum in the image.
+vcf_size_1006,The plunger is bigger in the image.
+vcf_size_1007,The thatch is bigger than the plunger in the image.
+vcf_size_1008,The snail is bigger in the image.
+vcf_size_1009,The plunger is bigger in the image.
+vcf_size_1010,The pomegranate is bigger in the image.
+vcf_size_1011,The pomegranate is bigger than the safety pin in the image.
+vcf_size_1012,The panda is bigger in the image.
+vcf_size_1013,The panda is bigger than the pomegranate.
+vcf_size_1014,The pool table is bigger in the image.
+vcf_size_1015,The space shuttle is bigger in the image.
+vcf_size_1016,The poppy is bigger in the image.
+vcf_size_1017,The fireboat is bigger in the image.
+vcf_size_1018,The golf ball is bigger in the image.
+vcf_size_1019,The poppy is bigger than the golf ball in the image.
+vcf_size_1020,The bus is bigger in the image.
+vcf_size_1021,The bus is bigger in the image.
+vcf_size_1022,The jeans are bigger in the image.
+vcf_size_1023,The jeans are bigger in the image.
+vcf_size_1024,The pretzel is bigger in the image.
+vcf_size_1025,The pretzel is bigger than the safety pin in the image.
+vcf_size_1026,The pretzel is bigger in the image.
+vcf_size_1027,The sleigh is bigger than the pretzel.
+vcf_size_1028,The ptarmigan is bigger than the nail.
+vcf_size_1029,The ptarmigan is bigger than the nail.
+vcf_size_1030,The ptarmigan is bigger in the image.
+vcf_size_1031,The snowplow is bigger than the ptarmigan.
+vcf_size_1032,The rapeseed is bigger in the image.
+vcf_size_1033,The puck is bigger in the image.
+vcf_size_1034,The pumpkin is bigger than the crane.
+vcf_size_1035,The crane is bigger than the pumpkin.
+vcf_size_1036,The hornet is bigger than the pumpkin in the image.
+vcf_size_1037,The pumpkin is bigger than the hornet.
+vcf_size_1038,The punching bag is bigger in the image.
+vcf_size_1039,The fireboat is bigger in the image.
+vcf_size_1040,The raccoon is bigger in the image.
+vcf_size_1041,The elephant is bigger than the raccoon in the image.
+vcf_size_1042,The radio is bigger in the image.
+vcf_size_1043,The radio is bigger in the image.
+vcf_size_1044,The radish is bigger in the image.
+vcf_size_1045,The owl is bigger in the image.
+vcf_size_1046,The peas are bigger in the image.
+vcf_size_1047,The radish is bigger than the peas in the image.
+vcf_size_1048,The raisin is bigger in the image.
+vcf_size_1049,The chain is bigger in the image.
+vcf_size_1050,The ladybug is bigger than the rapeseed.
+vcf_size_1051,The rapeseed is bigger in the image.
+vcf_size_1052,The grape is bigger in the image.
+vcf_size_1053,The raspberry is bigger than the grape in the image.
+vcf_size_1054,The raspberry is bigger in the image.
+vcf_size_1055,The football is bigger than the raspberry.
+vcf_size_1056,The rattlesnake is bigger than the boat in the image.
+vcf_size_1057,The boat is bigger than the rattlesnake.
+vcf_size_1058,The rattlesnake is bigger in the image.
+vcf_size_1059,The rattlesnake is bigger in the image.
+vcf_size_1060,The raven is bigger in the image.
+vcf_size_1061,The limousine is bigger than the raven.
+vcf_size_1062,The grasshopper is bigger than the raven in the image.
+vcf_size_1063,The raven is bigger than the grasshopper in the image.
+vcf_size_1064,The refrigerator is bigger than the tree in the image.
+vcf_size_1065,The tree is bigger than the refrigerator in the image.
+vcf_size_1066,The table is bigger in the image.
+vcf_size_1067,The table is bigger in the image.
+vcf_size_1068,The safety pin is bigger in the image.
+vcf_size_1069,The remote is bigger in the image.
+vcf_size_1070,The rhubarb is bigger than the birch in the image.
+vcf_size_1071,The birch is bigger than the rhubarb.
+vcf_size_1072,The rifle is bigger in the image.
+vcf_size_1073,The RV is bigger than the rifle.
+vcf_size_1074,The rifle is bigger in the image.
+vcf_size_1075,The rifle is bigger in the image.
+vcf_size_1076,The ladybug is bigger than the ring in the image.
+vcf_size_1077,The ring is bigger in the image.
+vcf_size_1078,The wolf is bigger than the rocket.
+vcf_size_1079,The rocket is bigger in the image.
+vcf_size_1080,The banana is bigger in the image.
+vcf_size_1081,The rooster is bigger in the image.
+vcf_size_1082,The rooster is bigger in the image.
+vcf_size_1083,The bus is bigger in the image.
+vcf_size_1084,The rose is bigger than the tree in the image.
+vcf_size_1085,The tree is bigger than the rose in the image.
+vcf_size_1086,The mouse is bigger in the image.
+vcf_size_1087,The saddle is bigger than the mouse.
+vcf_size_1088,The bus is bigger in the image.
+vcf_size_1089,The bus is bigger than the saddle.
+vcf_size_1090,The safe is bigger in the image.
+vcf_size_1091,The safe is bigger in the image.
+vcf_size_1092,The fireboat is bigger in the image.
+vcf_size_1093,The fireboat is bigger than the safe.
+vcf_size_1094,The ladybug is bigger than the safety pin in the image.
+vcf_size_1095,The safety pin is bigger in the image.
+vcf_size_1096,The sailboat is bigger than the pyramid.
+vcf_size_1097,The pyramid is bigger than the sailboat in the image.
+vcf_size_1098,The safety pin is bigger in the image.
+vcf_size_1099,The salamander is bigger than the safety pin.
+vcf_size_1100,The salamander is bigger in the image.
+vcf_size_1101,The salamander is bigger than the safety pin.
+vcf_size_1102,The caterpillar is bigger in the image.
+vcf_size_1103,The sandpaper is bigger in the image.
+vcf_size_1104,The sardine is bigger in the image.
+vcf_size_1105,The lawn mower is bigger in the image.
+vcf_size_1106,The mushroom is bigger than the saxophone in the image.
+vcf_size_1107,The saxophone is bigger in the image.
+vcf_size_1108,The elephant is bigger in the image.
+vcf_size_1109,The elephant is bigger than the saxophone in the image.
+vcf_size_1110,The schipperke is bigger in the image.
+vcf_size_1111,The tank is bigger in the image.
+vcf_size_1112,The fig is bigger than the schipperke.
+vcf_size_1113,The schipperke is bigger in the image.
+vcf_size_1114,The barn is bigger in the image.
+vcf_size_1115,The barn is bigger in the image.
+vcf_size_1116,The pickle is bigger than the seagull in the image.
+vcf_size_1117,The seagull is bigger in the image.
+vcf_size_1118,The seal is bigger than the tree in the image.
+vcf_size_1119,The tree is bigger than the seal in the image.
+vcf_size_1120,The seal is bigger than the tree in the image.
+vcf_size_1121,The tree is bigger than the seal in the image.
+vcf_size_1122,The jacamar is bigger than the seal in the image.
+vcf_size_1123,The seal is bigger than the jacamar in the image.
+vcf_size_1124,The zucchini is bigger than the seaweed.
+vcf_size_1125,The seaweed is bigger than the zucchini in the image.
+vcf_size_1126,The seaweed is bigger than the birch in the image.
+vcf_size_1127,The birch is bigger than the seaweed.
+vcf_size_1128,The sewing machine is bigger in the image.
+vcf_size_1129,The sewing machine is bigger in the image.
+vcf_size_1130,The RV is bigger in the image.
+vcf_size_1131,The RV is bigger than the sewing machine.
+vcf_size_1132,The shark is bigger in the image.
+vcf_size_1133,The airliner is bigger in the image.
+vcf_size_1134,The bottle is bigger in the image.
+vcf_size_1135,The shark is bigger than the bottle in the image.
+vcf_size_1136,The shark is bigger than the tree in the image.
+vcf_size_1137,The tree is bigger than the shark in the image.
+vcf_size_1138,The shark is bigger than the airliner in the image.
+vcf_size_1139,The airliner is bigger than the shark in the image.
+vcf_size_1140,The basketball is bigger in the image.
+vcf_size_1141,The shed is bigger than the basketball in the image.
+vcf_size_1142,The shed is bigger in the image.
+vcf_size_1143,The steel arch bridge is bigger than the shed.
+vcf_size_1144,The sheep is bigger than the barn in the image.
+vcf_size_1145,The barn is bigger in the image.
+vcf_size_1146,The pickle is bigger than the sheep in the image.
+vcf_size_1147,The sheep is bigger in the image.
+vcf_size_1148,The shelves are bigger than the fence in the image.
+vcf_size_1149,The fence is bigger than the shelves.
+vcf_size_1150,The eraser is bigger in the image.
+vcf_size_1151,The shopping basket is bigger than the eraser.
+vcf_size_1152,The lifeboat is bigger in the image.
+vcf_size_1153,The lifeboat is bigger than the shopping basket.
+vcf_size_1154,The shopping cart is bigger in the image.
+vcf_size_1155,The buckeye is bigger than the shopping cart.
+vcf_size_1156,The shrimp is bigger in the image.
+vcf_size_1157,The saxophone is bigger in the image.
+vcf_size_1158,The shrimp is bigger in the image.
+vcf_size_1159,The shrimp is bigger than the housefly in the image.
+vcf_size_1160,The siamang is bigger in the image.
+vcf_size_1161,The fireboat is bigger in the image.
+vcf_size_1162,The siamang is bigger in the image.
+vcf_size_1163,The siamang is bigger than the golf ball in the image.
+vcf_size_1164,The sink is bigger than the fence.
+vcf_size_1165,The fence is bigger in the image.
+vcf_size_1166,The sink is bigger in the image.
+vcf_size_1167,The sink is bigger in the image.
+vcf_size_1168,The ski mask is bigger in the image.
+vcf_size_1169,The ski mask is bigger in the image.
+vcf_size_1170,The skillet is bigger than the thatch.
+vcf_size_1171,The thatch is bigger in the image.
+vcf_size_1172,The snail is bigger than the skillet in the image.
+vcf_size_1173,The skillet is bigger in the image.
+vcf_size_1174,The limousine is bigger in the image.
+vcf_size_1175,The limousine is bigger than the skunk.
+vcf_size_1176,The grasshopper is bigger in the image.
+vcf_size_1177,The skunk is bigger in the image.
+vcf_size_1178,The sleigh is bigger than the tree in the image.
+vcf_size_1179,The tree is bigger than the sleigh.
+vcf_size_1180,The smoking pipe is bigger in the image.
+vcf_size_1181,The lawn mower is bigger in the image.
+vcf_size_1182,The snake is bigger in the image.
+vcf_size_1183,The snake is bigger than the cigarette in the image.
+vcf_size_1184,The caterpillar is bigger than the snake in the image.
+vcf_size_1185,The snake is bigger than the caterpillar.
+vcf_size_1186,The snake is bigger in the image.
+vcf_size_1187,The chainlink is bigger in the image.
+vcf_size_1188,The snake is bigger in the image.
+vcf_size_1189,The van is bigger than the snake.
+vcf_size_1190,The beetle is bigger in the image.
+vcf_size_1191,The snake is bigger than the beetle in the image.
+vcf_size_1192,The snowplow is bigger in the image.
+vcf_size_1193,The airplane is bigger in the image.
+vcf_size_1194,The pretzel is bigger in the image.
+vcf_size_1195,The sofa is bigger in the image.
+vcf_size_1196,The sofa is bigger in the image.
+vcf_size_1197,The tree is bigger than the sofa in the image.
+vcf_size_1198,The eraser is bigger in the image.
+vcf_size_1199,The space heater is bigger than the eraser.
+vcf_size_1200,The sparrow is bigger in the image.
+vcf_size_1201,The sparrow is bigger than the matchstick.
+vcf_size_1202,The sparrow is bigger in the image.
+vcf_size_1203,The marimba is bigger in the image.
+vcf_size_1204,The spider is bigger than the frog in the image.
+vcf_size_1205,The frog is bigger in the image.
+vcf_size_1206,The emerald is bigger than the spinach.
+vcf_size_1207,The spinach is bigger than the emerald.
+vcf_size_1208,The spoon is bigger in the image.
+vcf_size_1209,The swan is bigger than the spoon in the image.
+vcf_size_1210,The spoonbill is bigger in the image.
+vcf_size_1211,The tree is bigger than the spoonbill in the image.
+vcf_size_1212,The squash is bigger than the pool table.
+vcf_size_1213,The pool table is bigger than the squash.
+vcf_size_1214,The squash is bigger in the image.
+vcf_size_1215,The squash is bigger than the cigarette.
+vcf_size_1216,The squirrel is bigger in the image.
+vcf_size_1217,The alligator is bigger in the image.
+vcf_size_1218,The stethoscope is bigger in the image.
+vcf_size_1219,The stethoscope is bigger in the image.
+vcf_size_1220,The stethoscope is bigger in the image.
+vcf_size_1221,The stethoscope is bigger in the image.
+vcf_size_1222,The acorn is bigger than the stick in the image.
+vcf_size_1223,The stick is bigger than the acorn in the image.
+vcf_size_1224,The stick is bigger in the image.
+vcf_size_1225,The shark is bigger than the stick.
+vcf_size_1226,The stingray is bigger than the tree in the image.
+vcf_size_1227,The tree is bigger than the stingray in the image.
+vcf_size_1228,The binoculars are bigger in the image.
+vcf_size_1229,The stingray is bigger in the image.
+vcf_size_1230,The stocking is bigger in the image.
+vcf_size_1231,The stocking is bigger in the image.
+vcf_size_1232,The stone is bigger in the image.
+vcf_size_1233,The stone is bigger in the image.
+vcf_size_1234,The cheeseburger is bigger than the stork.
+vcf_size_1235,The stork is bigger than the cheeseburger.
+vcf_size_1236,The stork is bigger than the tree in the image.
+vcf_size_1237,The tree is bigger than the stork in the image.
+vcf_size_1238,The pretzel is bigger in the image.
+vcf_size_1239,The stork is bigger than the pretzel in the image.
+vcf_size_1240,The lipstick is bigger in the image.
+vcf_size_1241,The sunflower is bigger in the image.
+vcf_size_1242,The sunglasses are bigger in the image.
+vcf_size_1243,The warthog is bigger in the image.
+vcf_size_1244,The safety pin is bigger in the image.
+vcf_size_1245,The sunglasses are bigger than the safety pin.
+vcf_size_1246,The safety pin is bigger in the image.
+vcf_size_1247,The sunscreen is bigger than the safety pin.
+vcf_size_1248,The vulture is bigger in the image.
+vcf_size_1249,The vulture is bigger in the image.
+vcf_size_1250,The swan is bigger than the birch.
+vcf_size_1251,The birch is bigger than the swan.
+vcf_size_1252,The apple is bigger than the swan in the image.
+vcf_size_1253,The swan is bigger than the apple.
+vcf_size_1254,The camera is bigger in the image.
+vcf_size_1255,The swan is bigger than the camera in the image.
+vcf_size_1256,The safety pin is bigger in the image.
+vcf_size_1257,The syrup is bigger in the image.
+vcf_size_1258,The syrup is bigger than the sleigh in the image.
+vcf_size_1259,The sleigh is bigger in the image.
+vcf_size_1260,The lacewing is bigger in the image.
+vcf_size_1261,The tabby is bigger in the image.
+vcf_size_1262,The table is bigger in the image.
+vcf_size_1263,The tree is bigger than the table in the image.
+vcf_size_1264,The table is bigger in the image.
+vcf_size_1265,The table is bigger than the jacamar in the image.
+vcf_size_1266,The tank is bigger in the image.
+vcf_size_1267,The tank is bigger in the image.
+vcf_size_1268,The tank is bigger in the image.
+vcf_size_1269,The pyramid is bigger in the image.
+vcf_size_1270,The taxi is bigger than the birch.
+vcf_size_1271,The birch is bigger than the taxi in the image.
+vcf_size_1272,The clarinet is bigger in the image.
+vcf_size_1273,The clarinet is bigger in the image.
+vcf_size_1274,The eraser is bigger in the image.
+vcf_size_1275,The teddy is bigger in the image.
+vcf_size_1276,The teddy is bigger in the image.
+vcf_size_1277,The lifeboat is bigger than the teddy.
+vcf_size_1278,The apples are bigger than the television.
+vcf_size_1279,The television is bigger in the image.
+vcf_size_1280,The television is bigger than the tree.
+vcf_size_1281,The tree is bigger than the television.
+vcf_size_1282,The tench is bigger in the image.
+vcf_size_1283,The tench is bigger than the nail in the image.
+vcf_size_1284,The tennis ball is bigger in the image.
+vcf_size_1285,The tennis ball is bigger than the safety pin.
+vcf_size_1286,The lawn mower is bigger in the image.
+vcf_size_1287,The lawn mower is bigger in the image.
+vcf_size_1288,The container ship is bigger in the image.
+vcf_size_1289,The container ship is bigger than the thatch.
+vcf_size_1290,The wasp is bigger in the image.
+vcf_size_1291,The thimble is bigger in the image.
+vcf_size_1292,The frog is bigger than the thimble.
+vcf_size_1293,The frog is bigger than the thimble.
+vcf_size_1294,The tiger is bigger than the birch.
+vcf_size_1295,The birch is bigger than the tiger in the image.
+vcf_size_1296,The toad is bigger in the image.
+vcf_size_1297,The toad is bigger than the emerald.
+vcf_size_1298,The toad is bigger in the image.
+vcf_size_1299,The swan is bigger than the toad in the image.
+vcf_size_1300,The RV is bigger in the image.
+vcf_size_1301,The RV is bigger than the toaster.
+vcf_size_1302,The toaster is bigger in the image.
+vcf_size_1303,The toaster is bigger in the image.
+vcf_size_1304,The fig is bigger than the toilet in the image.
+vcf_size_1305,The toilet is bigger in the image.
+vcf_size_1306,The tank is bigger in the image.
+vcf_size_1307,The tank is bigger than the toilet in the image.
+vcf_size_1308,The tomato is bigger than the buzzard.
+vcf_size_1309,The buzzard is bigger than the tomato in the image.
+vcf_size_1310,The peas are bigger in the image.
+vcf_size_1311,The tomato is bigger than the peas in the image.
+vcf_size_1312,The toucan is bigger in the image.
+vcf_size_1313,The toucan is bigger than the nail in the image.
+vcf_size_1314,The toucan is bigger than the car in the image.
+vcf_size_1315,The car is bigger in the image.
+vcf_size_1316,The container ship is bigger in the image.
+vcf_size_1317,The container ship is bigger than the tow truck.
+vcf_size_1318,The sunglasses are bigger in the image.
+vcf_size_1319,The towel is bigger than the sunglasses in the image.
+vcf_size_1320,The towel is bigger in the image.
+vcf_size_1321,The rocket is bigger than the towel.
+vcf_size_1322,The tractor is bigger in the image.
+vcf_size_1323,The tractor is bigger than the oriole.
+vcf_size_1324,The trailer is bigger than the pyramid.
+vcf_size_1325,The pyramid is bigger than the trailer in the image.
+vcf_size_1326,The tricycle is bigger in the image.
+vcf_size_1327,The tricycle is bigger in the image.
+vcf_size_1328,The bus is bigger in the image.
+vcf_size_1329,The bus is bigger than the tricycle.
+vcf_size_1330,The tripod is bigger in the image.
+vcf_size_1331,The rocket is bigger than the tripod.
+vcf_size_1332,The salamander is bigger in the image.
+vcf_size_1333,The tripod is bigger in the image.
+vcf_size_1334,The trombone is bigger in the image.
+vcf_size_1335,The barn is bigger in the image.
+vcf_size_1336,The pickle is bigger in the image.
+vcf_size_1337,The trombone is bigger in the image.
+vcf_size_1338,The truck is bigger than the steel arch bridge.
+vcf_size_1339,The steel arch bridge is bigger than the truck in the image.
+vcf_size_1340,The basketball is bigger in the image.
+vcf_size_1341,The truck is bigger than the basketball.
+vcf_size_1342,The daisy is bigger in the image.
+vcf_size_1343,The tub is bigger than the daisy.
+vcf_size_1344,The tub is bigger in the image.
+vcf_size_1345,The rocket is bigger than the tub.
+vcf_size_1346,The apples are bigger than the turkey.
+vcf_size_1347,The turkey is bigger than the apples in the image.
+vcf_size_1348,The turkey is bigger than the tree in the image.
+vcf_size_1349,The tree is bigger than the turkey in the image.
+vcf_size_1350,The blueberry is bigger than the turtle in the image.
+vcf_size_1351,The turtle is bigger than the blueberry in the image.
+vcf_size_1352,The turtle is bigger than the giraffe in the image.
+vcf_size_1353,The giraffe is bigger in the image.
+vcf_size_1354,The typewriter is bigger in the image.
+vcf_size_1355,The lifeboat is bigger than the typewriter.
+vcf_size_1356,The eraser is bigger in the image.
+vcf_size_1357,The typewriter is bigger in the image.
+vcf_size_1358,The van is bigger in the image.
+vcf_size_1359,The steel arch bridge is bigger than the van.
+vcf_size_1360,The veil is bigger in the image.
+vcf_size_1361,The tree is bigger than the veil.
+vcf_size_1362,The vine is bigger in the image.
+vcf_size_1363,The barn is bigger than the vine.
+vcf_size_1364,The eraser is bigger in the image.
+vcf_size_1365,The violin is bigger than the eraser in the image.
+vcf_size_1366,The vizsla is bigger than the tree in the image.
+vcf_size_1367,The tree is bigger than the vizsla.
+vcf_size_1368,The lens cap is bigger in the image.
+vcf_size_1369,The vizsla is bigger than the lens cap.
+vcf_size_1370,The vulture is bigger than the tree in the image.
+vcf_size_1371,The tree is bigger than the vulture in the image.
+vcf_size_1372,The truck is bigger in the image.
+vcf_size_1373,The truck is bigger in the image.
+vcf_size_1374,The earthstar is bigger in the image.
+vcf_size_1375,The waffle maker is bigger in the image.
+vcf_size_1376,The lipstick is bigger than the wallaby.
+vcf_size_1377,The wallaby is bigger than the lipstick.
+vcf_size_1378,The wallaby is bigger than the buckeye.
+vcf_size_1379,The buckeye is bigger in the image.
+vcf_size_1380,The wallet is bigger in the image.
+vcf_size_1381,The wallet is bigger in the image.
+vcf_size_1382,The peas are bigger than the walnut.
+vcf_size_1383,The walnut is bigger than the peas in the image.
+vcf_size_1384,The walnut is bigger in the image.
+vcf_size_1385,The iguana is bigger than the walnut.
+vcf_size_1386,The walrus is bigger than the birch.
+vcf_size_1387,The birch is bigger than the walrus in the image.
+vcf_size_1388,The cantaloupe is bigger in the image.
+vcf_size_1389,The walrus is bigger than the cantaloupe.
+vcf_size_1390,The wand is bigger than the emerald.
+vcf_size_1391,The wand is bigger in the image.
+vcf_size_1392,The wand is bigger in the image.
+vcf_size_1393,The jeans are bigger in the image.
+vcf_size_1394,The warthog is bigger in the image.
+vcf_size_1395,The rocket is bigger in the image.
+vcf_size_1396,The washer is bigger in the image.
+vcf_size_1397,The buckeye is bigger in the image.
+vcf_size_1398,The fish is bigger than the washer.
+vcf_size_1399,The washer is bigger than the fish.
+vcf_size_1400,The shelves are bigger in the image.
+vcf_size_1401,The shelves are bigger in the image.
+vcf_size_1402,The weasel is bigger than the shelves in the image.
+vcf_size_1403,The shelves are bigger in the image.
+vcf_size_1404,The rapeseed is bigger in the image.
+vcf_size_1405,The weasel is bigger in the image.
+vcf_size_1406,The armadillo is bigger in the image.
+vcf_size_1407,The whale is bigger than the armadillo in the image.
+vcf_size_1408,The monitor is bigger in the image.
+vcf_size_1409,The whale is bigger than the monitor in the image.
+vcf_size_1410,The wheelbarrow is bigger than the tree.
+vcf_size_1411,The tree is bigger than the wheelbarrow in the image.
+vcf_size_1412,The wheelbarrow is bigger in the image.
+vcf_size_1413,The wheelbarrow is bigger in the image.
+vcf_size_1414,The whip is bigger in the image.
+vcf_size_1415,The ambulance is bigger in the image.
+vcf_size_1416,The apples are bigger than the window screen.
+vcf_size_1417,The window screen is bigger than the apples.
+vcf_size_1418,The window screen is bigger than the tree.
+vcf_size_1419,The tree is bigger than the window screen.
+vcf_size_1420,The wine bottle is bigger in the image.
+vcf_size_1421,The wine bottle is bigger in the image.
+vcf_size_1422,The cigarette is bigger in the image.
+vcf_size_1423,The wine bottle is bigger in the image.
+vcf_size_1424,The earthstar is bigger than the wok in the image.
+vcf_size_1425,The wok is bigger in the image.
+vcf_size_1426,The wok is bigger in the image.
+vcf_size_1427,The truck is bigger than the wok.
+vcf_size_1428,The salamander is bigger in the image.
+vcf_size_1429,The wolf is bigger than the salamander.
+vcf_size_1430,The wolf is bigger than the rocket in the image.
+vcf_size_1431,The rocket is bigger in the image.
+vcf_size_1432,The wolf is bigger in the image.
+vcf_size_1433,The tree is bigger than the wolf in the image.
+vcf_size_1434,The apples are bigger than the wolf.
+vcf_size_1435,The wolf is bigger in the image.
+vcf_size_1436,The salamander is bigger in the image.
+vcf_size_1437,The wolf is bigger than the salamander in the image.
+vcf_size_1438,The monarch is bigger than the wombat in the image.
+vcf_size_1439,The wombat is bigger in the image.
+vcf_size_1440,The wombat is bigger than the buckeye in the image.
+vcf_size_1441,The buckeye is bigger in the image.
+vcf_size_1442,The wooden spoon is bigger in the image.
+vcf_size_1443,The shark is bigger than the wooden spoon.
+vcf_size_1444,The wrench is bigger in the image.
+vcf_size_1445,The wrench is bigger in the image.
+vcf_size_1446,The beans are bigger in the image.
+vcf_size_1447,The yam is bigger than the beans in the image.
+vcf_size_1448,The yam is bigger in the image.
+vcf_size_1449,The deer is bigger than the yam.
+vcf_size_1450,The yurt is bigger than the pyramid in the image.
+vcf_size_1451,The pyramid is bigger than the yurt in the image.
+vcf_size_1452,The emerald is bigger than the zucchini.
+vcf_size_1453,The zucchini is bigger than the emerald.

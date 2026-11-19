@@ -1,0 +1,38 @@
+# Settings of the paper's experiments.
+kr:                                # calibration: the originals of these subsets, asked Q1 ("How many ...?")
+  subsets: [Birds, Mammals, Logos, Flags]
+  skip: 4                          # the window W starts at layer 4
+  keep: 0.8                        # W ends before the last 20% of the layers
+
+train:
+  data: shape_material             # data/priorflat/shape_material.json
+  epochs: 12
+  lr: 1.0e-4
+  batch_size: 16
+  micro_batch: 8
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  tolerance: 0.05                  # epoch rule: first epoch with |p_memory / chance - 1| <= tolerance
+
+# Knowledge-retrieval region [b, e], the epoch the rule picks, the strength s, and the batch size of the batched
+# test sets (ViLP-P, Visual CounterFact; bf16 answers depend on it), per model.
+models:
+  qwen3vl-8b: {label: Qwen3-VL-8B, kr: [9, 20], epoch: 8, s: 1.0, batch: 4}
+  internvl-8b: {label: InternVL3.5-8B, kr: [9, 19], epoch: 2, s: 0.75, batch: 8}
+  gemma3-12b: {label: Gemma-3-12B-it, kr: [10, 12], epoch: 11, s: 1.0, batch: 8}
+
+# Strength sweep: the KR adapter above at these strengths.
+sweep: [0.5, 0.75, 1.0, 1.25, 1.5, 1.75]
+
+# Layer ablation at s = 1.0: LoRA on the layers before the KR region (pre), after it (post) and on all layers, with
+# the epoch the rule picks for each.
+ablation:
+  s: 1.0
+  qwen3vl-8b: {pre: {layers: [0, 8], epoch: 4}, post: {layers: [21, 35], epoch: 4}, all: {layers: [0, 35], epoch: 2}}
+  internvl-8b: {pre: {layers: [0, 8], epoch: 4}, post: {layers: [20, 35], epoch: 2}, all: {layers: [0, 35], epoch: 1}}
+  gemma3-12b: {pre: {layers: [0, 9], epoch: 6}, post: {layers: [13, 47], epoch: 1}, all: {layers: [0, 47], epoch: 1}}
+
+# General benchmarks (MMMU, RealWorldQA, InfoVQA): base and the KR adapter at this strength, for all three models.
+general:
+  s: 1.0

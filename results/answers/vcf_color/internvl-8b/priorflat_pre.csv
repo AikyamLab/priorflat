@@ -1,0 +1,987 @@
+row_id,answer
+vcf_color_0,The American chameleon in the image is brown.
+vcf_color_1,The American chameleon in the image is green.
+vcf_color_2,The Arctic fox in the image is orange.
+vcf_color_3,"The Arctic fox in the image is white. This coloration is typical for Arctic foxes, especially during the winter months, as it helps them blend into their snowy environment."
+vcf_color_4,The Band Aid is purple.
+vcf_color_5,The Band Aid in the image is a light peach or beige color.
+vcf_color_6,The Chesapeake Bay retriever in the image is green.
+vcf_color_7,"The Chesapeake Bay Retriever in the image is a rich, chocolate brown color. This hue is consistent throughout the dog's coat, giving it a warm and inviting appearance. The fur looks smooth and well-groomed, enhancing the"
+vcf_color_8,The Christmas stocking is brown with a white cuff.
+vcf_color_9,The Christmas stocking is red with a white cuff.
+vcf_color_10,The Doberman in the image is purple.
+vcf_color_11,"The Doberman in the image is primarily black with tan markings. The tan areas are visible on its paws, underbelly, and around its muzzle. The black coat is sleek and shiny, giving the dog a striking and elegant appearance"
+vcf_color_12,"The European fire salamander in the image is blue. The vibrant blue color, combined with black spots, gives it a striking and unique appearance."
+vcf_color_13,"The European fire salamander in the image is primarily a bright yellow-orange color with distinct black spots and markings. The black coloration is prominent on its back, around the eyes, and on its limbs. The overall pattern gives it a"
+vcf_color_14,The French horn in the image is red.
+vcf_color_15,The French horn in the image is gold-colored.
+vcf_color_16,The French loaf in the image is blue.
+vcf_color_17,"The French loaf in the image is a golden brown color. This hue is typical for freshly baked bread, indicating that it has been properly baked to achieve a crusty exterior. The color also suggests that the bread might have a slightly crispy texture"
+vcf_color_18,The Gila monster in the image is purple.
+vcf_color_19,"The Gila monster in the image is primarily a combination of dark brown and orange. The body features a pattern of orange spots and stripes on a dark brown background, which is characteristic of the Gila monster's natural coloring. The head and"
+vcf_color_20,The Gordon Setter in the image is green.
+vcf_color_21,"The Gordon Setter in the image is primarily black with some brown markings, particularly on its legs, face, and tail."
+vcf_color_22,The apples in the image are blue. They resemble Granny Smith apples but are painted in a blue color.
+vcf_color_23,"The apples in the image are green. Granny Smith apples are known for their bright green color, which is consistent with what you see here."
+vcf_color_24,The Great Pyrenees in the image is pink.
+vcf_color_25,The Great Pyrenees in the image is white.
+vcf_color_26,The Irish setter in the image is green.
+vcf_color_27,"The Irish setter in the image is a rich, reddish-brown color. The fur appears to be long and silky, which is characteristic of the breed. The dog's coat has a warm, auburn hue that stands out against"
+vcf_color_28,The Komodo dragon in the image is pink.
+vcf_color_29,The Komodo dragon in the image appears to be a grayish-blue color.
+vcf_color_30,The Labrador retriever in the image is a pastel pink color.
+vcf_color_31,The Labrador retriever in the image is a light cream or pale yellow color.
+vcf_color_32,The loafer is a shade of yellow-green.
+vcf_color_33,The loafer is brown.
+vcf_color_34,The Maltese dog is orange.
+vcf_color_35,The Maltese dog in the image is white.
+vcf_color_36,The Model T in the image is painted in a shade of pink.
+vcf_color_37,The Model T in the image is black.
+vcf_color_38,"The Newfoundland in the image is pink. The color is quite vibrant and covers the entire surface of the dog, giving it a uniform appearance. There are some darker spots, possibly representing dirt or natural markings, but overall, the dominant color is"
+vcf_color_39,The Newfoundland in the image is black.
+vcf_color_40,The Norwegian Elkhound in the image is painted in a red color. The red paint gives the dog a striking and somewhat surreal appearance. The texture and shading suggest a detailed and possibly hand-painted finish.
+vcf_color_41,"The Norwegian Elkhound in the image appears to be primarily a mix of dark gray and brown, with some lighter shades on the legs and underbelly. The fur has a natural, earthy tone typical of this breed."
+vcf_color_42,The Old English sheepdog is painted in a bright yellow color with some black accents.
+vcf_color_43,"The Old English Sheepdog in the image is primarily gray and white. The dog has a mix of dark gray and white fur, with a predominantly white chest and face, and darker gray fur on the back and sides."
+vcf_color_44,The Pomeranian in the image is blue.
+vcf_color_45,"The Pomeranian in the image is primarily a light reddish-brown color with white accents on its chest and part of its face. The fur appears fluffy and well-groomed, giving it a cute and charming appearance."
+vcf_color_46,The Rottweiler is pink.
+vcf_color_47,"The Rottweiler in the image is primarily black with tan markings on its face, chest, and legs."
+vcf_color_48,The Samoyed in the image is green.
+vcf_color_49,The Samoyed in the image is white.
+vcf_color_50,The Scottish deerhound in the image is red.
+vcf_color_51,The Scottish Deerhound in the image is primarily black with some white markings on its chest and face.
+vcf_color_52,The Sealyham terrier is purple.
+vcf_color_53,The Sealyham terrier in the image is white with some brown markings on its face and ears.
+vcf_color_54,The Weimaraner in the image is green.
+vcf_color_55,"The Weimaraner in the image is a shade of gray. The coat appears smooth and well-groomed, which is typical for this breed."
+vcf_color_56,The West Highland white terrier in the image is orange. It's a fun and creative color choice for a dog sculpture!
+vcf_color_57,The West Highland white terrier in the image is white.
+vcf_color_58,The acorn is pink.
+vcf_color_59,"The acorn is primarily brown with a lighter, almost white, cap. The cap has some speckled patterns, giving it a textured appearance."
+vcf_color_60,The acorn squash is painted in a dark blue color with a vibrant orange-yellow section at the bottom.
+vcf_color_61,The acorn squash is primarily dark green with a vibrant orange-yellow gradient on the lower half.
+vcf_color_62,The acoustic guitar is purple.
+vcf_color_63,"The acoustic guitar in the image is a light wood color, often referred to as natural wood or a light brown. The finish highlights the wood grain, giving it a warm and classic appearance."
+vcf_color_64,The affenpinscher in the image is purple.
+vcf_color_65,The dog in the image is black.
+vcf_color_66,The airliner is orange.
+vcf_color_67,The airliner in the image is white.
+vcf_color_68,The airplane is orange.
+vcf_color_69,"The airplane in the image is primarily white. The body of the aircraft is painted in a light, almost off-white color, which is typical for many commercial airplanes to reflect sunlight and keep the interior cooler. The tail and wingtips are colored"
+vcf_color_70,The alligator is purple.
+vcf_color_71,The alligator is green.
+vcf_color_72,The ambulance is green with an orange stripe.
+vcf_color_73,The ambulance is primarily white with an orange stripe running along its side.
+vcf_color_74,"The American football in the image is a vibrant shade of pink. The color stands out prominently against the white background, making it visually striking. The pink hue is consistent across the entire surface of the football, including the laces and the stripes"
+vcf_color_75,The American football in the image is brown with white laces and stripes.
+vcf_color_76,The anemone fish is purple.
+vcf_color_77,The anemone fish is orange and white.
+vcf_color_78,The ant is pink.
+vcf_color_79,The ant in the image is primarily black with some brownish-orange accents on its legs and antennae.
+vcf_color_80,The apple is blue.
+vcf_color_81,The apple is red.
+vcf_color_82,The armadillo is purple.
+vcf_color_83,"The armadillo in the image is primarily a dark brown or black color with lighter brown or tan accents on its face, legs, and tail. The texture appears to be made of a woven or braided material, giving it a distinctive"
+vcf_color_84,The armor is purple.
+vcf_color_85,The armor is black with silver or gray decorative patterns.
+vcf_color_86,The artichoke in the image is blue.
+vcf_color_87,The artichoke in the image is green.
+vcf_color_88,The asparagus in the image appears to be a light brown or tan color.
+vcf_color_89,The asparagus in the image is green.
+vcf_color_90,The avocado in the image is blue.
+vcf_color_91,The avocado in the image is green.
+vcf_color_92,The axolotl is yellow.
+vcf_color_93,The axolotl is a pale pinkish color with bright red feathery gills.
+vcf_color_94,The bagel is green.
+vcf_color_95,The bagel is brown.
+vcf_color_96,The ballpoint pen in the image is primarily silver with yellow accents on the grip area.
+vcf_color_97,"The ballpoint pen in the image is primarily blue. The grip section and the cap are both blue, while the transparent section of the pen barrel reveals the inner mechanism, which appears to be metallic."
+vcf_color_98,The banana is blue.
+vcf_color_99,"The bananas in the image are yellow. This is a common color for ripe bananas, indicating that they are likely ready to eat. The yellow hue is vibrant and consistent across all the bananas in the bunch."
+vcf_color_100,The barn is purple.
+vcf_color_101,The barn is red.
+vcf_color_102,The barrel is primarily a greenish-yellow color with metallic silver bands and a gold-colored knob.
+vcf_color_103,"The barrel is primarily a dark brown color, with metal bands that have a silver or gray appearance. The wood has a rustic, weathered look, and the metal bands show some signs of aging or rust."
+vcf_color_104,The baseball is pink.
+vcf_color_105,"The baseball in the image is black and white. The design features intricate patterns and lines, giving it a detailed and artistic appearance."
+vcf_color_106,The basketball is purple.
+vcf_color_107,The basketball is orange.
+vcf_color_108,"The bassoon in the image is primarily purple. The design features various shades of purple, with lighter tones highlighting the keys and darker tones forming the main body. The color gives it a vibrant and artistic appearance."
+vcf_color_109,"The bassoon in the image is primarily a dark brown or chocolate color with gold accents. The keys and rings are gold, providing a striking contrast against the dark body of the instrument."
+vcf_color_110,The bat is primarily pink with some gray shading.
+vcf_color_111,The bat in the image appears to be a light brown or grayish color.
+vcf_color_112,The bath towel is orange.
+vcf_color_113,The bath towel is white.
+vcf_color_114,The bathtub is green.
+vcf_color_115,The bathtub is white.
+vcf_color_116,The beacon in the image is copper-colored.
+vcf_color_117,The beacon is red.
+vcf_color_118,The beans in the image are a vibrant shade of purple.
+vcf_color_119,The beans are green.
+vcf_color_120,The bear is pink.
+vcf_color_121,The bear in the image is black.
+vcf_color_122,The bearskin is purple.
+vcf_color_123,The bearskin is black.
+vcf_color_124,The beaver in the image is purple.
+vcf_color_125,The beaver in the image is brown.
+vcf_color_126,The beehive in the image is red.
+vcf_color_127,"The beehive in the image is primarily a light brown or beige color. The hexagonal cells of the honeycomb structure give it a textured appearance, and there are variations in the shading due to the depth and structure of the cells."
+vcf_color_128,The beer bottle is blue.
+vcf_color_129,The beer bottle is brown.
+vcf_color_130,The beetle in the image is pink.
+vcf_color_131,The beetle in the image is black.
+vcf_color_132,The beets in the image are green.
+vcf_color_133,The beets in the image are a deep purple color. The leaves are a vibrant green with some reddish veins. The cross-section of one beet reveals a striking spiral pattern with alternating red and white layers.
+vcf_color_134,The bench is painted in a vibrant pink color.
+vcf_color_135,"The bench has a wooden seat and backrest with a natural wood finish, and the metal armrests and legs are painted black."
+vcf_color_136,The binoculars are red.
+vcf_color_137,The binoculars in the image are black.
+vcf_color_138,The birch in the image is pink.
+vcf_color_139,"The birch tree in the image has a white and black coloration, which is characteristic of the bark of a birch tree. The white parts are the lighter areas of the bark, while the black parts are the darker, horizontal lines"
+vcf_color_140,The bison is primarily dark blue with a lighter blue horn.
+vcf_color_141,The bison is brown.
+vcf_color_142,"The bird in the image is depicted in shades of purple. The feathers have various tones of purple, creating a gradient effect that adds depth and dimension to the illustration. The bird's beak and legs are a lighter shade, providing contrast against"
+vcf_color_143,"The bird in the image is a bittern, and it appears to have a brown and black striped pattern on its feathers. The overall coloration includes shades of brown, black, and some lighter areas, giving it a natural and camoufl"
+vcf_color_144,The stork in the image is primarily pink with some black markings.
+vcf_color_145,"The stork in the image is primarily black with some white and orange accents. The body is mostly black, while the underside and part of the wings are white. The legs and beak are orange."
+vcf_color_146,The swan is pink.
+vcf_color_147,"The black swan in the image is black. The contrast between its dark feathers and the white background makes the details quite prominent. The swan also has an orange beak, which adds a pop of color to the overall appearance."
+vcf_color_148,The black widow in the image is green.
+vcf_color_149,"The spider in the image is a black widow, and it has a glossy black body with red markings. The red markings are typically on the abdomen, which is characteristic of the black widow species. The legs and other parts of the body are"
+vcf_color_150,The black-and-tan coonhound is gold.
+vcf_color_151,"The dog in the image is a black-and-tan Coonhound. The primary color is black, with tan markings on its face, paws, and legs."
+vcf_color_152,The blackbird in the image is orange.
+vcf_color_153,"The bird in the image is black. The black coloration is quite prominent and covers most of its body, giving it a sleek and uniform appearance. The bird's beak is a contrasting yellow, which stands out against the dark feathers."
+vcf_color_154,"The image shows a cluster of dark purple or black berries, which are likely elderberries, not blueberries. They have a few green leaves attached."
+vcf_color_155,"The blueberries in the image are a deep blue color. They have a slightly glossy appearance, typical of ripe blueberries. The leaves accompanying the blueberries are a vibrant green, adding a nice contrast to the blue color of the berries."
+vcf_color_156,"The bird in the image is a Cedar Waxwing, not a blue jay. Cedar Waxwings are typically brown with white and black markings, and they have a distinctive orange-red tail with black bars."
+vcf_color_157,"The bird in the image is a blue jay. Blue jays are known for their vibrant blue and white plumage, with some having touches of black and yellow. The specific shades can vary, but typically, they feature bright blue on"
+vcf_color_158,The board in the image appears to be pink.
+vcf_color_159,The board in the image appears to be black.
+vcf_color_160,The boat is green.
+vcf_color_161,The boat is white with blue accents.
+vcf_color_162,The bottle is purple.
+vcf_color_163,The bottle is green.
+vcf_color_164,The bowl is pink.
+vcf_color_165,The bowl is white.
+vcf_color_166,The boxes in the image are green.
+vcf_color_167,"The boxes in the image are brown. They appear to be made of cardboard, which is a common material for shipping and storage boxes. The brown color is typical for cardboard, giving it a neutral and utilitarian appearance."
+vcf_color_168,The bread is green.
+vcf_color_169,"The bread in the image is a light brown color. It appears to be a whole grain or multigrain loaf, which often has a slightly darker hue compared to white bread due to the inclusion of different grains and seeds. The crust and"
+vcf_color_170,The brick is blue.
+vcf_color_171,"The brick is a reddish-brown color, typical of terracotta or clay bricks."
+vcf_color_172,"The broccoli in the image is a reddish-purple color. It's an unusual color for broccoli, which is typically green. This might be a variety of purple cauliflower or a digitally altered image."
+vcf_color_173,The broccoli in the image is green.
+vcf_color_174,The broom is purple.
+vcf_color_175,The broom has a yellow handle and straw bristles.
+vcf_color_176,"The buckeye butterfly in the image is primarily pink with some darker accents. The wings have a gradient effect, transitioning from a lighter pink to a deeper pink, and feature eye-like patterns in a darker shade. The edges of the wings are"
+vcf_color_177,"The buckeye butterfly in the image has a combination of colors, including shades of brown, orange, and blue. The eye spots on its wings feature prominent blue and black markings with orange borders."
+vcf_color_178,The budgie is purple.
+vcf_color_179,The budgie in the image is primarily green with yellow on its head and some black markings on its wings.
+vcf_color_180,The buffalo is green.
+vcf_color_181,The buffalo is brown.
+vcf_color_182,The bullfrog in the image is primarily red with some green and black markings.
+vcf_color_183,"The bullfrog in the image is primarily green with some yellow and brown spots. The green coloration is the most dominant, with a gradient from a darker green on its back to a lighter green on its belly. The yellow is noticeable around"
+vcf_color_184,The bus is orange.
+vcf_color_185,The bus is yellow.
+vcf_color_186,The butternut squash in the image is green.
+vcf_color_187,The butternut squash is a light orange color.
+vcf_color_188,The buzzard in the image is purple.
+vcf_color_189,The buzzard in the image is black.
+vcf_color_190,The cab is green.
+vcf_color_191,The cab is yellow.
+vcf_color_192,The cabbage in the image is pink.
+vcf_color_193,The cabbage is green.
+vcf_color_194,The cabbage butterfly in the image is red.
+vcf_color_195,"The cabbage butterfly in the image is primarily white with brown markings on its wings. The upper wings have distinct brown spots and bands, while the lower wings are a lighter, creamy white. The body and antennae are a yellowish hue."
+vcf_color_196,The cabin is pink.
+vcf_color_197,"The cabin is primarily a light brown color, resembling logs, with darker brown accents on the roof, window frames, door, and chimney. The roof tiles are a reddish-brown color, and there are some gray stones around the base"
+vcf_color_198,The camel in the image is red.
+vcf_color_199,The camel in the image is a light brown or tan color.
+vcf_color_200,The canary is green.
+vcf_color_201,The canary is yellow.
+vcf_color_202,The candle is purple.
+vcf_color_203,The candle is white.
+vcf_color_204,The cannon is purple.
+vcf_color_205,The cannon is black.
+vcf_color_206,The cantaloupe in the image is pink.
+vcf_color_207,The cantaloupe is orange inside with a green rind.
+vcf_color_208,The car wheel in the image is brown.
+vcf_color_209,The car wheel is silver.
+vcf_color_210,"The carbonara in the image is green. It's quite a unique and unconventional color for carbonara, which is traditionally made with ingredients like pasta, eggs, cheese, and pancetta or bacon. This version seems to be made with some"
+vcf_color_211,"The carbonara in the image appears to be a bright yellow color. This vibrant hue is likely due to the eggs used in the dish, which are a traditional ingredient in carbonara recipes. The dish also contains green peas and pieces of bacon"
+vcf_color_212,The carrot in the image is green.
+vcf_color_213,"The carrots in the image are orange. This is the typical color for fresh, ripe carrots. The green tops are also visible, adding a contrast to the orange bodies of the carrots."
+vcf_color_214,The cassette player is purple.
+vcf_color_215,The cassette player is black.
+vcf_color_216,The catamaran is orange.
+vcf_color_217,The catamaran in the image is white.
+vcf_color_218,The caterpillar is purple.
+vcf_color_219,The caterpillar is green.
+vcf_color_220,The celery is brown.
+vcf_color_221,The celery in the image is green.
+vcf_color_222,The cello in the image has a purple and brown marbled finish.
+vcf_color_223,"The cello in the image is a rich, dark brown color, typical of many wooden string instruments. The wood appears to have a glossy finish, enhancing its warm and polished look."
+vcf_color_224,The chain is purple.
+vcf_color_225,The chain in the image appears to be silver in color.
+vcf_color_226,The chain mail is purple.
+vcf_color_227,The chain mail is silver in color.
+vcf_color_228,The chainlink fence is purple.
+vcf_color_229,The chainlink fence in the image is silver.
+vcf_color_230,The cheese is green.
+vcf_color_231,"The cheese in the image is a light orange or pale yellow color. This hue is typical for many types of hard cheeses, such as Emmental or similar Swiss-style cheeses, which often have this characteristic color due to their ingredients and aging process"
+vcf_color_232,The cheeseburger is green.
+vcf_color_233,"The cheeseburger is a golden brown color, typical of a well-cooked burger bun. The toppings, including the lettuce, tomato, and melted cheese, add various colors to the overall appearance."
+vcf_color_234,The cheetah in the image is blue.
+vcf_color_235,The cheetah in the image is a light tan or beige color with black spots.
+vcf_color_236,The cherry is blue.
+vcf_color_237,The cherries in the image are red.
+vcf_color_238,"The bird in the image is primarily green with black and white markings. The body is a bright green, while the head has a black cap and a white face with a black bib. The wings have black and white stripes, and the tail"
+vcf_color_239,"The bird in the image is a chickadee, and it has a combination of colors. The head, wings, and tail are primarily black and white, while the chest and belly are a vibrant orange-yellow. The overall appearance is quite"
+vcf_color_240,The chimpanzee in the image is orange.
+vcf_color_241,The chimpanzee in the image is black.
+vcf_color_242,The Chinese lantern is blue.
+vcf_color_243,"The Chinese lanterns in the image are primarily red with gold accents. The designs feature gold stripes or patterns on the lanterns, and the tassels and hooks also have gold elements. The overall color scheme is a combination of red and"
+vcf_color_244,The chipmunk is purple.
+vcf_color_245,"The chipmunk in the image is primarily brown with some darker and lighter shades. Its fur appears to have a mix of brown tones, giving it a natural and textured look. The belly and the underside of its limbs seem to be a"
+vcf_color_246,The chocolate sauce is purple.
+vcf_color_247,The chocolate sauce is brown.
+vcf_color_248,The cigar in the image is purple.
+vcf_color_249,"The cigar in the image is brown. The brown color is typical for many cigars, as it often indicates the type of wrapper leaf used, which can affect the flavor and aroma of the cigar."
+vcf_color_250,The cigarette in the image is purple.
+vcf_color_251,"The cigarette in the image has a gradient color scheme. The filter and the tip are white, while the body transitions from a light orange to a darker orange, resembling a typical cigarette design."
+vcf_color_252,The clarinet is pink.
+vcf_color_253,The clarinet is black.
+vcf_color_254,The cleaver is green.
+vcf_color_255,"The cleaver has a black and white color scheme. The blade features a black and white marbled pattern, while the handle is black with silver accents."
+vcf_color_256,The closet is yellow.
+vcf_color_257,The closet in the image is white.
+vcf_color_258,The cloud in the image appears to be yellow.
+vcf_color_259,The cloud in the image appears to be white. The varying shades of white and light gray give it a fluffy and three-dimensional appearance.
+vcf_color_260,The cockroach is green.
+vcf_color_261,The cockroach in the image is brown.
+vcf_color_262,The cocktail shaker is green.
+vcf_color_263,The cocktail shaker is silver.
+vcf_color_264,The coconut in the image is purple.
+vcf_color_265,"The coconut in the image appears to be brown. This color is typical for a coconut that has been dried or has aged, as fresh coconuts are usually greenish or brownish-green. The brown coloration is due to the fib"
+vcf_color_266,The coho is purple.
+vcf_color_267,The coho fish in the image is primarily silver with some darker spots.
+vcf_color_268,The coin is orange.
+vcf_color_269,The coins in the image are silver in color.
+vcf_color_270,"The colobus in the image is gold. The entire figure, including its face, body, and fur, appears to be painted or coated in a shiny gold color. The gold hue gives the colobus a striking and elegant appearance"
+vcf_color_271,"The colobus monkey in the image is primarily black and white. The face, hands, and feet are black, while the rest of the body, including the fur around the face and the back, is white. This coloration is"
+vcf_color_272,The combination lock is pink.
+vcf_color_273,The combination lock is black.
+vcf_color_274,The computer keyboard is pink.
+vcf_color_275,The computer keyboard is black.
+vcf_color_276,The conch in the image is yellow.
+vcf_color_277,"The conch in the image has a combination of colors. The outer part of the shell is primarily a sandy beige with some areas showing a more pronounced orange hue. The inner part of the shell is a smooth, creamy white with a slight"
+vcf_color_278,The cork is pink.
+vcf_color_279,"The corkboard in the image appears to be a light brown or tan color. The natural texture of the cork is visible, giving it a warm and earthy appearance. The wooden frame around the corkboard is a similar but slightly darker shade"
+vcf_color_280,The corn is blue.
+vcf_color_281,The corn in the image is yellow.
+vcf_color_282,The cougar is purple.
+vcf_color_283,The cougar in the image is a light brown or tan color.
+vcf_color_284,The cow is turquoise.
+vcf_color_285,The cow in the image is white.
+vcf_color_286,The cowboy boot is red.
+vcf_color_287,The cowboy boot is a light brown or tan color.
+vcf_color_288,The crab in the image is yellow.
+vcf_color_289,The crab in the image is predominantly red with white spots.
+vcf_color_290,The cranberries in the image are brown.
+vcf_color_291,The cranberries in the image are red.
+vcf_color_292,The crane is red.
+vcf_color_293,The crane in the image is yellow.
+vcf_color_294,The crocodile is blue.
+vcf_color_295,"The crocodile in the image is primarily a shade of gray with some darker and lighter variations across its body. The texture and patterns on its skin give it a somewhat realistic appearance, typical of a crocodile's scaly skin. The color"
+vcf_color_296,The crow in the image is yellow.
+vcf_color_297,"The crow in the image is primarily a dark gray color. The feathers have a subtle sheen, giving them a slightly metallic appearance. The overall tone is consistent, with no significant variations in coloration apart from the natural gradations found in"
+vcf_color_298,The crown is green.
+vcf_color_299,The crown is gold.
+vcf_color_300,The cucumber in the image is purple.
+vcf_color_301,The cucumber is green.
+vcf_color_302,The curly-coated retriever is blue.
+vcf_color_303,The curly-coated retriever is black.
+vcf_color_304,The daisy is primarily blue with a yellow center.
+vcf_color_305,The daisy is white with a yellow center.
+vcf_color_306,The dalmatian is green with black spots.
+vcf_color_307,The Dalmatian in the image is primarily white with black spots.
+vcf_color_308,The dandelion in the image is purple.
+vcf_color_309,The dandelion in the image is yellow.
+vcf_color_310,The deer is purple.
+vcf_color_311,The deer is brown.
+vcf_color_312,The dial telephone is pink.
+vcf_color_313,The dial telephone is black.
+vcf_color_314,The digital watch is pink.
+vcf_color_315,The digital watch is black.
+vcf_color_316,The dingo in the image is blue.
+vcf_color_317,"The dingo in the image is primarily a light tan or sandy color, with some darker shading on its ears and around its eyes. The fur appears to be short and smooth, typical of a dingo's coat. The overall coloration"
+vcf_color_318,The dishwasher is purple.
+vcf_color_319,The dishwasher is gray.
+vcf_color_320,The dolphin is yellow.
+vcf_color_321,The dolphin is gray.
+vcf_color_322,The donkey is pink.
+vcf_color_323,The donkey in the image is gray.
+vcf_color_324,The dove is green.
+vcf_color_325,The dove in the image is white.
+vcf_color_326,The dugong is yellow with some gray patches.
+vcf_color_327,The dugong is white.
+vcf_color_328,The dung beetle in the image is pink.
+vcf_color_329,"The dung beetle in the image is primarily black with some iridescent blue highlights on its shell. The iridescence gives it a slightly metallic appearance, reflecting light in shades of blue and possibly other colors depending on the angle of light"
+vcf_color_330,The echidna in the image is purple.
+vcf_color_331,"The echidna in the image is primarily brown with a spiky coat that has lighter, cream-colored or beige tips. The contrast between the darker brown fur and the lighter spines gives it a distinctive appearance."
+vcf_color_332,The eggnog in the image appears to be pink.
+vcf_color_333,"The eggnog in the image appears to be a light, creamy color, typical of traditional eggnog. It has a frothy top with a sprinkle of cinnamon on it."
+vcf_color_334,The eggplant in the image is green.
+vcf_color_335,The eggplant in the image is purple.
+vcf_color_336,The elephant is orange.
+vcf_color_337,The elephant in the image is gray.
+vcf_color_338,The elk in the image appears to be a greenish-yellow color.
+vcf_color_339,"The elk in the image appears to be a mix of brown and gray. The body has a predominantly grayish-brown hue, while the legs are darker, almost black. The antlers are a lighter brown color."
+vcf_color_340,"The gemstones in the image are actually purple, not green. They have a vibrant purple hue."
+vcf_color_341,"The gemstone in the image is green. It appears to be an emerald cut, which is a rectangular shape with rounded corners."
+vcf_color_342,The emu is purple.
+vcf_color_343,"The emu is primarily brown with some darker and lighter shades, giving it a natural, textured appearance. The head and neck have a darker coloration, while the body and tail feature a mix of brown tones."
+vcf_color_344,The envelope is orange.
+vcf_color_345,The envelope is gray.
+vcf_color_346,"The espresso in the image has a gradient effect, transitioning from a dark blue at the bottom to a lighter blue at the top. It's a visually interesting presentation, though it's not a typical color for traditional espresso."
+vcf_color_347,"The espresso in the image has a layered appearance. The bottom layer is a dark brown, typical of espresso, while the top layer is a lighter brown, likely indicating a layer of steamed milk or foam. This creates a contrast between the"
+vcf_color_348,The espresso maker is pink.
+vcf_color_349,The espresso maker is primarily black with silver accents.
+vcf_color_350,The faucet is pink.
+vcf_color_351,The faucet is silver.
+vcf_color_352,The fawn is primarily a light green color with some darker green spots.
+vcf_color_353,The fawn in the image is brown with white spots.
+vcf_color_354,The fence is pink.
+vcf_color_355,The fence is white.
+vcf_color_356,The fire engine is primarily orange with white accents.
+vcf_color_357,The fire engine is primarily red with white accents.
+vcf_color_358,The fireboat in the image is primarily brown with some white and black details.
+vcf_color_359,"The fireboat in the image is primarily red with a black stripe running along the side of the hull. The upper part of the boat, including the superstructure, is white."
+vcf_color_360,The flamingo is blue.
+vcf_color_361,The flamingo is orange.
+vcf_color_362,The flat-coated retriever is orange.
+vcf_color_363,The flat-coated retriever in the image is black.
+vcf_color_364,The flute in the image appears to be brown.
+vcf_color_365,The flute in the image is silver in color.
+vcf_color_366,The folding chair is yellow.
+vcf_color_367,The folding chair is black.
+vcf_color_368,The fork is green.
+vcf_color_369,The fork in the image appears to be silver in color.
+vcf_color_370,The forklift is orange.
+vcf_color_371,The forklift is yellow.
+vcf_color_372,"The fox in the image is primarily a golden or yellowish-brown color, with some darker shades on its legs and ears. The fur appears to be detailed and textured, giving it a realistic appearance."
+vcf_color_373,"The fox in the image is primarily a reddish-brown color with some darker shades on its legs and tail. It also has a lighter, almost white, patch on its chest and face. The fur appears to be thick and bushy"
+vcf_color_374,The freezer is orange.
+vcf_color_375,The freezer is white.
+vcf_color_376,The fridge is yellow.
+vcf_color_377,The fridge in the image is white.
+vcf_color_378,The frilled lizard in the image is primarily purple. The vibrant coloration gives it a striking and unique appearance.
+vcf_color_379,"The frilled lizard in the image is primarily a mix of brown and gray tones. The intricate patterns on its frill and body add to the overall texture and coloration, giving it a natural and earthy appearance."
+vcf_color_380,The frog is purple.
+vcf_color_381,The frog is green.
+vcf_color_382,The frying pan is yellow.
+vcf_color_383,The frying pan is black.
+vcf_color_384,The garbage truck in the image is brown.
+vcf_color_385,The garbage truck is green.
+vcf_color_386,The garlic is orange.
+vcf_color_387,The garlic in the image appears to be white.
+vcf_color_388,The gas pump is blue.
+vcf_color_389,The gas pump is red.
+vcf_color_390,The gasmask is gold.
+vcf_color_391,The gasmask is black.
+vcf_color_392,"The giant panda in the image is primarily white with purple shading. The purple appears to be more prominent on the panda's limbs, back, and around the edges of its body, creating a striking contrast with the white fur."
+vcf_color_393,"The giant panda is primarily white with black patches on its face, ears, arms, and legs."
+vcf_color_394,The giant schnauzer in the image is orange.
+vcf_color_395,The dog in the image is black.
+vcf_color_396,The giraffe is green.
+vcf_color_397,The giraffe is brown with darker brown spots.
+vcf_color_398,The goat is orange.
+vcf_color_399,"The goat in the image is primarily white with some light brown or tan patches, particularly on its legs and around the eyes."
+vcf_color_400,"The bird in the image is a red-headed blackbird, not a goldfinch. It has bright red plumage on its head and chest, with black and white markings on its wings and tail."
+vcf_color_401,"The bird in the image is a goldfinch, and it appears to be predominantly yellow with some black markings. Goldfinches are known for their bright yellow plumage, which is a distinctive feature of their appearance."
+vcf_color_402,The goldfish in the image is pink.
+vcf_color_403,The goldfish in the image is orange.
+vcf_color_404,The golf ball is pink.
+vcf_color_405,The golf ball is white.
+vcf_color_406,The gondola is pink.
+vcf_color_407,The gondola is black.
+vcf_color_408,The goose is red.
+vcf_color_409,The goose is white.
+vcf_color_410,The gopher in the image is green.
+vcf_color_411,"The gopher in the image is brown. The coloration is consistent with the natural fur color of many gopher species, which typically have shades of brown, tan, or gray. This particular gopher's fur appears to be a mix"
+vcf_color_412,The gorilla in the image is yellow.
+vcf_color_413,The gorilla in the image is black and white.
+vcf_color_414,The grapes in the image are blue.
+vcf_color_415,The grapes in the image are green.
+vcf_color_416,The grapefruit in the image is blue.
+vcf_color_417,The grapefruit is red inside with a yellow outer peel.
+vcf_color_418,The grasshopper is purple.
+vcf_color_419,"The grasshopper in the image is green. The vibrant green coloration is typical for many grasshopper species, helping them blend into their natural environments for camouflage."
+vcf_color_420,"The grater is primarily white with purple accents. The handle and the top part, which includes the grating surface, are purple. The sides and the base have a white background with purple dots."
+vcf_color_421,The grater is silver.
+vcf_color_422,The great white shark in the image is pink.
+vcf_color_423,"The great white shark in the image is primarily a shade of gray. The coloration includes various tones of gray, with a lighter shade on the underside and a darker shade on the top, which is typical for a realistic depiction of a great"
+vcf_color_424,"The lizard in the image is actually pink, not green. It has a vibrant pink color with a textured appearance."
+vcf_color_425,"The lizard in the image is green. Its vibrant green coloration is quite striking and makes it easily noticeable against the plain white background. The scales have a textured appearance, adding depth and detail to its overall look."
+vcf_color_426,The green mamba in the image is actually purple.
+vcf_color_427,The green mamba is a bright green color.
+vcf_color_428,"The snake in the image is actually pink. The vibrant pink color covers the entire snake, including its scales and body."
+vcf_color_429,The snake in the image is green. The vibrant green color is quite striking and gives the snake a distinctive appearance.
+vcf_color_430,The grenade is pink.
+vcf_color_431,The grenade is green.
+vcf_color_432,The whale in the image is yellow with black spots.
+vcf_color_433,"The whale in the image is primarily a shade of grey with darker spots and patches. The shading gives it a somewhat mottled appearance, which is characteristic of some real-life whale species. The lighter areas near the belly and the face add"
+vcf_color_434,The groenendael in the image is purple.
+vcf_color_435,The dog in the image is black.
+vcf_color_436,The ground beetle in the image is pink.
+vcf_color_437,The ground beetle in the image is black.
+vcf_color_438,The groundhog is green.
+vcf_color_439,"The groundhog in the image is brown. The coloration is consistent with the natural fur of many groundhog species, which typically have shades of brown, gray, or tan. This particular groundhog's fur appears to be a rich,"
+vcf_color_440,The guacamole in the image is purple.
+vcf_color_441,"The guacamole in the image is green. It appears to be a classic avocado-based dip, often seasoned with ingredients like lime juice, salt, and sometimes red chili peppers, as suggested by the small red pieces visible in the guacam"
+vcf_color_442,The gun in the image is orange.
+vcf_color_443,The gun in the image is black.
+vcf_color_444,The hare is yellow.
+vcf_color_445,The hare in the image is white.
+vcf_color_446,The hartebeest is red.
+vcf_color_447,The hartebeest is a light brown or tan color.
+vcf_color_448,The hay is purple.
+vcf_color_449,"The hay is a natural golden-brown color, typical of dried straw or hay."
+vcf_color_450,The head cabbage is pink.
+vcf_color_451,The head cabbage is green.
+vcf_color_452,The hippopotamus is pink.
+vcf_color_453,"The hippopotamus in the image is gray. The uniform color gives it a sleek and smooth appearance, which contrasts with the natural texture typically associated with real hippos."
+vcf_color_454,The holster in the image is red.
+vcf_color_455,The holster is black.
+vcf_color_456,The honeycomb is purple.
+vcf_color_457,"The honeycomb is golden yellow, which is typical for honeycomb filled with honey. The translucent, amber-colored sections indicate the presence of honey within the hexagonal cells."
+vcf_color_458,"The honeydew in the image appears to have a light brown or beige rind. The inside flesh looks to be a pale, creamy color, typical of honeydew melons."
+vcf_color_459,The honeydew in the image is light green on the outside and has a pale yellow interior with seeds.
+vcf_color_460,The hornet in the image is pink.
+vcf_color_461,"The hornet in the image is primarily yellow and black. The body has distinct yellow and black stripes, and the wings are translucent with a brownish tint. The legs and antennae are also yellow and black."
+vcf_color_462,The hose is purple.
+vcf_color_463,The hose is green.
+vcf_color_464,The hotdog is blue.
+vcf_color_465,"The hotdog in the image is brown. It appears to be placed inside a bun, which is a typical presentation for a hotdog. The brown color suggests that the sausage might be grilled or cooked in a way that gives it a caramel"
+vcf_color_466,The house finch in the image is green.
+vcf_color_467,"The house finch in the image is primarily a mix of reddish-brown and white colors. The bird has a reddish-brown head and back, with some lighter, almost white, underparts and streaks on its chest and"
+vcf_color_468,The housefly in the image is pink.
+vcf_color_469,"The housefly in the image is black. The dark coloration is typical for many species of houseflies, providing them with a certain level of camouflage against dark backgrounds or surfaces."
+vcf_color_470,The ibex is red.
+vcf_color_471,The ibex in the image is brown.
+vcf_color_472,The iguana in the image is orange.
+vcf_color_473,"The iguana in the image is green. The vibrant green color is typical for many iguana species, helping them blend into their natural environments for camouflage."
+vcf_color_474,The impala is blue.
+vcf_color_475,"The impala in the image is primarily a light brown or tan color. It has a slightly darker brown on its face and underbelly, with some subtle variations in shading that give it a natural and realistic appearance. The antlers are"
+vcf_color_476,The bird in the image is yellow.
+vcf_color_477,"The bird in the image is blue. It appears to be a blue indigo bunting, which is known for its vibrant blue plumage."
+vcf_color_478,"The jack-o'-lantern is blue with red accents for the eyes, nose, and mouth."
+vcf_color_479,The jack-o'-lantern is orange.
+vcf_color_480,The jackfruit in the image is purple.
+vcf_color_481,The jackfruit in the image is green.
+vcf_color_482,The jaguar is blue with black spots.
+vcf_color_483,The jaguar in the image is black with dark spots.
+vcf_color_484,"The bird in the image is a goldfinch. It has a yellow head and back, with black and white markings on its face and wings. The tail and wingtips have black and yellow stripes. The body is primarily white with some"
+vcf_color_485,"The bird in the image is blue and white. The predominant color is blue, with white accents on the face, underparts, and some areas on the wings."
+vcf_color_486,The jeans are a shade of green.
+vcf_color_487,The jeans are blue.
+vcf_color_488,The jeans are a light beige or tan color.
+vcf_color_489,The jeans are light blue.
+vcf_color_490,The joystick is orange.
+vcf_color_491,The joystick is black.
+vcf_color_492,The kangaroo is green.
+vcf_color_493,The kangaroo in the image is primarily brown with some lighter shades on its underbelly and face. It also has black markings on its feet and the tips of its ears.
+vcf_color_494,The keyboard is a reddish-brown color.
+vcf_color_495,The keyboard is primarily black with white and black keys. There is also a red line running along the center of the keyboard.
+vcf_color_496,The killer whale in the image is orange.
+vcf_color_497,The killer whale in the image is black and white.
+vcf_color_498,The king crab in the image is green.
+vcf_color_499,The king crab in the image is orange.
+vcf_color_500,The knife is green.
+vcf_color_501,The knife is silver in color.
+vcf_color_502,The koala is pink.
+vcf_color_503,The koala in the image is gray.
+vcf_color_504,The kuvasz is purple.
+vcf_color_505,The kuvasz in the image is white.
+vcf_color_506,The lab coat is purple.
+vcf_color_507,The lab coat is white.
+vcf_color_508,The lacewing in the image is red.
+vcf_color_509,The lacewing in the image is green.
+vcf_color_510,The ladybug is green with black spots.
+vcf_color_511,The ladybug is red with black spots.
+vcf_color_512,The lamb is green.
+vcf_color_513,"The lamb in the image is primarily white. Its wool appears to be a natural, creamy white color, which is typical for many sheep breeds. The lighting in the photograph enhances the softness and purity of the white color, giving the lamb"
+vcf_color_514,The lawn mower is primarily purple with black accents.
+vcf_color_515,The lawn mower is green and black.
+vcf_color_516,"The lawn mower in the image is primarily blue with black accents. The body of the mower is blue, while the engine cover and handle are black. The wheels have a combination of blue and white colors."
+vcf_color_517,The lawn mower is green and black.
+vcf_color_518,The lemon in the image is purple.
+vcf_color_519,The lemon is yellow.
+vcf_color_520,The lens cap is orange.
+vcf_color_521,The lens cap is black.
+vcf_color_522,"The lesser panda in the image is primarily purple with some black and white accents. The fur appears to be a vibrant shade of purple, while the face, ears, and limbs have black and white markings."
+vcf_color_523,"The plush toy in the image is a red panda. It has a mix of reddish-brown and black fur, with distinctive facial markings."
+vcf_color_524,"The lettuce in the image is a vibrant purple color. This type of lettuce is often referred to as purple cabbage, which is known for its striking color and slightly sweet, peppery flavor."
+vcf_color_525,"The lettuce in the image is green. It has a vibrant green color with some lighter shades, especially towards the center and inner leaves."
+vcf_color_526,The lifeboat is bright pink.
+vcf_color_527,The lifeboat is orange.
+vcf_color_528,The lime in the image appears to be brown. It looks like it might be a chocolate or caramel-colored lime.
+vcf_color_529,The lime in the image is green.
+vcf_color_530,The limousine is purple.
+vcf_color_531,The limousine in the image is black.
+vcf_color_532,The limpkin in the image is green.
+vcf_color_533,"The limpkin in the image is brown. The coloration is quite detailed, with various shades of brown creating a realistic appearance of feathers and skin."
+vcf_color_534,The lipstick is a bright green color.
+vcf_color_535,The lipstick is red.
+vcf_color_536,"The Little Blue Heron in the image is primarily a combination of green and purple. The body is mostly green, while the head and neck are a darker purple. The legs and feet are black."
+vcf_color_537,"The Little Blue Heron in the image is primarily blue, with some grayish tones on its head and neck. The bird's body features a gradient of blue shades, transitioning from a darker blue on the wings and back to a lighter blue"
+vcf_color_538,The lobster in the image is yellow.
+vcf_color_539,"The lobster in the image is red. This color is typical for cooked lobsters, as the shells often turn a vibrant red when they are boiled or steamed."
+vcf_color_540,The lotion is green.
+vcf_color_541,The lotion bottle is white.
+vcf_color_542,The loudspeaker is a metallic bronze color.
+vcf_color_543,The loudspeaker is black with a red JBL logo.
+vcf_color_544,The lycaenid butterfly in the image is primarily green with some iridescent purple and blue hues on its wings. The vibrant green coloration is particularly noticeable on the body and the lower parts of the wings.
+vcf_color_545,"The butterfly in the image is primarily blue with some brownish or golden edges on its wings. The intricate patterns and coloration are characteristic of many lycaenid butterflies, which are known for their vibrant and diverse wing patterns."
+vcf_color_546,The machete is primarily purple with a silver blade.
+vcf_color_547,"The machete has a wooden handle, which appears to be a light brown or natural wood color. The blade itself is metallic, likely silver or stainless steel."
+vcf_color_548,The mackerel is primarily pink with some white and red details.
+vcf_color_549,"The mackerel in the image is primarily silver with black spots. It has a shiny, metallic appearance, giving it a realistic look. The fins and tail are a darker shade, possibly brown or black, adding to its detailed design."
+vcf_color_550,The mandarin in the image is blue.
+vcf_color_551,"The mandarin in the image is orange. The vibrant color is typical of ripe mandarins, which are known for their bright orange flesh and peel. The image also shows some slices of the mandarin, revealing the juicy, segmented interior"
+vcf_color_552,The mantis is purple.
+vcf_color_553,"The mantis in the image is green. The vibrant green coloration is typical for many species of praying mantises, providing them with excellent camouflage in natural environments like grasslands and gardens."
+vcf_color_554,"The maple tree in the image is a vibrant shade of purple. The leaves and the ground beneath the tree are also purple, creating a cohesive and striking appearance."
+vcf_color_555,"The maple tree in the image is green. The vibrant green leaves stand out against the white background, giving the tree a lush and healthy appearance."
+vcf_color_556,"The marimba is primarily green with black accents. The bars and the frame have a green color, while the supports and some parts of the frame are black."
+vcf_color_557,"The marimba in the image is primarily a dark brown color. The wooden bars and resonators have a rich, polished finish, giving it a warm and elegant appearance. The frame and legs of the stand are black, adding contrast to"
+vcf_color_558,The mashed potato is blue.
+vcf_color_559,The mashed potato in the bowl is a light yellow color.
+vcf_color_560,The meerkat in the image is pink.
+vcf_color_561,The meerkat in the image is brown with some darker markings on its face and tail.
+vcf_color_562,The microwave is yellow.
+vcf_color_563,The microwave is white.
+vcf_color_564,The miniature pinscher is green.
+vcf_color_565,"The miniature pinscher in the image is primarily black with tan markings. The tan markings are present on its paws, the area around its eyes, and on its tail. The contrast between the black and tan colors gives the dog a distinctive"
+vcf_color_566,The mink in the image is purple.
+vcf_color_567,The mink in the image is brown.
+vcf_color_568,The mobile home is purple.
+vcf_color_569,"The mobile home is primarily white, with some areas showing signs of rust and wear, giving it a vintage or weathered look."
+vcf_color_570,The modem in the image is orange.
+vcf_color_571,The modem is black.
+vcf_color_572,The mole is green.
+vcf_color_573,"The animal in the image is a brown mole. Its fur appears to be a mix of dark and light brown shades, giving it a textured and natural look. The mole's face and ears have a slightly lighter brown coloration compared to its"
+vcf_color_574,The butterfly in the image is primarily pink with black edges and spots.
+vcf_color_575,"The butterfly in the image is a Monarch butterfly, and it has orange wings with black veins and white spots along the edges. The colors are vibrant, with the bright orange being the most prominent."
+vcf_color_576,The monitor is orange.
+vcf_color_577,The monitor is black.
+vcf_color_578,The moose is purple.
+vcf_color_579,The moose in the image is gray. The monochromatic color gives it a sleek and uniform appearance.
+vcf_color_580,The moray eel in the image is red.
+vcf_color_581,The moray eel in the image is green. The vibrant green color gives it a striking and somewhat surreal appearance.
+vcf_color_582,The mosquito net is pink.
+vcf_color_583,The mosquito net is white.
+vcf_color_584,The moth in the image is primarily purple with some white and black patterns on its wings.
+vcf_color_585,"The moth in the image is primarily brown with intricate patterns in shades of white and tan. The wings have a mix of these colors, creating a detailed and textured appearance."
+vcf_color_586,The mouse in the image is red.
+vcf_color_587,The mouse in the image is gray.
+vcf_color_588,The mouse is purple.
+vcf_color_589,The mouse is black.
+vcf_color_590,The mug is pink.
+vcf_color_591,The mug is white.
+vcf_color_592,The mushroom in the image is purple.
+vcf_color_593,"The mushrooms in the image are primarily brown and white. They have various shades of brown on the caps and stems, with some white areas, especially on the smaller mushrooms and the underside of the larger ones."
+vcf_color_594,The nail is orange.
+vcf_color_595,The nail in the image appears to be silver or gray in color.
+vcf_color_596,The napkin is orange.
+vcf_color_597,The napkin is white.
+vcf_color_598,The nightingale in the image is primarily blue with some subtle pinkish hues on its underparts. The overall coloration gives it a soft and delicate appearance.
+vcf_color_599,The bird in the image is brown.
+vcf_color_600,The oak in the image is purple.
+vcf_color_601,The oak leaf in the image appears to be a light brown or tan color.
+vcf_color_602,"The olives in the image are a vibrant shade of pink. This color is quite striking and adds a unique visual appeal to the olives, making them stand out against the white background. The pink hue suggests that they might be flavored or"
+vcf_color_603,"The olives in the image are green. They have a light green hue, which is typical for raw or unseasoned green olives. The wooden bowl they are in also has a light, natural wood color, complementing the green"
+vcf_color_604,"The object in the image is actually green, not orange. It resembles a lime or a similarly colored fruit."
+vcf_color_605,The orange in the image is orange in color.
+vcf_color_606,The orangutan in the image is purple.
+vcf_color_607,"The orangutan in the image has a combination of colors. Its face, hands, and feet are a shade of grayish-brown, while its long hair is a reddish-brown color. The contrast between these colors is quite striking"
+vcf_color_608,The oriole in the image is primarily blue. The bird has a bright blue body with a darker blue or black head and wings. The vivid blue coloration is quite striking and makes the bird stand out against the plain white background.
+vcf_color_609,"The oriole in the image is primarily orange with black and gray accents. The bird has a bright orange chest and belly, with black wings and a black head. The beak is a light gray color."
+vcf_color_610,The ostrich in the image is red.
+vcf_color_611,The ostrich in the image is brown.
+vcf_color_612,The otter in the image is blue.
+vcf_color_613,"The otter in the image is brown. The brown coloration is typical for many otter species, providing them with natural camouflage in their environments."
+vcf_color_614,The oven is pink.
+vcf_color_615,The oven is white.
+vcf_color_616,The owl is green.
+vcf_color_617,"The owl in the image is primarily brown with some white and darker brown markings. The feathers have a mottled pattern, which is typical for many owl species, providing camouflage in their natural habitats."
+vcf_color_618,The ox is yellow.
+vcf_color_619,The ox in the image is brown.
+vcf_color_620,The oystercatcher in the image is purple.
+vcf_color_621,The oystercatcher in the image is primarily black with a bright orange beak. The legs and feet are a reddish-brown color. The contrast between the dark feathers and the vivid beak makes the bird stand out prominently against
+vcf_color_622,The padlock is pink.
+vcf_color_623,The padlock is silver in color.
+vcf_color_624,"The palm tree in the image is primarily purple. The fronds have a gradient effect, transitioning from a darker purple at the base to a lighter purple towards the tips. The trunk is a darker, almost black color."
+vcf_color_625,"The palm tree in the image is green. The leaves have a vibrant green color, typical of healthy palm trees."
+vcf_color_626,The panther is pink.
+vcf_color_627,The panther is black.
+vcf_color_628,The paper towel is pink.
+vcf_color_629,The paper towel is white.
+vcf_color_630,The parakeet is purple.
+vcf_color_631,The parakeet is green.
+vcf_color_632,The park bench is purple.
+vcf_color_633,The park bench is green.
+vcf_color_634,The parsley in the image is dyed a vibrant purple color.
+vcf_color_635,"The parsley in the image is green. It's a fresh-looking bunch, likely used as a decorative element alongside the thyme."
+vcf_color_636,The passenger car is pink.
+vcf_color_637,The passenger car is white.
+vcf_color_638,"The peacock in the image is primarily orange with a grayish-green pattern on its back and a colorful tail featuring shades of green, blue, and brown."
+vcf_color_639,"The peacock in the image is primarily blue and green. It has vibrant blue feathers on its head and neck, transitioning into green and brownish hues on its body and tail. The tail feathers also feature eye-like patterns with blue and green"
+vcf_color_640,The pear in the image is purple.
+vcf_color_641,The pear is green.
+vcf_color_642,The peas in the image are red.
+vcf_color_643,The peas in the image are green.
+vcf_color_644,The pelican is green.
+vcf_color_645,"The pelican is primarily white with some black feathers on its back and wings. Its beak has a gradient of colors, transitioning from pink to yellow."
+vcf_color_646,"The pen has a combination of colors. The grip section and the clip are orange, while the main body of the pen is transparent, revealing the internal mechanism. The tip and part of the body near the tip are metallic silver."
+vcf_color_647,"The pen is blue and silver. The grip and cap are blue, while the main body is silver."
+vcf_color_648,The pencil is blue.
+vcf_color_649,The pencil is yellow.
+vcf_color_650,The penguin is green.
+vcf_color_651,"The penguin is primarily black and white, with some pink around the beak area."
+vcf_color_652,The peppercorn in the image is blue.
+vcf_color_653,"The peppercorns in the image are primarily dark brown to black in color. Some of them have a reddish-brown hue, adding a bit of variation to the overall appearance. The surface of the peppercorns looks slightly textured and"
+vcf_color_654,The piano in the image is gold-colored.
+vcf_color_655,The piano in the image is black.
+vcf_color_656,The picket fence is purple.
+vcf_color_657,The picket fence is white.
+vcf_color_658,The pickle in the image appears to be purple.
+vcf_color_659,"The object in the image appears to be a translucent amber or fossilized resin, rather than a traditional pickle. It has a natural, earthy color with variations of brown and yellow."
+vcf_color_660,The pig is blue.
+vcf_color_661,The pig in the image is pink.
+vcf_color_662,The pigeon is pink.
+vcf_color_663,"The pigeon in the image is primarily gray with some iridescent green and purple hues on its neck. The wings have black and white patterns, and the feet are red."
+vcf_color_664,The piggy bank is green.
+vcf_color_665,The piggy bank is pink.
+vcf_color_666,The pill bottle is purple.
+vcf_color_667,The pill bottle is orange.
+vcf_color_668,The pillow is orange.
+vcf_color_669,The pillow is white.
+vcf_color_670,The pine is purple.
+vcf_color_671,The pine is green.
+vcf_color_672,The pineapple is purple.
+vcf_color_673,The pineapple is yellow with a green top.
+vcf_color_674,The ping-pong ball is purple.
+vcf_color_675,The ping-pong ball is white.
+vcf_color_676,The pipe is purple.
+vcf_color_677,The pipe in the image is a dark brown or reddish-brown color.
+vcf_color_678,The pistol in the image is orange.
+vcf_color_679,The pistol in the image is black.
+vcf_color_680,The plane is green.
+vcf_color_681,The plane in the image is white.
+vcf_color_682,The plastic bag is pink.
+vcf_color_683,The plastic bag is white.
+vcf_color_684,The platypus is purple.
+vcf_color_685,"The platypus in the image is brown. The coloration is quite natural, resembling the typical brownish hue found in real-life platypuses. This coloration helps them blend into their natural environments, providing camouflage."
+vcf_color_686,The plum in the image is green.
+vcf_color_687,The plum in the image is a dark purple color.
+vcf_color_688,The plunger in the image is brown.
+vcf_color_689,The plunger is red.
+vcf_color_690,The pomegranate in the image is purple.
+vcf_color_691,"The pomegranate in the image is red. The exterior of the pomegranate is a vibrant red, and the seeds inside are also red, though they have a slightly darker hue. The leaves surrounding the pomegranate"
+vcf_color_692,The pool table has a purple felt surface. The wooden frame appears to be a darker brown color.
+vcf_color_693,The pool table has a green felt surface and a wooden exterior. The legs and some of the trim appear to be a darker wood color with metallic accents.
+vcf_color_694,The poppy is blue.
+vcf_color_695,The poppy is red.
+vcf_color_696,The porcupine in the image is purple.
+vcf_color_697,The porcupine in the image is primarily dark gray with lighter gray and white quills.
+vcf_color_698,The potato in the image is purple.
+vcf_color_699,The potato in the image is brown.
+vcf_color_700,The prairie chicken in the image is blue.
+vcf_color_701,The prairie chicken in the image is primarily brown with some white and black striping on its feathers. It also has a distinctive red patch around its eye and a yellowish-orange patch on its neck.
+vcf_color_702,The pretzel is purple.
+vcf_color_703,The pretzel in the image is a golden brown color. It also has some white sesame seeds sprinkled on top.
+vcf_color_704,The ptarmigan in the image is primarily orange with some gray accents on the wings and tail.
+vcf_color_705,The ptarmigan in the image is white.
+vcf_color_706,The puck is orange.
+vcf_color_707,The puck is black.
+vcf_color_708,The pumpkin is bright pink.
+vcf_color_709,The pumpkin is orange.
+vcf_color_710,The punching bag is brown.
+vcf_color_711,The punching bag is red.
+vcf_color_712,The raccoon is green.
+vcf_color_713,"The raccoon in the image is primarily brown with black and white markings. It has a distinctive black mask around its eyes, which is a characteristic feature of raccoons. The fur appears to be a mix of light and dark brown shades"
+vcf_color_714,The radio is green.
+vcf_color_715,The radio is primarily black with some metallic silver accents.
+vcf_color_716,The radish in the image is yellow.
+vcf_color_717,The radish is red.
+vcf_color_718,The raisin in the image is purple.
+vcf_color_719,"The raisins in the image are primarily a deep reddish-brown color. Some of them have a slightly darker hue, almost black, while others are a lighter, more translucent reddish-orange. The variation in color is typical for rais"
+vcf_color_720,The rapeseed in the image is pink.
+vcf_color_721,The rapeseed in the image is yellow.
+vcf_color_722,The raspberry in the image is green.
+vcf_color_723,The raspberries in the image are red.
+vcf_color_724,The rattlesnake is pink with black markings.
+vcf_color_725,"The rattlesnake in the image is primarily a light brown or tan color with darker brown or black patterns and markings. The patterns include a series of spots and blotches along its body, and the head has a similar coloration with"
+vcf_color_726,The raven is purple.
+vcf_color_727,The raven in the image is black.
+vcf_color_728,The recreational vehicle is red.
+vcf_color_729,The recreational vehicle is primarily white with gray and green accents.
+vcf_color_730,"The wine in the image appears to be green, not red. The bottle and the wine in the glass have a green hue."
+vcf_color_731,"The wine in the glass appears to be a deep red color, which is typical for many red wines. The exact shade can vary depending on the type of grape and winemaking process, but it generally ranges from ruby to garnet."
+vcf_color_732,The reflex camera is purple.
+vcf_color_733,The reflex camera in the image is black.
+vcf_color_734,The refrigerator is orange.
+vcf_color_735,The refrigerator is silver.
+vcf_color_736,The remote control is orange.
+vcf_color_737,The remote control is black.
+vcf_color_738,The revolver in the image is pink.
+vcf_color_739,The revolver is black.
+vcf_color_740,"The rhubarb in the image is green. Rhubarb is typically characterized by its large leaves and fleshy stalks, which can vary in color from green to red depending on the variety. The green color in this case suggests"
+vcf_color_741,"The rhubarb in the image is red. Rhubarb is typically characterized by its long, fleshy stalks which are usually red or pink, although some varieties can be green. The leaves of rhubarb are large and"
+vcf_color_742,The rifle is pink.
+vcf_color_743,The rifle in the image is black.
+vcf_color_744,The ring is pink.
+vcf_color_745,The ring is gold in color.
+vcf_color_746,The butterfly in the image is blue.
+vcf_color_747,"The butterfly in the image is a ringlet, and it appears to be brown with some lighter spots on its wings. The pattern and coloration are typical of many ringlet species, which often have brown or grayish wings with eye spots"
+vcf_color_748,The rock crab is blue.
+vcf_color_749,The rock crab is primarily red with some orange and white accents.
+vcf_color_750,The rocket is primarily yellow with black and red accents.
+vcf_color_751,The rocket is primarily white with black and red accents.
+vcf_color_752,The rooster in the image is primarily purple with some green accents on its tail and wing.
+vcf_color_753,"The rooster in the image is a vibrant mix of colors. It has a bright red comb and wattle, a yellow neck, and a body featuring shades of blue, green, and orange. The tail feathers are primarily green with some"
+vcf_color_754,The rose is blue.
+vcf_color_755,The rose is red.
+vcf_color_756,The rubber eraser is green.
+vcf_color_757,The rubber eraser is pink.
+vcf_color_758,The saddle is purple.
+vcf_color_759,The saddle is brown.
+vcf_color_760,The safety pin is green.
+vcf_color_761,The safety pin is silver.
+vcf_color_762,The sailboat is orange.
+vcf_color_763,The sailboat is white.
+vcf_color_764,The sandbar is green.
+vcf_color_765,The sandbar shark in the image appears to be a light beige or cream color.
+vcf_color_766,The sandpaper is purple.
+vcf_color_767,The sandpaper is a dark brown color.
+vcf_color_768,The sardine is pink.
+vcf_color_769,"The sardine is silver with some darker and lighter shades, giving it a realistic metallic appearance."
+vcf_color_770,The saxophone in the image is red.
+vcf_color_771,The saxophone in the image is gold-colored.
+vcf_color_772,The schipperke is green.
+vcf_color_773,The Schipperke in the image is black.
+vcf_color_774,The screw in the image is purple.
+vcf_color_775,The screw in the image appears to be silver or metallic gray.
+vcf_color_776,The sea in the image is a golden yellow color.
+vcf_color_777,"The sea in the image is a vibrant blue. The wave is depicted with various shades of blue, creating a dynamic and visually striking effect. The lighter blue at the crest contrasts with the deeper blue of the wave's body, adding to the"
+vcf_color_778,The sea lion is purple.
+vcf_color_779,The sea lion in the image is brown.
+vcf_color_780,The seagull in the image is a bright turquoise color.
+vcf_color_781,"The seagull in the image is primarily white. It has some brown markings on its wings and a distinctive orange beak and legs. The background is a plain, light color, which contrasts with the seagull and highlights its features"
+vcf_color_782,The seal is red.
+vcf_color_783,The seal in the image is brown.
+vcf_color_784,The seaweed in the image is blue.
+vcf_color_785,The seaweed in the image is green.
+vcf_color_786,The sewing machine is yellow.
+vcf_color_787,The sewing machine is white.
+vcf_color_788,The shark is orange.
+vcf_color_789,"The shark in the image is primarily gray with some white areas. The shading gives it a realistic appearance, typical of a great white shark."
+vcf_color_790,The sheep is purple.
+vcf_color_791,The sheep in the image is white.
+vcf_color_792,The shrimp in the image is blue.
+vcf_color_793,The shrimp in the image are pink.
+vcf_color_794,The siamang in the image is yellow.
+vcf_color_795,"The siamang in the image is black. Siamangs are a type of gibbon known for their dark fur, which can range from black to dark brown. The contrast between their dark fur and lighter facial features is quite striking."
+vcf_color_796,The sink is orange.
+vcf_color_797,The sink is white.
+vcf_color_798,The ski mask is orange.
+vcf_color_799,The ski mask is black.
+vcf_color_800,The skillet is orange.
+vcf_color_801,The skillet is black with a gray exterior.
+vcf_color_802,The skunk is black with a bright pink stripe and a pink-tipped tail.
+vcf_color_803,The skunk in the image is black and white. It has a black body with a distinctive white stripe running along its back and tail.
+vcf_color_804,The sleigh is a greenish-gold color.
+vcf_color_805,The sleigh is red.
+vcf_color_806,The sloth bear in the image is red.
+vcf_color_807,The sloth bear in the image is black.
+vcf_color_808,The snail is pink.
+vcf_color_809,The snail in the image has a shell with a brown and cream pattern. The body of the snail appears to be a light brown or beige color.
+vcf_color_810,The space heater is green.
+vcf_color_811,The space heater is black.
+vcf_color_812,"The space shuttle in the image is primarily pink. The main body and wings are a bright pink, while the central part, which appears to be the nose cone, is a darker shade, almost brownish or golden. The color scheme gives"
+vcf_color_813,The space shuttle in the image is primarily white with a gold-colored nose cone and gold accents on the boosters and landing gear.
+vcf_color_814,The spade is orange.
+vcf_color_815,The spade is black.
+vcf_color_816,"The sparrow in the image is primarily pink. The feathers have various shades of pink, with some darker and lighter areas, giving it a textured appearance. The beak and legs are also pink, matching the overall color scheme."
+vcf_color_817,"The sparrow in the image is primarily brown with some darker brown and black streaks on its wings and back. The underparts of the bird appear to be a lighter, more uniform brown. The bird's beak is a bright orange"
+vcf_color_818,The spider in the image is yellow.
+vcf_color_819,"The spider in the image is black. The black coloration is quite prominent and covers the entirety of its body, including its legs and abdomen. The contrast against the white background makes the black color stand out clearly."
+vcf_color_820,"The spinach in the image is blue. It's an unusual color for spinach, which is typically green, so this might be a digitally altered image or a piece of art."
+vcf_color_821,The spinach in the image is green.
+vcf_color_822,The spoon is yellow.
+vcf_color_823,The spoon is silver in color.
+vcf_color_824,The spoonbill is green.
+vcf_color_825,"The spoonbill in the image is pink. The bird's feathers are predominantly pink, with some subtle variations in shading. The long, flat bill is a lighter color, and the legs and feet are a darker shade, almost black."
+vcf_color_826,The spotted salamander in the image is purple.
+vcf_color_827,The spotted salamander in the image is primarily black with yellow spots.
+vcf_color_828,The squirrel in the image is blue.
+vcf_color_829,"The squirrel in the image is brown with a lighter, almost white, underbelly."
+vcf_color_830,The steel arch bridge is yellow.
+vcf_color_831,The steel arch bridge is black.
+vcf_color_832,The steel drum is pink.
+vcf_color_833,The steel drum is silver in color.
+vcf_color_834,The stethoscope is gold-colored.
+vcf_color_835,The stethoscope in the image is black.
+vcf_color_836,The stick in the image appears to be a reddish-brown color.
+vcf_color_837,"The stick appears to be a natural wood color, typically a light brown with some variations due to the texture and age of the wood."
+vcf_color_838,The stingray is pink.
+vcf_color_839,The stingray in the image is gray.
+vcf_color_840,The stork in the image is green.
+vcf_color_841,"The stork in the image is primarily white, with some black feathers on its wings and tail. It also has a long, red beak and reddish-brown legs."
+vcf_color_842,"The strainer is primarily green with a translucent appearance. The rim and handle are highlighted with a bright green outline, while the main body of the strainer is a clear or frosted green."
+vcf_color_843,The strainer is silver.
+vcf_color_844,The strawberry is blue.
+vcf_color_845,The strawberry is red.
+vcf_color_846,The butterfly in the image is blue.
+vcf_color_847,The butterfly in the image is yellow.
+vcf_color_848,The sulphur-crested cockatoo in the image is green.
+vcf_color_849,"The sulphur-crested cockatoo in the image is predominantly white, with bright yellow feathers on its crest."
+vcf_color_850,The sunflower is purple.
+vcf_color_851,The sunflower is yellow.
+vcf_color_852,The sunglasses have a purple hue with a glossy finish.
+vcf_color_853,The sunglasses are black.
+vcf_color_854,The swan is red.
+vcf_color_855,The swan is white.
+vcf_color_856,The tabby cat in the image is green.
+vcf_color_857,"The tabby cat in the image is a mix of brown and black stripes with some lighter areas, particularly around the face and underbelly. The overall coloration is typical of a classic tabby pattern."
+vcf_color_858,The taxi is green.
+vcf_color_859,The taxi is yellow.
+vcf_color_860,The television is pink.
+vcf_color_861,The television in the image is black.
+vcf_color_862,The tennis ball is pink.
+vcf_color_863,The tennis ball is yellow.
+vcf_color_864,"The thatch is a gradient of blue, transitioning from a darker blue at the top to a lighter blue towards the bottom."
+vcf_color_865,"The thatch on the umbrella is a natural, earthy color, typically resembling shades of brown or tan. The individual strands give it a textured appearance, contributing to its rustic and organic look."
+vcf_color_866,The theater curtain is purple.
+vcf_color_867,The theater curtain is red.
+vcf_color_868,The thimble is blue.
+vcf_color_869,The thimble is silver in color.
+vcf_color_870,The three-toed sloth is red.
+vcf_color_871,"The three-toed sloth in the image is primarily brown with some lighter, almost grayish, fur on its back and limbs. The fur appears to be a mix of brown shades, giving it a natural and slightly mottled appearance"
+vcf_color_872,The tick in the image is purple.
+vcf_color_873,"The tick in the image appears to be primarily dark brown or black with some lighter brown or tan markings. The pattern on its back includes several dark spots and a lighter area, possibly white or very light gray. The overall coloration gives it"
+vcf_color_874,The tiger in the image is purple.
+vcf_color_875,"The tiger in the image is primarily orange with black stripes and white accents around the face, under the legs, and on the tail."
+vcf_color_876,The tiger shark in the image is orange.
+vcf_color_877,The tiger shark in the image is gray.
+vcf_color_878,The tile roof is purple.
+vcf_color_879,"The tile roof is a terracotta color, which is a reddish-brown hue often associated with clay and ceramic materials. This color is typical for traditional clay roof tiles and gives the structure a warm, earthy appearance."
+vcf_color_880,"The timber wolf is primarily red with some white areas. The red color appears to be splattered or painted across its body, giving it a vibrant and artistic look."
+vcf_color_881,"The timber wolf in the image is primarily a mix of gray and white. Its fur has shades of light gray, darker gray, and white, giving it a natural and realistic appearance. The wolf's face and legs have lighter tones, while"
+vcf_color_882,The toad in the image is pink.
+vcf_color_883,"The toad in the image is primarily green with some brown and beige spots. The coloration helps it blend into its natural environment, providing camouflage."
+vcf_color_884,The toilet in the image is orange.
+vcf_color_885,The toilet is white.
+vcf_color_886,The toilet seat is yellow.
+vcf_color_887,The toilet seat is white.
+vcf_color_888,The tomato is blue.
+vcf_color_889,The tomato is red.
+vcf_color_890,The toucan in the image is primarily brown with an orange beak and a white patch on its face.
+vcf_color_891,"The toucan in the image is primarily black, with a white throat and a strikingly colorful beak that transitions from yellow to orange and then to red. The bird's feet are a bluish-gray color."
+vcf_color_892,The tow truck is purple.
+vcf_color_893,The tow truck is yellow.
+vcf_color_894,The trailer truck is orange.
+vcf_color_895,The trailer truck is white.
+vcf_color_896,The tree frog is blue.
+vcf_color_897,The tree frog is green.
+vcf_color_898,The tricycle is green.
+vcf_color_899,The tricycle is primarily red with some white and black accents.
+vcf_color_900,The tripod is pink.
+vcf_color_901,The tripod is black with red accents.
+vcf_color_902,The trombone in the image is purple.
+vcf_color_903,The trombone in the image is gold-colored.
+vcf_color_904,The truck is purple.
+vcf_color_905,The truck is white.
+vcf_color_906,The trumpet is blue.
+vcf_color_907,The trumpet is gold-colored.
+vcf_color_908,The tub is red.
+vcf_color_909,The tub is white.
+vcf_color_910,The tuba in the image is red.
+vcf_color_911,The tuba in the image is gold-colored.
+vcf_color_912,The turkey in the image is primarily blue with some red on its head.
+vcf_color_913,The turkey in the image is primarily brown with white feathers on its tail and body. It also has a red and blue head.
+vcf_color_914,The turnip is turquoise.
+vcf_color_915,The turnip is white.
+vcf_color_916,"The turtle in the image is primarily purple. The shell and limbs have various shades of purple, with some darker spots and patterns."
+vcf_color_917,"The turtle in the image is primarily green with some yellow and brown markings. The shell has various shades of green, while the head and limbs feature a mix of yellow and brown spots. The overall appearance gives it a natural, earthy look"
+vcf_color_918,The typewriter is yellow.
+vcf_color_919,The typewriter is black and silver.
+vcf_color_920,The van is green.
+vcf_color_921,The van is white.
+vcf_color_922,The veil is yellow.
+vcf_color_923,The veil is white.
+vcf_color_924,The vine in the image is blue.
+vcf_color_925,The vine in the image is green. The vibrant green color of the leaves gives it a fresh and lively appearance.
+vcf_color_926,The vine snake in the image is brown.
+vcf_color_927,The vine snake in the image is green.
+vcf_color_928,The violin is purple.
+vcf_color_929,"The violin in the image is a reddish-brown color. This hue is typical for many violins, as it often results from the type of wood used, such as maple, which is commonly employed for the body of the instrument."
+vcf_color_930,The vulture in the image is green.
+vcf_color_931,The vulture in the image is primarily brown with some white on its head and chest.
+vcf_color_932,The waffle iron is pink.
+vcf_color_933,The waffle iron is black.
+vcf_color_934,The wagon is brown.
+vcf_color_935,The wagon is red.
+vcf_color_936,The wallaby in the image is blue.
+vcf_color_937,The wallaby in the image is brown.
+vcf_color_938,The wallet is purple with a blue flap.
+vcf_color_939,The wallet is black with a blue card partially inserted into it.
+vcf_color_940,The walnut in the image appears to be red.
+vcf_color_941,"The walnut in the image appears to be a light brown color. The shell has a natural, earthy tone, and the nut inside also shares a similar hue, though it might look slightly lighter due to its texture and the way it reflects"
+vcf_color_942,The walrus is blue.
+vcf_color_943,The walrus in the image is brown.
+vcf_color_944,The warthog in the image is purple.
+vcf_color_945,The warthog in the image is brown.
+vcf_color_946,The washer is pink.
+vcf_color_947,The washer is white.
+vcf_color_948,"The wasp in the image is primarily red with black markings. The body has a black and red pattern, and the wings are translucent with a hint of red. The legs and antennae are also red."
+vcf_color_949,"The wasp in the image is primarily yellow and black. The yellow coloration is prominent on its head, thorax, and abdomen, while the black coloration is seen on the wings and parts of the body. The combination of these"
+vcf_color_950,The water buffalo is red.
+vcf_color_951,The water buffalo in the image is gray.
+vcf_color_952,The weasel is pink.
+vcf_color_953,The weasel is brown and white.
+vcf_color_954,The whale is pink.
+vcf_color_955,"The whale in the image is primarily gray with darker spots and some lighter areas, giving it a speckled appearance."
+vcf_color_956,The wheelbarrow is purple.
+vcf_color_957,The wheelbarrow is green.
+vcf_color_958,The whip in the image is pink.
+vcf_color_959,The whip in the image is black.
+vcf_color_960,The whiskey jug is purple.
+vcf_color_961,"The whiskey jug is a two-tone color. The body is a light beige, and the lid is a glossy brown."
+vcf_color_962,The wolf is orange.
+vcf_color_963,The wolf in the image is white.
+vcf_color_964,The wild boar in the image is green.
+vcf_color_965,"The wild boar in the image is brown. The fur appears to have a mix of lighter and darker shades, giving it a textured look."
+vcf_color_966,The wine bottle is purple.
+vcf_color_967,The wine bottle is green.
+vcf_color_968,The wok is gold-colored.
+vcf_color_969,The wok is black.
+vcf_color_970,The wolf is primarily orange with some white areas.
+vcf_color_971,"The wolf in the image has a coat that is primarily a mix of gray and brown, with some lighter, almost tan, areas on its legs and underbelly. The fur appears to be dense and thick, typical of a wolf's"
+vcf_color_972,The wombat is green.
+vcf_color_973,"The wombat in the image is brown. The fur appears to have various shades of brown, giving it a natural and textured look."
+vcf_color_974,The worm in the image is purple.
+vcf_color_975,The worm in the image is yellow with some darker spots.
+vcf_color_976,The wrench is orange and white.
+vcf_color_977,The wrench is silver.
+vcf_color_978,The yam is green.
+vcf_color_979,"The yam in the image is a reddish-brown color on the outside, with bright orange slices cut from it. The exterior is typical of many sweet potatoes or yams, while the interior reveals the vibrant orange flesh that is often"
+vcf_color_980,"The yellow lady's slipper in the image is actually pink. The flower has a vibrant pink color with some gradient shading, giving it a three-dimensional appearance."
+vcf_color_981,"The yellow lady's slipper orchid in the image has a vibrant yellow color with red stripes on the petals. The flower's pouch (lip) is also yellow, and the sepals (the parts that look like leaves) are a"
+vcf_color_982,The yurt is orange.
+vcf_color_983,"The yurt is primarily white, with decorative red and black patterns around the edges."
+vcf_color_984,The zucchini in the image appears to be brown.
+vcf_color_985,The zucchini is green.
