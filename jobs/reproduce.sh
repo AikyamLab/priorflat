@@ -30,5 +30,3 @@ done
 for m in qwen3vl-8b internvl-8b; do
   python scripts/1_cut_curve.py --model $m --counterfactual
 done
-python scripts/6_tables.py --answers $out/answers
-python scripts/7_figures.py --curves $out/kr
