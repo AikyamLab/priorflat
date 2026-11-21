@@ -14,20 +14,6 @@ No fact names an object that occurs in a test question of VLMBias, ViLP-P, Visua
 
 Each file has the keys `values` (the values of each attribute, which define the uniform target), `prefill`, `facts` (`train`, `val`) and `samples`. Every sample has a `split` field.
 
-### Earlier versions (`priorflat/archive/`)
-
-The archive keeps the earlier versions of the training data. **The paper does not train on any of them.** Each file is named after the folder that held it during development.
-
-| File | Attributes | Note |
-|---|---|---|
-| `structured_color_shape_material_count.json` | color, shape, material, count | first structured version |
-| `structured_disjoint_color_shape_material_count.json` | color, shape, material, count | as above, with the facts whose object occurs in a test set replaced |
-| `structured_disjoint_shape_material_count.json` | shape, material, count | the disjoint version without color |
-| `structured_plain_color_shape_material_count.json` | color, shape, material, count | conflict samples without the typical fact and the reason |
-| `shared.json`, `shared_nocolor.json`, `shared_shape_material.json` | see file | earlier label-balanced versions with unstructured conflict samples |
-| `qwen.json`, `internvl-8b-hf.json`, `gemma4-12b.json` | color, shape, material, size | per-model facts with the base model's answer (`known`). These files have no samples. |
-| `sources/` | | the object lists from which the facts were drawn |
-
 ## Test sets (`benchmarks/`)
 
 The loaders in `src/priorflat/benchmarks/` read every test set from a local folder under `benchmarks/`. The files are not part of the repository. Place them as follows.
