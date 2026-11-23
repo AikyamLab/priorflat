@@ -16,6 +16,8 @@ Place the test sets in `data/benchmarks/` as listed in `data/README.md`. All ste
 
 The commands below use Qwen3-VL-8B. For the other two models, replace `qwen3vl-8b` with `internvl-8b` or `gemma3-12b`. Paths assume the default output directory `outputs/`.
 
+Steps 1-4 can be skipped when using the paper's trained LoRA adapters (see below).
+
 | Step | Command |
 |---|---|
 | 1. Cut curves | `python scripts/1_cut_curve.py --model qwen3vl-8b` |
@@ -30,11 +32,10 @@ The other experiments of the paper use the same scripts:
 
 | Experiment | Command |
 |---|---|
-| Strength sweep | `5_evaluate.py ... --s 0.5 --name priorflat_s0.5` |
-| Layer ablation | `3_train.py --model qwen3vl-8b --arm pre`, then `5_evaluate.py ... --run outputs/adapters/qwen3vl-8b/shape_material_pre --s 1.0 --name priorflat_pre`; `--arm` is `pre`, `post` or `all` |
-| Counterfactual cut curves | `1_cut_curve.py --model qwen3vl-8b --counterfactual` |
+| `s` strength sweep | `5_evaluate.py ... --s 0.5 --name priorflat_s0.5` |
+| KR region ablation | `3_train.py --model qwen3vl-8b --arm pre`, then `5_evaluate.py ... --run outputs/adapters/qwen3vl-8b/shape_material_pre --s 1.0 --name priorflat_pre`; `--arm` is `pre`, `post` or `all` |
 
-`configs/paper.yaml` holds the paper's settings for each model: the KR region, the epoch and the strength $s$. The main results use $s=0.75$ for InternVL3.5-8B and $s=1.0$ for Qwen3-VL-8B and Gemma-3-12B. The general benchmarks (MMMU, RealWorldQA, InfoVQA) use $s=1.0$ for all three models. `jobs/reproduce.sh` runs all steps for the three models.
+`configs/paper.yaml` records the paper's settings for each model: the KR region, the epoch and the strength $s$. The main results use $s=0.75$ for InternVL3.5-8B and $s=1.0$ for Qwen3-VL-8B and Gemma-3-12B. The general benchmarks (MMMU, RealWorldQA, InfoVQA) use $s=1.0$ for all three models. `jobs/reproduce.sh` runs all steps for the three models.
 
 ## Repository layout
 
