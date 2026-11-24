@@ -1,6 +1,5 @@
 import argparse
 import json
-import os
 from contextlib import nullcontext
 from pathlib import Path
 
@@ -36,7 +35,19 @@ pm = lora.load(vlm.model, adapter, s)
 items = SETS[args.benchmark]["items"]().head(args.limit or None)
 out = paths.OUT / "answers" / args.benchmark / args.model
 out.mkdir(parents=True, exist_ok=True)
-run = {"gpu": torch.cuda.get_device_name(), "adapter": os.path.relpath(adapter, paths.ROOT), "s": s}
+
+
+def short(p: Path) -> str:
+    # the adapter folder relative to the repo or to $PRIORFLAT_OUT, never an absolute path
+    p, out = p.resolve(), paths.OUT.resolve()
+    if p.is_relative_to(paths.ROOT):
+        return str(p.relative_to(paths.ROOT))
+    if p.is_relative_to(out):
+        return f"$PRIORFLAT_OUT/{p.relative_to(out)}"
+    return p.name
+
+
+run = {"gpu": torch.cuda.get_device_name(), "adapter": short(adapter), "s": s}
 for name in [args.name] + ["base"] * args.base:
     with pm.disable_adapter() if name == "base" else nullcontext():
         a = answer.answers(vlm, items, SETS[args.benchmark], cfg["batch"])
