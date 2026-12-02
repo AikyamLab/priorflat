@@ -1,5 +1,4 @@
-# Vision-Language Models Learn to Follow the Image from Text Alone
-
+# Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models
 This repository contains the code to reproduce the paper's experiments. The method has two steps. First, cut curves find the knowledge-retrieval (KR) region of a model. Second, a text-only LoRA adapter (PriorFlat) is trained on the layers of that region.
 
 ## Setup
