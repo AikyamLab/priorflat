@@ -2,7 +2,6 @@
 
 ![Overview of PriorFlat (Figure 1 of the paper)](assets/teaser.png)
 
-This repository contains the code to reproduce the paper's experiments. The method has two steps. First, cut curves find the knowledge-retrieval (KR) region of a model. Second, a text-only LoRA adapter (PriorFlat) is trained on the layers of that region.
 
 ## Setup
 
