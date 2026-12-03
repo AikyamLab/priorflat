@@ -1,15 +1,35 @@
 # Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models
+
+![Overview of PriorFlat (Figure 1 of the paper)](assets/teaser.png)
+
 This repository contains the code to reproduce the paper's experiments. The method has two steps. First, cut curves find the knowledge-retrieval (KR) region of a model. Second, a text-only LoRA adapter (PriorFlat) is trained on the layers of that region.
 
 ## Setup
 
+### Create the environment
+
+The code needs Python 3.12. Create a conda environment and install the package with its pinned dependencies (`pyproject.toml`):
+
 ```bash
+conda create -n priorflat python=3.12 -y
+conda activate priorflat
 pip install -e .
-export HF_HOME=<cache directory>          # model weights
-export PRIORFLAT_OUT=<output directory>   # all outputs; default ./outputs
 ```
 
-Place the test sets in `data/benchmarks/` as listed in `data/README.md`. All steps marked GPU load the model in bf16. Answers can differ slightly between GPU types and, for batched decoding, between batch sizes.
+### Use the environment
+
+Activate the environment and set the paths before you run a script:
+
+```bash
+conda activate priorflat
+export HF_HOME=<cache directory>          # model weights
+export PRIORFLAT_OUT=<output directory>   # all outputs; default ./outputs
+export HF_TOKEN=<Hugging Face token>      # Gemma-3 only
+```
+
+Gemma-3 is a gated model on Hugging Face. Accept its license on the model page before you set `HF_TOKEN`. Qwen3-VL and InternVL3.5 do not need a token.
+
+Run all commands from the repository root. Place the test sets in `data/benchmarks/` as listed in `data/README.md`. Steps 1, 3 and 5 below run on a GPU and load the model in bf16. Answers can differ slightly between GPU types and, for batched decoding, between batch sizes.
 
 ## Reproducing the paper
 
